@@ -48,6 +48,7 @@ function cleanMarkdown(raw) {
   return raw
     .replace(/^>\s?/gm, '')
     .replace(/<small>([^<]*)<\/small>/gi, '$1')
+    .replace(/<\/?[a-z][^>]*>/gi, '')          // balises restantes (<div class="lang-annot">…) : jamais lues
     .replace(/^-{3,}\s*$/gm, '')
     .replace(/^#{1,6}\s+(.*)$/gm, '$1.')
     .replace(/\*\*([^*]+)\*\*/g, '$1')

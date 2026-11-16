@@ -15,7 +15,7 @@ const CATALOG = join(ROOT, 'app/src/data/catalog.json');
 const PRIVE = join(ROOT, 'app/src/data/catalog.prive.json');
 const WRITE = process.argv.includes('--write');
 const IGNORE = new Set(['.DS_Store']);
-const SKIP_DIRS = new Set(['app', 'scripts', 'docs', 'node_modules', '.git']);
+const SKIP_DIRS = new Set(['app', 'scripts', 'docs', 'node_modules', '.git', 'scratch']);
 
 /**
  * Fichiers volontairement hors catalogue, groupés par raison : le rapport ne signale

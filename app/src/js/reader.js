@@ -162,6 +162,7 @@ async function openMarkdown(volume) {
   doc.className = 'doc';
   doc.innerHTML = window.marked.parse(md, { mangle: false, headerIds: true });
   stage().replaceChildren(doc);
+  relierAncres(doc);
   session.kind = 'md';
 
   const { sentences, spans } = indexSentences(doc);
@@ -184,6 +185,37 @@ async function openMarkdown(volume) {
     }
   }
   stage().addEventListener('scroll', onScroll, { passive: true });
+}
+
+/** Formes d'ancre qu'un titre peut porter dans les sommaires des textes : marked 15 ne pose
+ *  plus d'id sur les titres, et les sommaires existants ont été écrits avec plusieurs
+ *  conventions (« #pri-res-de-gu-rison », « #1-prières-de-guérison », sans accents…). */
+function formesAncre(texte) {
+  const formes = new Set();
+  for (const t of [texte, texte.replace(/^\s*\d+[.)]\s*/, '')]) {
+    const bas = t.trim().toLowerCase();
+    const tiret = (s) => s.replace(/-+/g, '-').replace(/^-|-$/g, '');
+    formes.add(tiret(bas.replace(/[^a-z0-9]+/g, '-')));
+    formes.add(bas.replace(/[^\p{L}\p{N}\s-]/gu, '').replace(/\s/g, '-'));
+    formes.add(tiret(bas.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-')));
+  }
+  return formes;
+}
+
+/** Les liens internes « #ancre » d'un texte font défiler jusqu'au titre visé au lieu de
+ *  changer l'adresse : un clic sur le sommaire du Recueil renvoyait à l'accueil. */
+function relierAncres(doc) {
+  const titres = [...doc.querySelectorAll('h1, h2, h3, h4, h5, h6')].map((h) => ({ h, formes: formesAncre(h.textContent) }));
+  doc.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || a.getAttribute('href').startsWith('#/')) return;   // les routes de l'appli restent des routes
+    e.preventDefault();
+    let ancre = a.getAttribute('href').slice(1);
+    try { ancre = decodeURIComponent(ancre); } catch { /* ancre déjà en clair */ }
+    ancre = ancre.toLowerCase();
+    const cible = doc.querySelector(`[id="${CSS.escape(ancre)}"]`) || titres.find((t) => t.formes.has(ancre))?.h;
+    cible?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
 }
 
 /** Défile jusqu'au bloc contenant le passage recherché et le met en lumière. */

@@ -137,6 +137,8 @@ def selection():
 
 
 def en_html(texte):
+    # espaces insécables de la typographie française : jamais de « : » ou de « » » en début de ligne
+    texte = re.sub(r" ([:;!?»])", " \\1", texte).replace("« ", "« ")
     return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", texte)
 
 

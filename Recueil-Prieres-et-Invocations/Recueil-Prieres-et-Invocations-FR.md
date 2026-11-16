@@ -1,20 +1,21 @@
 # Recueil des Prières et Invocations
 
-*Compilation de prières, invocations, conjurations et bénédictions extraites de plusieurs ouvrages du domaine public : les Sixième et Septième Livres de Moïse (éd. New York 1880), les Secrets égyptiens d'Albert le Grand, la Bible éthiopienne (Les Livres Oubliés), ainsi que des prières anciennes réputées miraculeuses collectées séparément (saint Michel Archange, Exorcisme de Léon XIII, Psaume 91, Quinze Oraisons de Sainte Brigitte).*
+*Compilation de prières, invocations, conjurations et bénédictions extraites de plusieurs ouvrages du domaine public : les Sixième et Septième Livres de Moïse (éd. New York 1880), les Secrets égyptiens d'Albert le Grand, la Bible éthiopienne (Les Livres Oubliés), les Stations de Jérusalem du P. Adrien Parvilliers (éd. 1810) et sept autres livres de dévotion à la Passion et à la Vierge (1711-1919), ainsi que des prières anciennes réputées miraculeuses collectées séparément (saint Michel Archange, Exorcisme de Léon XIII, Psaume 91, Quinze Oraisons de Sainte Brigitte).*
 
-*Classement par besoin. Chaque prière reproduit fidèlement le texte de sa source, avec sa citation d'origine. Les noms divins et formules en hébreu, grec ou latin authentiques ne sont jamais traduits — ils sont conservés tels quels dans leur langue d'origine.*
+*Classement par besoin. Chaque prière reproduit fidèlement le texte de sa source, avec sa citation d'origine ; pour les éditions anciennes (1711-1843), seule l'orthographe est modernisée. Les noms divins et formules en hébreu, grec ou latin authentiques ne sont jamais traduits — ils sont conservés tels quels dans leur langue d'origine.*
 
 ---
 
 ## Table des matières
 
-1. [Prières de guérison](#pri-res-de-gu-rison) — 112 entrées
-2. [Prières de protection](#pri-res-de-protection) — 64 entrées
+1. [Prières de guérison](#pri-res-de-gu-rison) — 113 entrées
+2. [Prières de protection](#pri-res-de-protection) — 66 entrées
 3. [Prières pour la maison et les biens](#pri-res-pour-la-maison-et-les-biens) — 35 entrées
 4. [Prières de délivrance et d'exorcisme](#pri-res-de-d-livrance-et-d-exorcisme) — 29 entrées
 5. [Prières de prospérité et de faveur](#pri-res-de-prosp-rit-et-de-faveur) — 24 entrées
-6. [Invocations angéliques et divines](#invocations-ang-liques-et-divines) — 92 entrées
-7. [Bénédictions diverses](#b-n-dictions-diverses) — 40 entrées
+6. [Invocations angéliques et divines](#invocations-ang-liques-et-divines) — 95 entrées
+7. [Bénédictions diverses](#b-n-dictions-diverses) — 41 entrées
+8. [Prières de la Passion et du Chemin de croix](#pri-res-de-la-passion-et-du-chemin-de-croix) — 30 entrées
 
 ---
 
@@ -203,11 +204,46 @@
 
 > « Tiens le chien, trompe le rocher. » — *puis :* Cécité nocturne de N., fils de R., quitte N., fils de R., et perce la pupille du chien.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (traduction ; charme de tradition rabbinique, sans formule en langue originale citée)
+
+**Termes et traduction :**
+
+- « N., fils de R. » — emplacements à remplacer par le nom du malade et celui de son parent
+- « Tiens le chien, trompe le rocher » — formule de charme au sens obscur, non expliquée par la source
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : auprès du malade ; les morceaux de viande sont suspendus au montant de sa porte, et le chien les mange « en un lieu découvert »
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : prendre une corde faite du poil d'un animal, en attacher une extrémité au pied du malade et l'autre au pied d'un chien ; des enfants font du bruit derrière le chien et l'on dit la première formule ; prendre ensuite sept morceaux de viande de sept maisons différentes, que les habitants de chaque maison suspendent au montant de la porte du malade ; le chien mange cette viande en un lieu découvert ; le malade détache la corde et quelqu'un prononce la seconde formule
+
+</div>
+
 
 ### Charme contre la petite vérole
 *Source : « Cures magiques », 2 — Guérison par les charmes. Usage : charme prononcé contre la petite vérole (variole).*
 
 > « Épée tirée et fronde tendue. Son nom n’est pas Jacob, la douleur fait rage. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (traduction ; charme de tradition rabbinique, sans formule en langue originale citée)
+
+**Termes et traduction :**
+
+- « Jacob » — nom du patriarche biblique ; le sens de l'allusion (« Son nom n'est pas Jacob ») n'est pas expliqué par la source
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source (le charme est seulement cité « par exemple », sans geste associé)
+
+</div>
 
 
 ### Charme contre l’ivresse
@@ -215,17 +251,68 @@
 
 > « Comme cet onguent devient pur, ainsi que les sens deviennent clairs » ; — ou bien : « Comme la bonde devient nette, etc. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (traduction ; charme de tradition rabbinique, sans formule en langue originale citée)
+
+**Termes et traduction :**
+
+- « etc. » — la seconde formule est abrégée par la source : elle se complète sur le modèle de la première
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : oindre les paumes des mains et les plantes des pieds de la personne ivre d'un mélange d'huile et de sel, et dire la première formule ; ou bien poser la bonde d'un tonneau dans l'eau et dire la seconde
+
+</div>
+
 
 ### Charme pour la faiblesse féminine
 *Source : « Cures magiques », 4 — Application des charmes et des remèdes. Usage : formule répétée en faisant boire à une femme diverses décoctions (oignons, safran, cumin, sarments, etc.) contre la faiblesse féminine.*
 
 > « Relève-toi de ta maladie ! »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (traduction ; charme de tradition rabbinique, sans formule en langue originale citée)
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : la formule est redite à chaque remède donné à boire
+- Rituel : faire boire à la femme, en lui disant la formule : les têtes de trois oignons de Perse bouillies dans du vin ; ou une poignée de cumin, une poignée de safran et autant de fenugrec bouillis ensemble dans du vin ; ou l'eau où ont trempé soixante bondes de tonneaux de vin ; ou de jeunes pousses de sarments bouillies dans du vin
+
+</div>
+
 
 ### Dialogue rituel contre la cécité diurne
 *Source : « Cures magiques », 5 — Remèdes magiques contre diverses maladies, « Contre la cécité diurne ». Usage : rite de guérison au moyen de rate de génisses ; échange prononcé à la porte de la chambre du malade.*
 
 > « Aveugle ! donne-moi, que je mange. » — « Comment puis-je ouvrir ? Entre et mange ! »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (traduction ; charme de tradition rabbinique, sans formule en langue originale citée)
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : le malade est assis dans une chambre ; un homme se tient posté au-dehors
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : prendre sept morceaux de rate de sept génisses et les poser sur le vase dont le médecin se sert pour recueillir le sang de la saignée ; l'homme du dehors dit la première phrase, le malade répond la seconde ; après avoir mangé, il doit briser le plat, « sans quoi il deviendra lui-même aveugle »
+
+</div>
 
 
 ## Secrets égyptiens d'Albert le Grand
@@ -235,11 +322,48 @@
 
 > Le Christ, le Seigneur, allait par les champs, et rencontra une personne malade de paralysie. Le Christ, le Seigneur, parla : Où vas-tu, face froide ? La face ainsi interpellée répondit : Je veux entrer dans cet homme. Le Christ, le Seigneur, dit : Que veux-tu faire dans le corps de cet homme ? — Je veux briser ses os jusqu'à la mort, manger sa chair et boire son sang. Le Christ, le Seigneur, dit : Face paralysée, tu n'en feras rien ; ce sont des cailloux que tu devras dévorer, des herbes amères que tu cueilleras ; à un puits tu devras boire, et dedans tu devras sombrer. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « face froide », « face paralysée » (français) — nom sous lequel le mal est interpellé par le Christ dans le récit
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
+
 
 ### Lettre contre la crampe, la paralysie et l'apparition
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier (suite de « Pour la gangrène ou la mortification »). Usage : quiconque porte cette lettre sur soi et peut la réciter ne tombera plus malade de crampe, de paralysie ni d'apparition.*
 
 > C'était un vendredi que Notre-Seigneur fut torturé. Puisqu'il en est ainsi, que le Christ me délivre de la crampe, de la paralysie et de l'apparition. En second lieu, tu te tiendras tranquille, moitié du dos, jarret ou jambe, ou tout autre membre que je puisse posséder sur mon corps, qu'il soit engourdi, aveugle, souple ou pliant ; ainsi donc, crampe, paralysie ou apparition, tu ne peux aller plus loin : ainsi te le commande l'homme qui souffrit la mort sur la croix, Jésus-Christ, Lui qui par ses tortures amères et par sa mort s'est sacrifié. Tout peut se mouvoir — feuillage et herbes, toutes choses qui croissent sur la terre, comme aussi l'eau et le sang de notre cher Maître Jésus-Christ ; qu'il fasse ainsi à tous les chrétiens croyants qui se sont inclinés devant sa grande nature, tandis que le saint corps pendait à sa croix. C'est pourquoi les Juifs parlèrent : Maître, tu as d'abord soulagé la crampe, la paralysie et l'apparition ; mais Jésus répondit : Crampe, paralysie et apparitions, je n'en ai point. Que ce soit femme ou homme : ainsi m'assiste le Christ, la joie et la consolation de la sainte croix de Celui qui est ressuscité du sein de la corruption ; rompez le sortilège, sortez de vos ténèbres ! Par la joie qu'il causa à sa mère, Jésus de Nazareth, que Dieu me soit miséricordieux, à moi, pauvre pécheur. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « lettre » (français) — écrit protecteur que l'on porte sur soi
+- « apparition » (français, sens obscur) — mal nommé avec la crampe et la paralysie ; sens non précisé dans la source
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source (la lettre se porte sur la personne)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : porter la lettre sur soi, de manière à pouvoir la réciter à volonté ; trois signes de croix († † †) à la fin
+
+</div>
 
 
 ### Pour la gangrène de l'homme ou de la bête
@@ -270,11 +394,49 @@
 
 > Ver, je te conjure par les rayons de la sainte lumière du jour ; ver, je te conjure par les ombres mystiques de la nuit ; ver, je te conjure par ces cinq plaies ; ver, je te conjure par ces trois saints clous du Christ ; ver, je te conjure par la puissance du Dieu tout-puissant, que tu sois vert, bleu, blanc, noir ou rouge, que tu gises maintenant dans le doigt, raide et mort, et que cela te soit compté pour pénitence. † † † À réciter trois fois, et chaque fois que le très haut nom du Seigneur est répété, souffler sur le membre malade.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « ces cinq plaies » (français) — les cinq plaies du Christ en croix
+- « trois saints clous » (français) — les clous de la Crucifixion
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : réciter trois fois et, chaque fois que le très haut nom du Seigneur est répété, souffler sur le membre malade ; trois signes de croix († † †)
+
+</div>
+
 
 ### Pour les vers dans le corps
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : tuer les vers dans le corps.*
 
 > Dieu s'en alla sur un champ, sur une terre rouge. Il fit trois sillons, et trouva trois vers. Le premier était noir, l'autre était blanc, le troisième était rouge ; sur-le-champ, N. N., tous tes vers sont morts. † † † Passer trois fois le doigt autour du nombril, en prononçant les trois noms très saints.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « les trois noms très saints » (français) — le Père, le Fils et le Saint-Esprit
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : passer trois fois le doigt autour du nombril ; nombre de récitations non précisé
+- Rituel : passer trois fois le doigt autour du nombril en prononçant les trois noms très saints ; trois signes de croix († † †)
+
+</div>
 
 
 ### Pour la fièvre (charme du noyer)
@@ -282,11 +444,48 @@
 
 > Noyer, je viens à toi ; ôte-moi les soixante-dix-sept fièvres. J'y persisterai. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « soixante-dix-sept fièvres » (français) — nombre traditionnel de la formule ; la seconde version du livre dit « soixante-dix-sept fièvres diverses »
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : avant le lever du soleil
+- Lieu : devant un noyer
+- Fréquence / nombre de fois : trois fois
+- Rituel : écrire la formule sur un bout de papier et courir à un noyer ; couper un morceau d'écorce, glisser le papier dessous, réciter trois fois la formule, puis remettre l'écorce en place pour qu'elle se ressoude (consigne du livre source)
+
+</div>
+
 
 ### Pour le sweeny (langueur) dans tous les membres de l'homme ou de la bête
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : contre le sweeny (dépérissement) dans tous les membres.*
 
 > N. N. (ces N. signifient les noms de celui que nous entendons aider, et il faudra les prononcer, puis dire) : tu dépéris dans ta chair ; tu dépéris dans ton sang. N. N. (ici encore, on prononce le nom de baptême et le nom de famille), que la langueur quitte ta moelle ; que la langueur quitte tes os ; que la langueur quitte tes nerfs ; que la langueur quitte ton sang ; que la langueur soit ôtée de ta peau. N. N., langueur, va-t'en dans la mer sauvage, où il n'est ni homme ni bête, et ne puisse point te multiplier. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, anglais (« sweeny »)
+
+**Termes et traduction :**
+
+- « sweeny » (anglais) — glosé dans le titre de l'entrée : langueur, dépérissement d'un membre
+- « N. N. » (abréviation) — expliqué dans le texte même : prononcer le nom de baptême et le nom de famille de celui que l'on veut aider
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : prononcer le nom de baptême et le nom de famille du malade à chaque « N. N. », puis dire la formule ; trois signes de croix († † †) à la fin
+
+</div>
 
 
 ### Autre remède pour le sweeny
@@ -294,11 +493,48 @@
 
 > Sweeny du jarret, comme Dieu le Père ; sweeny du jarret, comme Dieu le Fils ; sweeny du jarret, comme Dieu le Saint-Esprit ! Sweeny du jarret (ou du bras), sois couché, comme pierre. † † † Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, anglais (« sweeny »)
+
+**Termes et traduction :**
+
+- « sweeny » (anglais) — glosé dans le titre de l'entrée : langueur, dépérissement d'un membre
+- « jarret » (français) — pli de la jambe derrière le genou ; à remplacer par « bras » selon le membre atteint
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : réciter trois fois, en nommant le jarret ou le bras ; trois signes de croix († † †)
+
+</div>
+
 
 ### Pour l'érysipèle ou feu de Saint-Antoine
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : contre l'érysipèle (feu de Saint-Antoine).*
 
 > Je me promenais par une forêt rouge, et dans la forêt rouge il y avait une église rouge, et dans l'église rouge se dressait un autel rouge, et sur l'autel rouge était posé un couteau rouge ; prends le couteau rouge et coupe du pain rouge. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « feu de Saint-Antoine » (français ancien) — autre nom de l'érysipèle, donné par le titre
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
 
 
 ### Pour le haish
@@ -331,11 +567,48 @@
 
 *Note du livre : à dire trois fois, et chaque fois, en répétant les trois saints noms, il faut souffler sur les brûlures, du corps vers l'extérieur.*
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « saint Laurent » (nom propre) — saint nommé dans la bénédiction des brûlures
+- « coursier » (français ancien) — cheval de selle
+- « les trois saints noms » (français) — le Père, le Fils et le Saint-Esprit
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois et, chaque fois, en répétant les trois saints noms, souffler sur les brûlures, du corps vers l'extérieur
+
+</div>
+
 
 ### Pour le feu sauvage de l'homme et de la bête
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : dissiper le feu sauvage, la gangrène, l'érysipèle et le sang caillé.*
 
 > Feu sauvage, brûlure sauvage, douleur et peine, sang caillé et gangrène, Dieu t'embrasse. Le Seigneur te sauve. Dieu est l'Être suprême. Lui seul peut dissiper et chasser le feu sauvage, la gangrène, l'érysipèle et le sang caillé ; et aussi faire disparaître toutes tes plaies, tout ce qui te fait souffrir. À dire trois fois, et chaque fois souffler les trois plus hauts attributs de la divinité sur les plaies.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « feu sauvage » (français ancien) — inflammation ardente de la peau, que la formule nomme avec l'érysipèle et la gangrène
+- « les trois plus hauts attributs de la divinité » (français) — non explicité dans la source ; les formules voisines disent « les trois saints noms » (le Père, le Fils et le Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois et, chaque fois, souffler les trois plus hauts attributs de la divinité sur les plaies
+
+</div>
 
 
 ### Pour les brûlures
@@ -343,11 +616,50 @@
 
 > Arrière, brûlure, défais le lien ; froide ou chaude, cesse la main. Dieu te sauve, N. N. ; ta chair, ton sang, ta moelle, tes os et toutes tes veines. Que tous soient sauvés, car brandons chauds et froids règnent. † † † À dire trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « brandon » (français ancien) — tison enflammé ; désigne ici l'ardeur de la brûlure ou de l'inflammation
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois en nommant la personne ; trois signes de croix († † †)
+
+</div>
+
 
 ### Autre remède pour les brûlures (Jésus et saint Pierre)
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : éteindre le brandon sauvage, chaud et ardent.*
 
 > Notre-Seigneur Jésus-Christ et saint Pierre marchaient par les champs. Ils virent et sentirent un brandon sauvage, chaud et ardent. Le Christ, de sa main puissante, éteignit à N. N. son brandon sauvage, chaud et ardent, en sorte que le feu ne s'élance plus et que cet élément devienne ami. Tout comme l'enfant de notre chère matrone redevint bien portant. † † † Trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « brandon » (français ancien) — tison enflammé ; désigne ici l'ardeur de la brûlure ou de l'inflammation
+- « matrone » (français ancien) — femme mariée, mère de famille ; « l'enfant de notre chère matrone » n'est pas explicité dans la source
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois en nommant la personne ; trois signes de croix († † †)
+
+</div>
 
 
 ### Pour arrêter le sang (les trois heures bienheureuses)
@@ -355,11 +667,49 @@
 
 > Trois heures bienheureuses ont été accordées à ce monde. Dans la première de ces heures, Dieu est né ; dans l'autre heure, Dieu est mort ; dans l'autre heure, cependant, Dieu est ressuscité. Maintenant, j'invoque les trois heures bienheureuses et je t'apaise, N. N., afin que ton eau et ton sang soient guéris de tout mal et de toutes blessures, et que désormais tu abondes en santé. † † † Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « trois heures bienheureuses » (français) — la naissance, la mort et la résurrection du Christ, énumérées dans la formule
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois en nommant la personne ; trois signes de croix († † †)
+
+</div>
+
 
 ### Pour les enflures
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : commander à l'enflure au nom de Jésus.*
 
 > Enflure, enflure, enflure, au nom de Jésus, je te commande de ne causer à N. N. pas plus de douleur que les trois clous n'en causèrent à notre Sauveur Jésus-Christ. Ces clous furent enfoncés dans ses mains et ses pieds par les Juifs méchants. † † † Trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « les trois clous » (français) — les clous de la Crucifixion
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois en nommant la personne ; trois signes de croix († † †)
+
+</div>
 
 
 ### Encore un autre remède pour les enflures
@@ -367,11 +717,48 @@
 
 > Bienheureux soit le jour, bienheureuse soit cette heure, où tu ne seras plus frappé d'enflures ni de furoncles, jusqu'à ce que la Vierge Marie travaille d'un autre fils. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « travaille d'un autre fils » (français ancien) — soit en travail d'enfant, enfante un autre fils
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
+
 
 ### Pour une bouche putride (charme de Job)
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : contre une bouche putride.*
 
 > Job, Job voyageait par le pays ; il portait une verge à la main ; alors Dieu, le Seigneur, lui apparut en vision, et parla : Job, Job, pourquoi te lamentes-tu, mon cher ? — Seigneur, pourquoi ne serais-je pas fort triste, puisque sauvage et putride est la langue, et la bouche de mon enfant ? † † † Trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « Job » (nom propre, hébreu) — personnage biblique éprouvé par la maladie
+- « verge » (français ancien) — baguette, bâton
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois ; trois signes de croix († † †)
+
+</div>
 
 
 ### Quand un os est tordu, disloqué ou foulé (pour l'homme et la bête)
@@ -379,11 +766,46 @@
 
 > Un cerf courait par une prairie pour brouter. Il allait à sa verte pâture quand, voilà ! il se foula la jambe sur une pierre. Mais Jésus, le Seigneur, vit la scène, et guérit, avec un onguent de saindoux et de graisse, sa plaie, et prestement le cerf courut, aussi vite qu'avant.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « saindoux » (français) — graisse de porc fondue
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source au-delà de la récitation
+
+</div>
+
 
 ### Autre remède pour la foulure
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : autre formule pour une jambe foulée.*
 
 > Moi ou toi, nous nous sommes foulé la jambe. Ils ont crucifié Jésus sur la croix. Si la crucifixion ne lui causa point de douleur, ta jambe ne souffrira point de cette foulure. † † † Trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « Moi ou toi » (français) — à dire selon que l'on parle pour soi ou pour autrui
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois ; trois signes de croix († † †)
+
+</div>
 
 
 ### Pour les yeux malades
@@ -414,6 +836,25 @@
 
 > Béni est le jour où Jésus-Christ est né ; béni est le jour où Jésus-Christ est mort ; béni est le jour où Jésus-Christ est ressuscité des morts. Ce sont là trois heures saintes ; par elles, N. N., j'arrête ton sang. Tes plaies n'enfleront ni ne suppureront ; cela n'arrivera pas plus que la Vierge Marie n'enfantera un autre fils. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « trois heures saintes » (français) — la naissance, la mort et la résurrection du Christ, énumérées dans la formule
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule en nommant la personne ; trois signes de croix († † †) à la fin
+
+</div>
+
 
 ### Pour arrêter le sang (les trois lys)
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : arrêter le sang.*
@@ -443,11 +884,47 @@
 
 > Ils sonnent le glas, et ce que je saisis maintenant, puisse-t-il bientôt guérir, et le mal que je saisis, emporte-le, comme le mort est couché dans la tombe. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « glas » (français) — sonnerie des cloches pour un mort
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : pendant que sonnent les cloches funèbres d'un enterrement (celui d'un homme si le malade est un homme, celui d'une femme si c'est une femme)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : à répéter aussi longtemps que sonnent les cloches
+- Rituel : en récitant, tenir toujours en main la partie malade ; pour les cors, passer les doigts dessus après les avoir taillés (consigne du livre source)
+
+</div>
+
 
 ### Pour les blessures fraîches
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : empêcher une blessure fraîche d'enfler et de suppurer.*
 
 > Fraîche est la blessure, béni est le jour ! heureuse l'heure où je t'ai trouvée à temps pour t'arrêter et te retenir, afin que tu n'enfles ni ne suppures jusqu'à ce que les montagnes se rencontrent. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « jusqu'à ce que les montagnes se rencontrent » (français) — tournure signifiant « jamais »
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
 
 
 ### Pour les violents maux de dents
@@ -455,11 +932,45 @@
 
 > Au premier coup sur le clou, appelez le nom de celui que vous entendez aider, et dites : Mal de dents, envole-toi ; au second coup : Mal de dents, cesse, douleur, apaise-toi ! † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : un lieu où ni soleil ni lune ne luisent jamais (par exemple les solives du bac d'une cave), vers le levant
+- Fréquence / nombre de fois : deux coups sur le clou, une parole à chaque coup
+- Rituel : prendre un clou neuf, piquer la dent jusqu'à ce qu'elle saigne, puis enfoncer le clou ; au premier coup, appeler le nom du malade et dire « Mal de dents, envole-toi » ; au second coup, dire la suite ; trois signes de croix († † †)
+
+</div>
+
 
 ### Pour la colique
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : contre la colique.*
 
 > La mère était en peine, la mère peinait et travaillait ; couchée contre ce mur même où Dieu les envoya tous. Au nom de Dieu, du Fils et du Saint-Esprit.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — formule entièrement en français, sans terme étranger à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source au-delà de la récitation
+
+</div>
 
 
 ### Pour l'épilepsie et la paralysie
@@ -499,17 +1010,71 @@
 
 > Dieu te salue et t'emporte, goutte froide, je te bannis en ce jour au nom de Dieu et du jour du Jugement dernier ; va-t'en, quitte cette moelle et ces os, disparais de cette chair et de ce sang, et je louerai notre Seigneur et Dieu.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « goutte froide » (français ancien) — forme de goutte que la formule bannit ; le titre l'associe à la paralysie
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source au-delà de la récitation
+
+</div>
+
 
 ### Remède sympathique contre la fièvre (le noyer, seconde version)
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : ôter les soixante-dix-sept fièvres, en glissant son nom écrit dans une entaille faite à un noyer avant le lever du soleil.*
 
 > Noyer, je viens à toi, ôte-moi les soixante-dix-sept fièvres diverses ; j'y persisterai au nom de Dieu, etc.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « etc. » (abréviation) — l'invocation « au nom de Dieu » n'est pas développée dans l'original
+- « soixante-dix-sept fièvres diverses » (français) — nombre traditionnel de la formule
+
+**Mode d'emploi :**
+
+- Heure : avant le lever du soleil
+- Lieu : devant un noyer
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : couper dans le noyer une pièce en longueur, écrire son nom sur un papier et le mettre dans l'entaille, dire la formule et, en la prononçant, remettre le copeau à sa place pour qu'il se ressoude à l'arbre
+
+</div>
+
 
 ### Pour la colique des petits enfants
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : soulager la brûlure de cœur et la colique des petits enfants ; répété trois fois.*
 
 > As-tu brûlure de cœur et colique ? Quitte cette côte, N. N., comme Jésus-Christ quitta sa crèche. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — selon le livre source, le nom de celui qui doit être soulagé
+- « brûlure de cœur » (français, calque) — brûlure d'estomac, aigreur
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : répéter trois fois en nommant l'enfant ; trois signes de croix († † †). Le livre source fait suivre une seconde formule (« Maintenant je sors au grand nom de Dieu… »), à dire trois fois en passant la main sur le mal
+
+</div>
 
 
 ### Pour guérir la hernie ou rupture
@@ -541,17 +1106,70 @@
 
 > La mère de Dieu cheminait par le pays, quand le Sauveur la rencontra avec sa troupe. Le Sauveur parla ainsi : Où vas-tu ? La Vierge Marie répondit : Je vais tourmenter les hommes. Le Sauveur dit : Non, tu ne le feras point. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « tranchées » (français ancien) — coliques aiguës
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois et, avec le pouce, tourner autour du corps ; trois signes de croix († † †)
+
+</div>
+
 
 ### Contre les vers dans le corps d'un homme (saint Pierre et Jésus)
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : tuer les vers dans le corps d'un homme ; trois fois.*
 
 > Saint Pierre et Jésus s'en allaient par le champ. Ils creusèrent trois sillons, où ils trouvèrent trois vers. L'un était blanc, l'autre était noir, le troisième était rouge. Désormais, N. N., tous tes vers sont morts. Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois en nommant la personne
+
+</div>
+
 
 ### Pour le mal de dents (saint Pierre sous le chêne)
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : contre le mal de dents ; trois fois de suite, avec les trois noms suprêmes, répété trois jours de suite.*
 
 > Saint Pierre se tenait sous un chêne. Alors notre bien-aimé Rédempteur parla à Pierre : Pourquoi es-tu triste et las ? Pierre répondit : Pourquoi ne serais-je pas triste et dans l'effroi, puisque toutes les dents pourrissent dans ma tête ? Sur quoi notre Seigneur Jésus-Christ parla à Pierre : Pierre, hâte-toi vers le recoin frais et solitaire ; là coule une eau claire, dans un ruisseau de montagne. Prends de cette eau dans ta bouche gâtée, et recrache-la dans le ruisseau courant. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « les trois noms suprêmes » (français) — le Père, le Fils et le Saint-Esprit
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois de suite, répété trois jours de suite
+- Rituel : dire trois fois de suite en prononçant à chaque fois les trois noms suprêmes ; recommencer trois jours de suite
+
+</div>
 
 
 ### Pour apaiser les douleurs
@@ -563,11 +1181,49 @@
 
 > Change de place, et ressaisis les sens : sois libre, sois ici et là ! Dieu perçoit sa joie et sa gloire. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « Jonas » (nom propre, hébreu) — nom biblique donné à l'aveugle de la formule ; non explicité dans la source
+- « délié » (français) — défaire l'effet de la première formule
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la première formule en nommant la personne, avec trois signes de croix († † †) ; quand il faut délier, dire la seconde formule, avec trois signes de croix
+
+</div>
+
 
 ### Pour l'influenza, le mal de dents et le mal de tête
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : tirer la maladie du corps ; à dire trois fois.*
 
 > Je t'implore, par le Dieu vivant, que tu tires la maladie du corps de N. N., et qu'elle lui fasse aussi peu de mal qu'il fit mal au Seigneur Jésus d'être crucifié ; ainsi te le commandent Dieu le Père, le Fils et le Saint-Esprit. À dire trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, italien (« influenza », dans le titre)
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « influenza » (italien) — « influence » ; nom de la grippe, employé dans le titre
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois en nommant la personne
+
+</div>
 
 
 ### Comment une sage-femme de Nuremberg arrêtait le sang des malades
@@ -575,11 +1231,47 @@
 
 > Jésus né à Bethléem, Jésus crucifié à Jérusalem : aussi vrai que ces paroles sont vraies, pour bien entendre N. N. (nommez ici celui que vous désirez aider), que ton sang s'arrête maintenant, au nom de Dieu le Père, du Fils et du Saint-Esprit.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — expliqué dans le texte même : nommer celui que l'on désire aider
+- « Nuremberg » (nom propre) — ville d'Allemagne, citée dans le titre
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule en nommant le malade
+
+</div>
+
 
 ### Pour arrêter le sang de quelqu'un dont on ne connaît que le nom
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : arrêter le sang à distance, en ne connaissant que le nom.*
 
 > Trois roses sont sous le cœur de notre Maître bien-aimé : la première est humilité, la seconde douceur. Ô sang, chez N. N., arrête-toi : c'est ce que demande notre Seigneur, et sa volonté. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : à distance : il suffit de connaître le nom de la personne
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule en nommant la personne ; trois signes de croix († † †)
+
+</div>
 
 
 ### Pour les brûlures (le Christ crucifié)
@@ -587,11 +1279,47 @@
 
 > Je me suis brûlé — le Christ Seigneur fut crucifié. Si le crucifiement ne lui fit point de mal, la brûlure ne te fera point de mal. † † † Mais si vous le faites pour une autre personne, parlez ainsi : Tu t'es brûlé, N. N.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : auprès du brûlé ou à distance, pourvu que l'on sache son nom
+- Fréquence / nombre de fois : non précisé dans la source (le beurre se garde neuf jours)
+- Rituel : dire la formule pour soi ou, pour une autre personne, « Tu t'es brûlé, N. N. » ; trois signes de croix († † †) ; le livre source ajoute : passer du beurre non lavé en rond sur l'endroit brûlé, puis mettre ce beurre neuf jours dans un lieu calme et retiré
+
+</div>
+
 
 ### Quand un enfant est ensorcelé
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : guérir un enfant ensorcelé ; se tenir avec l'enfant face au soleil du matin.*
 
 > Sois le bienvenu au nom de Dieu, soleil, d'où tu rayonnes si clair ; aide-moi, ainsi que mon cher enfant, et que mes chants coulent sereinement. À Dieu le Père résonne ma louange ; aidez-moi à louer le Saint-Esprit, afin qu'il rende la santé à mon enfant ; je loue l'armée céleste. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « armée céleste » (français) — les anges, la milice du ciel
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : le matin
+- Lieu : face au soleil du matin
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : se tenir avec l'enfant face au soleil du matin et dire la formule ; trois signes de croix († † †)
+
+</div>
 
 
 ### Pour les pieds malades
@@ -702,17 +1430,71 @@
 
 > Ver du cœur, ver des fruits et colique, je vous commande, par le saint jugement du Seigneur, de rester tranquillement couchés et de ne jamais bouger ni demeurer, jusqu'à ce qu'on entende de nouveau parler de la mère de Dieu.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « ver du cœur », « ver des fruits » (français) — noms donnés aux vers que la formule conjure ; sens non précisé dans la source
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source au-delà de la récitation
+
+</div>
+
 
 ### Pour la colique
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : enjoindre à la colique de fuir de la chair et du sang.*
 
 > Colique, je t'embrasse ; colique, je t'entoure ; je t'enjoins de fuir maintenant de cette chair et de ce sang. Que Dieu te garde, sang et chair, l'armée céleste ; que Dieu le Saint-Esprit te sauve.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « armée céleste » (français) — les anges, la milice du ciel
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source au-delà de la récitation
+
+</div>
+
 
 ### Pour les bouffées et les douleurs névralgiques de l'homme et de la bête
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : bannir flux et douleurs névralgiques.*
 
 > Flux et afflux, je te conjure de fuir à trois brasses sous la terre : ainsi prie N. N. le Seigneur, que le mal disparaisse et soit banni désormais, jusqu'à ce que la mère de Dieu enfante un autre fils ; et ainsi ta douleur disparaîtra, je le jure. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « flux et afflux » (français ancien) — fluxion, afflux d'humeurs ; le titre parle de bouffées et de douleurs névralgiques
+- « brasse » (français) — ancienne mesure de longueur, l'envergure des deux bras
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule en nommant la personne ; trois signes de croix († † †)
+
+</div>
 
 
 ### Pour l'influenza dans les yeux de l'homme ou de la bête
@@ -722,11 +1504,47 @@
 >
 > Priez le Notre Père, un credo, et : aide-moi, secoureur, bénis dans les angoisses et la détresse.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, latin, italien
+
+**Termes et traduction :**
+
+- « influenza » (italien) — « influence » ; nom de la grippe, appliqué ici à un mal des yeux
+- « credo » (latin) — « je crois » ; le Symbole de la foi chrétienne
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule, avec trois signes de croix († † †), puis prier le Notre Père, un credo et l'invocation « aide-moi, secoureur, bénis dans les angoisses et la détresse »
+
+</div>
+
 
 ### Pour la paralysie
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : chasser la paralysie ; trois vendredis de suite, à chaque fois répété trois fois.*
 
 > Dieu te salue, toi, froide, froide face ; au nom de Dieu et du jour du jugement, par Dieu et le Saint-Esprit, tu dois partir de cette chair et de ce sang, au nom de Dieu le Père, du Fils et du Saint-Esprit.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « froide face » (français) — nom sous lequel la paralysie est interpellée
+
+**Mode d'emploi :**
+
+- Heure : le vendredi
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois vendredis de suite, trois fois à chaque fois
+- Rituel : réciter la formule trois fois, trois vendredis de suite
+
+</div>
 
 
 ### Un verset pour le ver du cheveu
@@ -734,11 +1552,48 @@
 
 > Dieu le Seigneur s'en alla par un champ fertile ; il fit trois sillons, il prit trois vers. Le premier est le ver de bataille, l'autre le ver de moucheron, le troisième est le ver du cheveu. Ver de bataille, ver de moucheron et ver du cheveu, sortez en hâte de cette chair. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « ver de bataille », « ver de moucheron », « ver du cheveu » (français) — noms des trois vers de la formule ; sens non précisé dans la source
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
+
 
 ### Pour la goutte ou le sweeny de l'homme et de la bête
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : contre la goutte et le sweeny.*
 
 > Si tu as la goutte dans le corps, entre peau et chair, alors que t'aident Dieu le Père, le Fils et le Saint-Esprit. Aussi peu que Dieu le Père fut goutteux, aussi peu tu seras goutteux ; la Sainte Trinité non plus n'eut la goutte : que ceci soit, pour la goutte soixante-dix-sept fois répétée, une bonne cure. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, anglais (« sweeny », dans le titre)
+
+**Termes et traduction :**
+
+- « sweeny » (anglais) — langueur, dépérissement d'un membre
+- « soixante-dix-sept fois » (français) — nombre cité dans la formule elle-même
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
 
 
 ### Quand vous avez un membre foulé
@@ -746,11 +1601,47 @@
 
 > Ils ont couronné le Sauveur sur la sainte croix. Cela ne lui fit pas de mal. Cela ne lui causa point de douleur. Ainsi tes plaies et tes douleurs ne te feront point souffrir. Redeviens sain. † † † Dites trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois ; trois signes de croix († † †)
+
+</div>
+
 
 ### Quand un enfant est attaqué
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : à dire en suspendant au cou de l'enfant, à une heure impaire, les copeaux, le sel, le pain et la barbe de bouc, en appelant le nom de l'enfant.*
 
 > Ceci je suspends en gage de rançon ; au nom de Dieu le Père, du Fils et du Saint-Esprit.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « attaqué » (français) — sens non précisé dans la source
+- « heure impaire » (français) — heure de rang impair
+- « fil non blanchi » (français) — fil écru
+
+**Mode d'emploi :**
+
+- Heure : à une heure impaire
+- Lieu : au cou de l'enfant
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : sans bruit, couper par en dessous trois coins d'un bord de table (un copeau par coin), y joindre un grain de sel, un peu de pain et un peu de barbe de bouc ; suspendre le tout au cou de l'enfant avec un fil non blanchi, en appelant son nom et en disant la formule
+
+</div>
 
 
 ### Pour arrêter le sang (les trois roses sur la tombe du Sauveur)
@@ -758,11 +1649,45 @@
 
 > Il se dressait trois roses sur la tombe de notre Sauveur — la première est douce, l'autre est bonne, la troisième arrêtera ton sang. † † † Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois ; trois signes de croix († † †)
+
+</div>
+
 
 ### Pour les enflures (conjuration par la sainte croix)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : contre les enflures ; à réciter trois fois par vingt-quatre heures.*
 
 > Ô toi enflure ! ô toi enflure ! ô toi enflure ! ô toi partie blessée ! Je te conjure maintenant, pour l'amour de la sainte croix sur laquelle le Christ notre Seigneur a si humblement souffert, par les cinq saintes plaies de notre Seigneur Jésus, qui jamais n'enflent et jamais ne suppurent, et ne causent ni gangrène ni suppuration. À réciter trois fois par vingt-quatre heures.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « les cinq saintes plaies » (français) — les cinq plaies du Christ en croix
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois par vingt-quatre heures
+- Rituel : réciter la formule trois fois par vingt-quatre heures
+
+</div>
 
 
 ### Pour l'érysipèle (arrêt du feu sauvage)
@@ -770,11 +1695,47 @@
 
 > Dieu l'accorde, Dieu le Père, Dieu le Fils et Dieu le Saint-Esprit. Toi, feu sauvage, je t'arrête ; à cette fin aide-moi, cher Seigneur Jésus-Christ, afin que nul ne puisse te secourir ; feu sauvage, fuis, comme si tu étais son propre fils. Feu sauvage, je suis l'homme qui peut te contraindre à cesser. † † † Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « feu sauvage » (français ancien) — inflammation ardente de la peau, que la formule nomme avec l'érysipèle et la gangrène
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire trois fois ; trois signes de croix († † †)
+
+</div>
+
 
 ### Pour arrêter le sang (les trois heures bénies, seconde version)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : arrêter un saignement et guérir les plaies.*
 
 > N'était-ce pas une heure heureuse quand Jésus-Christ est né ? n'était-ce pas une heure fortunée quand Jésus-Christ est ressuscité des morts ? Ces trois heures bénies arrêtent ton saignement et guérissent tes plaies, afin qu'elles n'enflent ni ne suppurent, et que dans trois ou neuf jours tu sois rétabli. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « trois heures bénies » (français) — la formule ne cite que la naissance et la résurrection du Christ ; la première version y joint sa mort
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
 
 
 ### Formule pour une plaie (à la suite de la préparation des limaces)
@@ -805,11 +1766,46 @@
 
 > Trois fleurs se dressent sur la tombe du Sauveur Jésus-Christ. L'une signifie la bonté de Dieu, l'autre l'humilité, la troisième la volonté de Dieu. Eau, arrête-toi. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « hydropisie » (français ancien) — accumulation d'eau dans le corps
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
+
 
 ### Quand une personne a le crâne ouvert
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : apaiser une tête tourmentée par l'invocation de la Sainte Trinité.*
 
 > Lève ta tête vers le ciel. Je regarde dans les royaumes d'en haut, je vois avec amour la maison de Dieu. Elle me regarde, la Sainte Trinité, qui peut apaiser ma tête tourmentée. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
 
 
 ### Pour le prolapsus
@@ -817,11 +1813,48 @@
 
 > Trois femmes sont assises sur le sable, elles tiennent des intestins dans leurs mains — d'homme, de cheval ou de bétail ; la première matrone le remue, la seconde le referme, la troisième le remet en forme. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (terme médical latin dans le titre)
+
+**Termes et traduction :**
+
+- « prolapsus » (latin médical) — descente d'un organe
+- « matrone » (français ancien) — femme mariée, mère de famille
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
+
 
 ### Pour le marasme des enfants
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : porter l'enfant le matin vers le soleil levant et dire cette prière.*
 
 > Sois le bienvenu au nom de Dieu, toi rayon de soleil ; d'où viens-tu si doux ? aide-moi, ainsi que mon cher enfant. Dieu le Père céleste, prie, afin qu'il aide mon enfant. Supplie le Saint-Esprit, afin que par l'armée céleste il rende à mon enfant son sang et sa chair naturels.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « marasme » (français ancien) — dépérissement, maigreur extrême
+- « armée céleste » (français) — les anges, la milice du ciel
+
+**Mode d'emploi :**
+
+- Heure : le matin
+- Lieu : vers le soleil levant
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : porter l'enfant le matin vers le soleil levant, puis dire la prière
+
+</div>
 
 
 ### Pour une tête ouverte
@@ -829,17 +1862,69 @@
 
 > Que le nom de Dieu protège maintenant ta tête. J'ai regardé par la fenêtre, et j'ai vu la maison de Dieu ; j'ai vu un homme pur et blanc, qui peut bénir ta tête et t'accorder la félicité. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
+
 
 ### Pour arrêter le sang (les trois roses sur le champ de Dieu)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : arrêter le sang.*
 
 > Trois roses se dressaient sur le champ de Dieu — l'une s'appelle humilité, l'autre douceur, la troisième arrête le sang. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
+
 
 ### Pour la gangrène, chaude ou froide
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : bénir le brandon froid et le chaud contre la gangrène.*
 
 > Notre Seigneur Jésus-Christ allait par le pays. Il bénit le brandon froid et le chaud, afin que le brandon chaud ne le brûle point, et ne s'empare pas du corps jusqu'à ce que la mère de Dieu enfante un autre fils. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « brandon » (français ancien) — tison enflammé ; désigne ici l'ardeur de la brûlure ou de l'inflammation
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
 
 
 ### Pour le flux, le catarrhe et la sorcellerie
@@ -849,11 +1934,49 @@
 >
 > Ô Dieu ! je ne sais ce qui t'est arrivé. Que Dieu le Père t'aide, et notre cher Seigneur Jésus-Christ. Hélas ! hélas ! je ne sais ce qui t'est arrivé. Que Dieu le Fils t'aide, et notre cher Seigneur Jésus-Christ. Ah, Dieu ! je ne sais ce qui t'est arrivé. Que Dieu le Saint-Esprit t'aide, et notre bien-aimé Seigneur Jésus-Christ. Avec Dieu le Père je te cherche, avec Dieu le Fils je te trouve, avec Dieu le Saint-Esprit je chasse ta toux, que tu sois paralysie, vision ou sorcellerie ; sois guéri en ce jour même. Guéris, guéris ! vite et promptement, comme le soleil et la lune qui courent vite, et le vent, et l'Évangile qui se répand vite, que le prêtre lit au temps de la messe. † † † À dire trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « flux » (français ancien) — écoulement, fluxion
+- « catarrhe » (français ancien) — rhume, écoulement d'humeurs
+- « vision » (français) — mal nommé avec la paralysie et la sorcellerie ; sens non précisé dans la source
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : parler au nom de Dieu le Père, du Fils et du Saint-Esprit, puis dire la formule trois fois ; trois signes de croix († † †)
+
+</div>
+
 
 ### Pour guérir les blessures de l'homme, du bétail ou du cheval (la bardane liée)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : guérir furoncles, plaies, goutte et enflures, en liant un pied de bardane de trois nœuds aux noms de la Trinité.*
 
 > Bardane, je te lie, afin que tu guérisses la blessure de cet homme (ou de cette bête, selon le cas), que ce soient furoncles, plaies, goutte, enflures, ou quoi que ce soit. Doublez le fil, et tournez autour du pied, là où il est le plus épais, au nom de Dieu le Père, et faites un nœud ; puis répétez la même chose au nom de Dieu le Fils, et faites un autre nœud ; et répétez le même geste en disant : au nom du Saint-Esprit, et faites encore un nœud, et dites alors : Ce que toi et moi ne pouvons guérir, que la Sainte Trinité le guérisse.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « bardane » (français) — plante à larges feuilles et à fruits accrochants
+- « pied » (français) — le plant, la tige de bardane
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : dans la maison, puis dans un endroit où l'air ne circule pas
+- Fréquence / nombre de fois : trois nœuds, un pour chaque personne de la Trinité
+- Rituel : couper un pied de bardane et le laisser se flétrir dans la maison ; prendre un fil d'un dévidoir jamais lavé et dire la formule ; doubler le fil, le tourner autour du pied là où il est le plus épais et faire trois nœuds, au nom du Père, du Fils, puis du Saint-Esprit ; dire la phrase finale, puis mettre le pied dans un endroit où l'air ne circule pas
+
+</div>
 
 
 ### Pour les membres suppurants (sweeny) de l'homme ou de la bête
@@ -907,11 +2030,47 @@
 
 > Ô toi flux et afflux sauvage et maudit, tu as déjà fait rage dans ce sang et cette chair ; disparais maintenant de cette chair et de ce sang, au nom du Père, du Fils et du Saint-Esprit.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « flux et afflux » (français ancien) — écoulement et afflux de sang
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; le livre source ajoute un remède : un verre de vinaigre, du poivre et un peu de safran
+
+</div>
+
 
 ### Pour la colique, si l'on connaît seulement le nom du malade
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : guérir la colique et la matrice à distance.*
 
 > Une corne de cerf, un morceau de croûte de pain, un verre de vin rouge. Ces trois pièces, N. N., seront pour ta colique et ta matrice. Matrice si bonne, matrice sang de Dieu, matrice retourne à ta place, matrice reviens en toute bonne grâce, ou ta chair et ton sang entreront dans la tombe. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer le nom de la personne à secourir
+- « matrice » (français ancien) — utérus ; ici le mal de matrice, associé à la colique
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : à distance : il suffit de connaître le nom du malade
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule en nommant le malade ; trois signes de croix († † †) ; la formule nomme une corne de cerf, une croûte de pain et un verre de vin rouge sans dire s'il faut les employer
+
+</div>
 
 
 ### Contre l'air empoisonné et la pestilence (carré SATOR)
@@ -951,6 +2110,25 @@
 
 > Notre cher Seigneur Jésus-Christ brise peau et vésicules par son saint souffle, qui émana de ses saints côtés lorsqu'il fut placé sur la croix. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « vésicules » (français) — petites cloques
+- « les trois très hauts noms » (français) — le Père, le Fils et le Saint-Esprit
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : prononcer trois fois la formule et souffler trois fois sur les yeux, en prononçant les trois très hauts noms
+
+</div>
+
 
 ### Pour guérir les blessures
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : guérir les blessures ; trois fois.*
@@ -980,6 +2158,24 @@
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : contre la jaunisse ; récité trois fois.*
 
 > Eau, ne coule pas, à moins que tu ne m'offres de croître, et répète sept et soixante-dix-sept fois le coup. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « sept et soixante-dix-sept fois » (français) — nombre cité dans la formule elle-même ; sens obscur
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : réciter trois fois ; trois signes de croix († † †)
+
+</div>
 
 
 ### Pour arrêter le sang, si la personne qui saigne est absente
@@ -1011,11 +2207,46 @@
 
 > Sang, oublie ton flux et ton cours, et que le Seigneur oublie celui qui porte faux témoignage et juge avec partialité devant le tribunal, sciemment et volontairement. Au nom de Dieu le Père, le Fils et le Saint-Esprit.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « bête muette » (français ancien) — animal
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source (pour une bête, se placer tout près d'elle ou prononcer son nom)
+- Fréquence / nombre de fois : trois fois
+- Rituel : réciter trois fois ; pour une bête muette, prononcer son nom ou se placer tout près d'elle
+
+</div>
+
 
 ### Remède approuvé pour l'érysipèle (l'escarboucle brûlante)
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : bannir l'érysipèle en tenant le visage près des plaies ; en prononçant les trois très saints noms, souffler au-dehors par-dessus l'érysipèle.*
 
 > Ô toi, escarboucle toute brûlante et enflammée, étincelle de feu, comme te voilà chaude, comme te voilà sombre ! Avec l'aide de Dieu je te cherche, avec Dieu le Fils je te trouve, avec Dieu le Saint-Esprit je te bannis. Au nom de Dieu le Père, de Dieu le Fils et de Dieu le Saint-Esprit.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « escarboucle » (français ancien) — pierre rouge vif ; image de la plaque rouge et brûlante de l'érysipèle
+- « les trois très saints noms » (français) — le Père, le Fils et le Saint-Esprit
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : le visage tout près des plaies
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : prononcer la formule en tenant le visage près des plaies ; en prononçant les trois très saints noms, souffler au-dehors par-dessus l'érysipèle
+
+</div>
 
 
 ### Pour chasser les verrues
@@ -1023,11 +2254,48 @@
 
 > Disparais dans l'éther flamboyant, salamandre ! Coulez ensemble, avancez, et finissez ainsi, au nom de Dieu le Père, de Dieu le Fils et de Dieu le Saint-Esprit.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « salamandre » (français) — animal que la tradition fait vivre dans le feu
+- « éther » (français) — l'air le plus haut, le ciel
+- « les trois très saints noms » (français) — le Père, le Fils et le Saint-Esprit
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : au-dessus des verrues
+- Fréquence / nombre de fois : trois fois
+- Rituel : dire la formule au-dessus des verrues, trois fois, et chaque fois, en prononçant les trois très saints noms, souffler sur les verrues
+
+</div>
+
 
 ### Pour chasser la goutte et la névralgie
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : chasser la goutte et le flux ; à chaque saint nom, passer la main au-dessus des pieds de haut en bas, trois fois sur chaque pied malade.*
 
 > Les cloches bientôt sonneront et tinteront, carillonnant la fin de la goutte et du flux, afin que vous n'étreigniez plus ma vie ; cette douleur affreuse n'est pas à sa place ; va-t'en, pars, sois maintenant couchée dans ta tombe, que je n'aie plus à te craindre ; que me l'accordent Dieu le Père, Dieu le Fils et Dieu le Saint-Esprit.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « flux » (français ancien) — fluxion, afflux d'humeurs
+- « névralgie » (français) — douleur sur le trajet d'un nerf (titre)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois sur chaque pied si le mal est aux deux pieds
+- Rituel : en prononçant chacun des saints noms, passer la main au-dessus des pieds, de haut en bas ; pour une douleur névralgique, passer les mains recourbées vers l'extérieur au-dessus du siège de la douleur
+
+</div>
 
 
 ### Pour extirper les cors
@@ -1036,6 +2304,24 @@
 > Que ce que je touche disparaisse, que ce que je tiens s'en aille comme le mort dans le tombeau, au nom de Dieu le Père, le Fils et le Saint-Esprit.
 
 *Note du livre : aussi longtemps que sonnent les cloches, continuer à passer le doigt sur le cor et dire constamment : « Que ce que je touche disparaisse comme le mort dans la tombe », trois fois, en prononçant toujours les trois très hauts noms.*
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « glas » (français) — sonnerie des cloches pour un mort
+- « les trois très hauts noms » (français) — le Père, le Fils et le Saint-Esprit
+
+**Mode d'emploi :**
+
+- Heure : pendant le glas d'un enterrement (celui d'un homme pour un homme, celui d'une femme pour une femme)
+- Lieu : assis dans sa chambre à coucher
+- Fréquence / nombre de fois : aussi longtemps que sonnent les cloches ; le refrain trois fois
+- Rituel : amollir d'abord le cor dans un bain de pieds et le couper au plus près ; ôter le bas, passer l'index sur le cor et dire la formule ; tant que sonnent les cloches, continuer à passer le doigt et redire « Que ce que je touche disparaisse comme le mort dans la tombe », en prononçant toujours les trois très hauts noms
+
+</div>
 
 
 ### Pour toutes sortes de paralysies (amulette de sainte Anne)
@@ -1066,11 +2352,49 @@
 
 > Feu sauvage, brandon sauvage, flux et douleurs, sang coagulé et gangrène, je t'embrasse ; que le Seigneur notre Dieu t'embrasse, lui l'être le plus sublime, qui seul peut chasser le feu sauvage, le brandon sauvage, le flux et la douleur, la douleur coagulée et la gangrène, ainsi que tous autres maux. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « feu sauvage » (français ancien) — inflammation ardente de la peau, que la formule nomme avec l'érysipèle et la gangrène
+- « brandon » (français ancien) — tison enflammé ; désigne ici l'ardeur de la brûlure ou de l'inflammation
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; trois signes de croix († † †) à la fin
+
+</div>
+
 
 ### Contre le feu Saint-Antoine
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : chasser le flux ; à réciter trois fois.*
 
 > Flux, je te cherche avec Dieu le Père ; flux, je te cherche avec Dieu le Fils ; flux, je te cherche avec Dieu le Saint-Esprit. Je te chasse au nom du Saint-Esprit. † † † À réciter trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « feu Saint-Antoine » (français ancien) — autre nom de l'érysipèle
+- « flux » (français ancien) — fluxion, afflux d'humeurs
+- « † † † » (signe) — les trois signes de croix de l'original
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : réciter trois fois ; trois signes de croix († † †)
+
+</div>
 
 
 ### Contre le mal de matrice ou la colique, quand le malade n'est pas présent
@@ -1101,11 +2425,46 @@
 
 > Trois lys croissent sur ton cœur : le premier se nomme Dieu le Père, l'autre Dieu le Fils, le troisième la volonté de Dieu. Je commande au sang du cœur de s'arrêter. Au nom de Dieu le Père, de Dieu le Fils et de Dieu le Saint-Esprit.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « sang du cœur » (français) — sens non précisé dans la source
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois
+- Rituel : répéter trois fois avec le nom du malade, les mains posées l'une sur l'autre, les pouces en croix
+
+</div>
+
 
 ### Quand un homme ou une bête est en danger de devenir aveugle
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : bénir les yeux menacés de cécité ; souffler trois † † † dans les yeux, au nom de Dieu le Père, le Fils et le Saint-Esprit.*
 
 > Trois pauvres aveugles étaient assis sur le chemin de Dieu ; alors parla notre bien-aimé Seigneur Jésus-Christ : Pauvres aveugles, pourquoi êtes-vous assis là ? — Nous sommes assis ici parce que nous ne pouvons voir le Tout-Puissant et ne pouvons le connaître. Alors parla de nouveau notre bien-aimé Seigneur Jésus-Christ, de sa bouche et de son souffle : Je vous bénirai tous pour votre brand de feu, et vous bénirai pour arme et armure, pour le blanc et pour le jaune, pour chute, coupure et clous, afin qu'il s'en aille, comme Judas quitta le jardin, et comme s'en alla cet homme qui tordit la corde dont les méchants lièrent notre Sauveur quand il fut attaché à la croix. Je ne sais ce qui t'est advenu ; que ceci soit ta rançon pour l'amour du Christ.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « brand de feu » (terme ancien, calque de l'allemand « Brand ») — brûlure, feu ; ici mal brûlant de l'œil (sens exact non précisé dans la source)
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois souffles dans les yeux ; nombre de récitations non précisé dans la source
+- Rituel : dire la formule (« Parlez ainsi »), puis souffler trois fois († † †) dans les yeux, au nom de Dieu le Père, le Fils et le Saint-Esprit
+
+</div>
 
 
 ### Pour empêcher une plaie de faire mal
@@ -1115,17 +2474,72 @@
 >
 > Je te place là, afin que tu attires l'eau goutteuse, l'hydropisie et la suppuration, et tout ce qui pourrait nuire à la plaie. † † † Amen. Récitez le Notre Père, et ayez confiance en Dieu.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « marasme » (français ancien, médecine) — dépérissement, consomption
+- « hydropisie » (français ancien, médecine) — accumulation d'eau dans les tissus, enflure
+- « eau goutteuse » (expression ancienne) — humeur aqueuse de la plaie (sens exact non précisé dans la source)
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source, sinon que le fil est déposé « dans le coin droit, vers le soleil »
+- Fréquence / nombre de fois : première formule récitée trois fois ; fil passé trois fois autour de la plaie ; seconde formule : nombre non précisé
+- Rituel : réciter trois fois « Les plaies, je vous lie en trois noms… » ; passer un fil trois fois autour de la plaie, le mettre dans le coin droit, vers le soleil, et dire « Je te place là… » ; tracer les trois signes de croix († † †) ; réciter le Notre Père et avoir confiance en Dieu
+
+</div>
+
 
 ### Comment apaiser les douleurs d'une plaie fraîche
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : apaiser les douleurs d'une plaie fraîche.*
 
 > Notre bien-aimé Seigneur Jésus-Christ eut bien des plaies et des blessures, mais jamais ne les fit bander. Elles ne s'envenimèrent point, ne suppurèrent point, ne s'ulcérèrent point. Jonas était aveugle, quand moi, l'enfant céleste, je lui dis : Aussi vrai que les cinq saintes plaies furent infligées, et ne se caillèrent ni ne suppurèrent — d'elles je prends eau et sang, qui pour toutes blessures et tous maux sont bons. Saint est l'homme qui peut guérir toutes plaies et tous maux. † † † Amen.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « Jonas » (nom propre biblique) — nom cité tel quel par la formule, sans autre explication dans la source
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule pour une plaie fraîche ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Un art pour arrêter le sang, qui est bon en tout temps
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : arrêter le sang sitôt qu'on s'est coupé ou blessé.*
 
 > Ô plaies bienheureuses ! ô heure bienheureuse ! béni soit le jour où le Christ est né. Au nom de † † † Amen.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « Au nom de † † † » (signe) — « au nom du Père, du Fils et du Saint-Esprit » ; chaque croix de l'original tient lieu d'un des trois noms et marque un signe de croix
+
+**Mode d'emploi :**
+
+- Heure : sitôt que l'on s'est coupé ou blessé
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : dire la formule aussitôt après la blessure ; faire les trois signes de croix aux trois noms
+
+</div>
 
 
 ### Pour guérir un os brisé chez une bête, sans avoir vu la blessure
@@ -1156,11 +2570,47 @@
 
 > T'es-tu foulé, tordu ou surmené ? Les entorses ou faux pas ne te feront jamais mal. Notre Seigneur Jésus fut crucifié innocent, et cela ne lui fit point de mal ; ainsi les entorses et les membres tordus ne te feront jamais le moindre mal. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : appeler la bête par son nom, puis dire la formule ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Pour tuer les vers du sabot chez le bétail
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : tuer les vers du sabot chez le bétail.*
 
 > Le Christ, le Seigneur, cheminait sur le champ, sur le champ de Joseph ; il ouvrit trois sillons, il attrapa trois vers ; le premier était blanc, l'autre était noir, et le troisième était mort ; et par là, N. N., tous tes vers sont morts. † † † Trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « champ de Joseph » (nom propre) — lieu du récit, sans autre explication dans la source
+- « N. N. » (abréviation) — insérer ici le nom de la bête
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Trois fois. »)
+- Rituel : réciter la formule en nommant la bête ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Pour le pis enflé
@@ -1168,17 +2618,71 @@
 
 > Trois matrones voyageaient sur le mont Sinaï ; la première dit : Ma vache a les trayons enflés ; l'autre dit : Il se peut ; la troisième dit : Que ce soit ainsi, ou c'est ainsi ; qu'ainsi l'aide le nom de Jésus-Christ. † † † Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « matrone » (français ancien) — femme d'âge mûr, mère de famille
+- « trayons » (français rural) — bouts du pis par lesquels on trait la vache
+- « mont Sinaï » (nom propre biblique) — montagne du récit
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Trois fois. »)
+- Rituel : réciter la formule ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Quand le pis d'une vache est ensorcelé (les trois couronnes)
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : contre le pis ensorcelé d'une vache, en trayant trois fois à travers trois couronnes de corydale, données ensuite à manger à la bête.*
 
 > Vache, je te donne ces couronnes, tu me rendras le lait, au nom de Dieu le Père, le Fils et le Saint-Esprit. Amen.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « corydale » (français, botanique) — plante du genre Corydalis, dont on tresse ici les trois couronnes
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : traire trois fois à travers les couronnes ; nombre de récitations non précisé dans la source
+- Rituel : faire trois couronnes de corydale et traire au travers, trois fois, en direction des pieds ; donner ensuite ces trois couronnes à manger à la vache en prononçant la formule
+
+</div>
+
 
 ### Contre le gonflement du bétail
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : contre le gonflement du bétail, en posant le bras droit en travers de la bête.*
 
 > Ce que de mon bras droit j'entoure, qu'il n'éclate ni ne bondisse ; au nom de Dieu le Père, de Dieu le Fils et de Dieu le Saint-Esprit. Répétez trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — formule entièrement en français, sans terme étranger à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Répétez trois fois. »)
+- Rituel : mettre le bras droit en travers de la bête, le gauche dessous, du côté où l'on se tient, et dire la formule
+
+</div>
 
 
 ## Bible éthiopienne — Les Livres Oubliés
@@ -1187,6 +2691,24 @@
 *Source : Bible éthiopienne — Les Livres Oubliés, Tobie 11, 17. Usage : courte bénédiction de reconnaissance au moment où le père aveugle recouvre la vue et revoit son fils.*
 
 > « Je vous bénis, Seigneur, Dieu d'Israël, parce que vous m'avez châtié et que vous m'avez guéri ; et voici que je vois mon fils Tobie ! »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Tobie » (hébreu *Toviyyah*, « YHWH est bon ») — nom porté, dans la Vulgate, par le père aveugle comme par le fils
+- « Dieu d'Israël » — titre divin : le Dieu du peuple issu de Jacob-Israël
+
+**Mode d'emploi :**
+
+- Heure : au moment même où le père recouvre la vue, après environ une demi-heure d'attente (Tobie 11, 14-17)
+- Lieu : non précisé dans la source (au retour du fils auprès de ses parents)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : bénédiction spontanée, sans geste prescrit : le fils vient d'étendre le fiel du poisson sur les yeux de son père et d'en retirer une taie blanche (Tobie 11, 13-15)
+
+</div>
 
 
 ## Sources antiques (Jésus — grec/araméen)
@@ -1238,6 +2760,32 @@
 - Lieu : en Décapole, à l'écart de la foule
 - Fréquence / nombre de fois : une seule prononciation
 - Rituel : Jésus emmène l'homme à l'écart, lui met les doigts dans les oreilles, touche sa langue de sa propre salive, lève les yeux au ciel, soupire, puis prononce le mot ; passé dans la liturgie du baptême sous le nom de rite de l'Effeta, où le prêtre touche du pouce les oreilles et les narines du catéchumène en prononçant la même parole
+
+</div>
+
+
+## Livres de dévotion (domaine public)
+
+### Prière à Marie, Santé des malades, pour la santé de l'âme et du corps
+*Source : abbé J.-B. Lemarchal, « Paraphrase des litanies de la sainte Vierge » (1888), tome 2, chapitre XXXVI « Salut des infirmes » (Salus infirmorum), article I, p. 146. Usage : demander à Marie, avec la prière de l'Église, la santé du corps en même temps que celle de l'âme.*
+
+> Ô Marie, merveilleux *Salut des infirmes*, obtenez-moi, vous dirai-je avec l'Église, *Concede... perpetuâ mentis et corporis sanitate gaudere...*, la santé du corps en même temps que celle de l'âme, afin que j'augmente la somme de mes expiations et de mes mérites !
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, latin
+
+**Termes et traduction :**
+
+- « Salus infirmorum » (latin) — « Santé des malades » (l'auteur traduit « Salut des infirmes »), invocation des litanies de Lorette, titre courant du chapitre dans la source
+- « Concede... perpetuâ mentis et corporis sanitate gaudere... » (latin) — « Accordez... de jouir d'une perpétuelle santé de l'âme et du corps » ; début, cité en abrégé par l'auteur, de l'oraison *Concede nos famulos tuos* qui conclut les litanies de Lorette
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source pour la récitation ; l'auteur fait suivre la prière de cette « Pratique » : « Exercer en l'honneur de la sainte Vierge les œuvres de miséricorde, comme d'assister les malades, consoler les affligés, prier pour les pécheurs, et autres actes de charité qui réjouissent singulièrement le cœur de notre mère. »
 
 </div>
 
@@ -1669,6 +3217,24 @@
 
 > « Moi, N. N., je suis de la lignée de Joseph, sur qui le mauvais œil ne peut avoir aucun pouvoir. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (traduction ; charme de tradition rabbinique, sans formule en langue originale citée)
+
+**Termes et traduction :**
+
+- « N. N. » — emplacement à remplacer par le nom de celui qui prononce la formule
+- « Joseph » — le patriarche, fils de Jacob, dont la lignée est dite hors d'atteinte du mauvais œil
+
+**Mode d'emploi :**
+
+- Heure : au moment d'entrer dans une ville, quand on craint le mauvais regard
+- Lieu : à l'entrée de la ville
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : mettre son pouce droit dans sa main gauche et son pouce gauche dans sa main droite, puis dire la formule
+
+</div>
+
 
 ### Charme contre les sorcières rencontrées dans la rue
 *Source : « Cures magiques », 3 — Remèdes et charmes contre la sorcellerie. Usage : se protéger en croisant des femmes soupçonnées de sorcellerie assises de part et d’autre de la rue, si nul compagnon n’est disponible.*
@@ -1700,11 +3266,47 @@
 
 > Coup, tiens-toi immobile au nom du Seigneur ; ne donne ni feu ni flamme, aussi sûr que le rocher de Gibraltar demeure ferme. † † † En le dissolvant, dites : Dieu vit sa joie et sa gloire !
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « rocher de Gibraltar » (nom propre) — rocher pris comme image de fermeté
+- « en le dissolvant » (tournure ancienne) — en défaisant le charme, pour le lever
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : dire la formule pour arrêter le coup ; tracer les trois signes de croix († † †) ; pour lever le charme, dire : « Dieu vit sa joie et sa gloire ! »
+
+</div>
+
 
 ### Pour les querelles et les rixes
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : sortir vainqueur des querelles et des rixes.*
 
 > Au nom de Dieu, je commence : que se paralysent vos mains et vos pieds parce que vous péchez ; Dieu m'accorde d'en sortir vainqueur, ou jamais je ne trouverai paix ni repos ; le vrai Fils, le Maître, Jésus-Christ, est mort sur la croix pour tout le genre humain. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Pour protéger le corps des dangers de toutes sortes d'armes
@@ -1714,11 +3316,48 @@
 >
 > N. N., tiens et dirige ton armement, ton épée ou ta lancette vers la croix du Christ et ses cinq plaies sacrées, dans toutes mes peines et en tout temps ; et commande à tout coup et à toute arme à feu de manquer à donner feu ; et à toutes épées, lances, lancettes et hallebardes, et autres instruments pointus, que leur tranchant devienne aussi mou que le sang du Christ, qui souffrit sur la croix. Jésus, protège N. N., où que je sois, contre tous les ennemis, qu'ils soient visibles ou invisibles, secrets ou déclarés. Que l'éternelle Divinité me sauve et me protège par les souffrances amères, la mort et la résurrection de Jésus-Christ, et par son saint sang couleur de rose, qu'il versa sur la croix. Jésus, engendré à Nazareth, né à Bethléem, mort à Jérusalem, crucifié et torturé ; ce sont là paroles véritables, qui sont écrites dans cette lettre, afin que je ne sois capturé par aucun meurtrier ni aucun autre homme, ni tué, fouetté, blessé, ni mis aux fers ; qu'ils s'éloignent de moi ou cèdent à ma volonté. Fuyez et disparaissez jusqu'à ce que je les rappelle, tous les ennemis et toutes les armes, armements et armures, de quelque nom qu'on les appelle. Aucun ne me blessera. Que toute leur puissance soit perdue sur moi. Projectiles de plomb et de fer, restez tranquilles dans vos armes, pour l'amour du martyr Jésus-Christ et de ses cinq saintes plaies. Au nom du Père, du Fils et du Saint-Esprit.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer ici son propre nom
+- « hallebarde » (français ancien, armes) — arme d'hast à fer pointu et tranchant
+- « lancette » (français ancien) — ici arme pointue, petite lance
+- « cette lettre » — le texte se désigne lui-même comme un écrit
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la prière en insérant son nom à « N. N. » ; le texte se désigne lui-même comme une « lettre » écrite, sans autre consigne
+
+</div>
+
 
 ### Afin que personne ne puisse vous blesser (les trois hommes)
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : être assuré contre tous les assaillants.*
 
 > Comme je franchissais le seuil, je rencontrai trois hommes, point encore très vieux. Le premier était Dieu le Père, l'autre était Dieu le Fils ; le troisième était Dieu le Saint-Esprit. Qu'ils protègent mon corps et mon âme, mon sang et ma chair, afin qu'en aucun puits je ne tombe, que l'eau ne me gonfle point, qu'un chien enragé ne me morde jamais, que balle et pierre ne me frappent jamais, que lance et couteau ne me coupent jamais ; que jamais un voleur ne me dérobe la moindre chose. Alors cela deviendra comme la sueur de notre cher Sauveur. Quiconque est plus fort et plus puissant que ces trois hommes, qu'il vienne ici m'assaillir s'il le peut, ou qu'à jamais il garde la paix avec moi. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Prière puissante contre la balle et l'épée (lettre du comte Philippe de Flandre)
@@ -1732,11 +3371,50 @@
 >
 > Ce sont là paroles véritables, telles qu'elles sont écrites dans cette lettre, afin que je ne sois capturé par aucun meurtrier, ni mis aux fers ; tous les coups, armes et armements disparaîtront devant moi, N. N., et perdront toute leur puissance. Garde toutes tes armures et tes armes, par le Tout-Puissant, au nom de Dieu le Père, et du Fils, et du Saint-Esprit. Jésus marcha sur la mer Rouge. Il regarda vers la Terre sainte. Toutes cordes et bandes doivent se rompre et plier ; les yeux de mes ennemis seront aveuglés. Protège-moi, N. N., afin que nulle pierre ne tombe, ni fer, ni acier, métal ou plomb, afin que je sois bien béni, comme le pain même du ciel que le Sauveur donna aux douze disciples, au nom de Dieu le Père, du Fils et du Saint-Esprit. Que la bénédiction que Dieu accorda au premier être créé me soit transmise, N. N. En outre : bénis ma main droite, quand j'arrive en terre étrangère, afin que ni ennemi ni sorcier ne puisse m'ensorceler ni m'étourdir. † † † »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer ici son propre nom
+- « comte Philippe de Flandre » (nom propre) — personnage auquel la source rattache la lettre, copiée d'un condamné que nulle épée ne pouvait décapiter
+- « hallebarde », « mousquet » (français ancien, armes) — arme d'hast ; ancienne arme à feu portative
+- « Au commencement était le Verbe… » — prologue de l'Évangile selon saint Jean (Jean 1, 1-14), inséré dans la lettre
+- « Verbe » (français, du latin « Verbum ») — la Parole de Dieu, le Christ
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : lettre portée sur soi (sur le côté droit) ou placée sous le toit de la maison
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : copier la lettre et la porter sur soi : sur le côté droit quand on va demander conseil ou devant un tribunal ; la prendre à son aide pour regagner la faveur de son mari ou de sa femme ; la pendre au cou d'une femme dans ses douleurs ; la poser sur la tête de qui saigne du nez ; la placer sous le toit de la maison contre la tempête et la foudre
+
+</div>
+
 
 ### Pour se garantir des méchants en voyage
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : se garantir des méchants en voyage, quand on est en danger d'être attaqué ; à dire trois fois.*
 
 > Deux yeux méchants m'ont couvert de leur ombre, mais trois autres yeux me couvrent aussi : l'un de Dieu le Père, l'autre de Dieu le Fils, le troisième de Dieu le Saint-Esprit ; ils veillent sur mon sang et ma chair, ma moelle et mes os, et tous mes autres membres grands et petits ; qu'ils soient protégés au nom de Dieu. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : en voyage, quand on est en danger d'être attaqué
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Dites trois fois »)
+- Rituel : dire la formule ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Contre les personnes qui nourrissent de la malice contre vous
@@ -1744,11 +3422,46 @@
 
 > Soyez les bienvenus, au nom de Dieu, vous, frères fidèles en Dieu ; nous avons tous bu du sang du Sauveur. Dieu le Père soit avec moi ; Dieu le Fils soit avec vous ; Dieu le Saint-Esprit soit avec nous tous. Rencontrons-nous dans l'union et quittons-nous en paix. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Trois fois prononcé. »)
+- Rituel : prononcer la formule ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Pour vaincre un homme
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : prendre sa force à un adversaire ; à dire trois fois.*
 
 > Moi, N. N., je soufflerai sur toi ; trois gouttes de sang je tire de toi : la première de ton cœur, l'autre de ton foie, la troisième de ta vie vigoureuse. Par là je te prends toute ta force, et tu perds le combat. † † † Trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer ici son propre nom
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Trois fois. »)
+- Rituel : réciter la formule en insérant son nom ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Pour arrêter un coup de feu (les trois gouttes de sang)
@@ -1756,11 +3469,48 @@
 
 > Trois gouttes de sang coulèrent sur la sainte face de notre Seigneur. Ces trois saintes gouttes de sang sont placées devant la lumière de l'arme, et demeurent aussi pures que la mère de Dieu. Que ni feu ni fumée ne sorte plus de ton canon ni de ta lumière. Arme, ne laisse ni feu ni fumée sortir de ton canon, ni chaleur. Maintenant je vais mon chemin, car Dieu le Seigneur marche avec moi ; Dieu le Fils m'accompagne ; Dieu le Saint-Esprit plane sur moi pour toujours et à jamais, en sorte que balle et épée ne me blesseront jamais. † † † Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « lumière de l'arme » (terme ancien d'armurerie) — petit orifice par lequel le feu se communique à la charge
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Trois fois. »)
+- Rituel : réciter la formule ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Pour bannir tous brigands, meurtriers et ennemis
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : bannir brigands, meurtriers et ennemis, et enclouer leurs armes.*
 
 > Dieu soit avec vous, frères. Renoncez, vous, voleurs, brigands, meurtriers, détrousseurs et gens de guerre, dans la douceur, car nous avons tous pris part au sang couleur de rose de Jésus-Christ. Que vos fusils, armes et canons soient encloués par les saintes gouttes du sang de notre Rédempteur. Que tous les sabres et armes meurtrières soient scellés par les cinq plaies de notre cher Maître Jésus-Christ. Trois roses fleurissent sur le cœur de Jésus. La première est bonne, l'autre est puissante, la troisième représente la forte volonté de Dieu. Sous elles, vous, voleurs et meurtriers, vous voilà immobiles, aussi longtemps que je le veux ; vous êtes bannis, et vos méfaits sont anéantis. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « enclouer » (terme ancien d'artillerie) — mettre un canon hors d'usage en enfonçant un clou dans sa lumière
+- « détrousseurs » (français ancien) — voleurs de grand chemin
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Bénédiction de la baguette pour châtier une sorcière
@@ -1791,17 +3541,68 @@
 
 > Trois arbres se dressent sur le cœur de Jésus — le premier se nomme humilité, l'autre longanimité, le troisième se nomme, s'il plaît à Dieu, volonté. Cavalier, cheval, ou marcheur à pied, vous vous tiendrez immobiles et ne bougerez d'ici jusqu'à ce que j'en donne la permission.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « longanimité » (français ancien) — patience à supporter
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : main droite portée trois fois sur le chapeau ; nombre de récitations non précisé dans la source
+- Rituel : en prononçant la formule, poser le chapeau sur l'arrière de la tête et y porter trois fois la main droite ; pour relâcher : saisir le chapeau de la main gauche, le remettre comme auparavant, le garder dans la main gauche et battre avec lui dans la direction où l'on veut qu'ils s'éloignent
+
+</div>
+
 
 ### Les souffrances du Christ (formule de protection)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second (à la suite du bannissement). Usage : écarter de soi tout mal et toute peine.*
 
 > Les souffrances du Christ, je les porte sur moi. Oh ! peine, quitte-moi ; je te tiens ferme pour l'amour du Christ et de son sang, qui écarte de moi tout mal, par sa sueur et sa mort, par ses cinq saintes plaies si rouges, par sa résurrection et son ascension au ciel ; fasse que Dieu me protège aussi longtemps que je vivrai. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Autre anathème
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : désarmer des assaillants et se quitter en paix.*
 
 > Soyez les bienvenus, frères, et de bonne humeur : nous avons pris part au sang du Christ, ici et là, et si nous n'en avions pas bu, nous le ferions sûrement la prochaine fois que nous nous rencontrerions. Dieu le Père qui est avec moi, Dieu le Fils qui est avec toi, Dieu le Saint-Esprit qui est entre nous tous : que nous puissions nous quitter en paix, nous appeler en paix ; que jamais vous ne puissiez tirer une épée, qu'aucun pistolet ne fasse feu, qu'aucun fusil ni canon ne parte. Dieu m'aide à vous vaincre tous.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « anathème » (français, du grec) — ici formule de bannissement, conjuration
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; aucun geste indiqué
+
+</div>
 
 
 ### Pour prouver si une personne est sorcière ou non (carré SATOR et Croix du Christ)
@@ -1837,11 +3638,46 @@
 
 > Au nom de la Sainte Trinité, Dieu le Père, Dieu le Fils, Dieu le Saint-Esprit, ici je te fixe, cavalier et guerrier. Mère Marie décidera de vous. Le paradis lui est ouvert. Par là je suis fermé avec mes biens et mes hardes. Tiens là-dedans les flammes du feu infernal, aussi vrai que le Christ fut crucifié sur la croix.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « transir » (français ancien) — ici figer, clouer sur place
+- « hardes » (français ancien) — vêtements, effets personnels
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; pour relâcher, dire la formule de délivrance qui suit dans la source
+
+</div>
+
 
 ### Délivrance (après avoir transi un cavalier)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : relâcher ceux qu'on a fixés.*
 
 > Par ces mots, par lesquels je vous ai fixés, je vous relâche de nouveau. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : quand on veut relâcher ceux que l'on a fixés
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : dire la formule de délivrance ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Autre formule pour fixer cheval et cavalier
@@ -1849,11 +3685,46 @@
 
 > Cheval et cavalier, je vous fixe, et par les trois saintes heures. Cheval et cavalier, je vous fixe par les cinq saintes paroles et plaies, comme Jésus-Christ parla étant sur la croix. Dieu le Père te fera paraître, Dieu le Fils te liera, et Dieu le Saint-Esprit ne te libérera pas avant que je t'ordonne de partir d'ici. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « les trois saintes heures », « les cinq saintes paroles et plaies » — expressions de la formule, non expliquées dans la source
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Une grâce contre brigands et meurtriers
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : se garder des brigands et meurtriers ; trois fois.*
 
 > Soyez heureux, frères. Frères, courez ainsi votre course orgueilleuse. Nous avons tous pris part au propre sang du Christ ; mais vous ne pouvez me tirer dessus, vous ne pouvez me poignarder, ni me fouetter ni me punir, car Dieu, notre Seigneur, ne le permettra pas. Dieu le Père soit avec toi, Dieu le Fils soit avec nous tous, Dieu le Saint-Esprit soit avec nous tous. Nous nous rencontrerons dans la joie et nous quitterons en paix. † † † Trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Trois fois. »)
+- Rituel : réciter la formule ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Une bénédiction contre les ennemis
@@ -1865,11 +3736,46 @@
 >
 > Ceci veuillent accorder Dieu le Père, Dieu le Fils et Dieu le Saint-Esprit. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « armée céleste » (expression biblique) — les anges
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la prière, encadrée par la phrase « Ceci accordent Dieu le Père, Dieu le Fils et Dieu le Saint-Esprit » ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Contre les brigands et les voleurs
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : protection du corps et de la vie contre brigands et voleurs, et arrêt du feu des armes.*
 
 > Je te conjure, par le saint sang couleur de rose, de ne faire aucun mal à mon corps ni à ma vie, et qu'à cette fin Dieu m'assiste : Dieu le Père, Dieu le Fils et le Saint-Esprit. Fusil, retiens ton feu et ton coup, comme notre Seigneur Jésus-Christ se tint humblement sur la croix.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « sang couleur de rose » (expression de la formule) — le sang du Christ
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; aucun geste indiqué
+
+</div>
 
 
 ### Pour toutes sortes de sorcelleries sur l'homme et la bête (carré SATOR avec INRI et les Rois mages)
@@ -1935,6 +3841,23 @@
 
 > Cavalier et piéton, puisque je vous ai conjurés à cette heure, partez d'ici au nom du Christ, par la propre parole de Dieu, et que le Christ notre Seigneur vous fasse partir en paix, à jamais désormais.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « carabine » (français, armes) — fusil court
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Ceci doit être dit trois fois. »)
+- Rituel : dire trois fois la formule de bannissement ; pour délier, dire la seconde formule (« Cavalier et piéton, puisque je vous ai conjurés… »)
+
+</div>
+
 
 ### Une amulette à porter sur soi (Ananias, Azarias et Misaël)
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : porter ces paroles sur soi, et nul ne pourra vous assaillir.*
@@ -1969,11 +3892,48 @@
 
 > Que Jésus, Dieu et homme, me protège, N. N., contre toutes armes et armures, de courte ou de longue portée ; que tout métal et toute matière retiennent leur feu, comme Marie garda sa pureté, avant comme après. Que le Christ lie tous les fusils, comme Jésus lia l'humanité dans la douceur. Que Jésus exhorte toutes armes et armures, comme Marie, la mère de Dieu, fut préservée du péché. Qu'ainsi les trois gouttes de sang que le Christ sua au mont des Oliviers — que Jésus-Christ me protège contre le meurtre et le feu brûlant. Jésus, ne me laisse pas mourir, et moins encore être confondu et damné, sans avoir pris part au saint sacrement. Qu'à cela m'aident Dieu le Père, le Fils et le Saint-Esprit. Amen.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer ici son propre nom
+- « mont des Oliviers » (nom propre biblique) — lieu de l'agonie du Christ
+- « saint sacrement » (terme liturgique) — l'eucharistie, la communion
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la prière en insérant son nom à « N. N. » ; aucun geste indiqué
+
+</div>
+
 
 ### Sûreté contre les armes à feu et les animaux
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : protection en voyage contre armes à feu, bêtes, faux témoins et langues calomnieuses.*
 
 > Jésus traversa la mer Rouge et contempla la terre ; qu'ainsi se rompent toutes chaînes et tous liens. Que se brisent et deviennent inutiles tous fusils, carabines, canons et pistolets. Que tous les faux témoins deviennent muets. Que la bénédiction que Dieu donna en créant le premier des hommes vienne sur moi pour tous les temps. Que la bénédiction donnée à Joseph dans son songe, afin que Marie, avec Jésus, s'enfuît en Égypte, me couvre à jamais. Sainte et aimable soit la † dans ma main droite ; ainsi je voyage par tout le pays, où nul ne sera dépouillé, tué ni trahi, et où nul ne sera jamais attaqué au détour du chemin. Que nul ne me fasse de mal, que nul ne puisse me charmer, qu'aucun chien ne me morde, qu'aucune bête sauvage ne me combatte ; de tout cela protège ma chair et mon sang, et surtout des péchés, des faux témoins et des langues calomnieuses, qui s'étendent de la terre jusqu'aux portes mêmes du ciel. Par la puissance des quatre Évangélistes, au nom de Dieu le Père, de Dieu le Fils et du Saint-Esprit. Amen.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « la † » (signe) — la croix de l'original tient lieu du mot « croix » (« Sainte et aimable soit la † dans ma main droite »)
+- « les quatre Évangélistes » — Matthieu, Marc, Luc et Jean
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la prière ; aucun geste indiqué
+
+</div>
 
 
 ### Une parfaite sûreté contre le coup de feu
@@ -2029,6 +3989,25 @@
 >
 > Que la bénédiction que Dieu dispensa quand il créa l'homme vienne sur moi, N. N., en tout temps. Que la bénédiction que Dieu rendit à Joseph quand il s'enfuit avec Marie et Jésus en Égypte soit avec moi à jamais, afin que je sois digne et bon. La croix est ma main droite, avec laquelle je parcours le pays ouvert, afin que je ne sois ni guetté ni dépouillé, ni fouetté, ni blessé, ni atteint en aucune manière. Qu'ainsi Dieu protège toute ma chair et mon sang, des heures mauvaises et non moins des fausses langues, de celles qui s'étendent de la terre au ciel, par la puissance du saint évangéliste saint Jean, au nom de † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer ici son propre nom
+- « Jeudi saint » (terme liturgique) — jeudi précédant Pâques, jour de la Cène
+- « Au nom de † † † » (signe) — « au nom du Père, du Fils et du Saint-Esprit » ; chaque croix de l'original tient lieu d'un des trois noms et marque un signe de croix
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la prière en insérant son nom à « N. N. » ; faire les trois signes de croix aux trois noms
+
+</div>
+
 
 ### Quand un homme part au combat (protection contre les épées et autres armes)
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : à prononcer en partant au combat, pour être à l'abri des épées et autres armes.*
@@ -2036,6 +4015,24 @@
 > Dieu vous salue, frères de bon courage. Vous avez bu du sang du Christ. Moi, je l'ai bu pour votre bien. Dieu le Père est avec moi. Dieu le Fils, il est avec vous. Que Dieu le Saint-Esprit soit entre nous deux et avec nous tous, afin que nul ne puisse tirer l'épée du fourreau. Seigneur Jésus, je suis tien. Je m'appuie sur le secours de Dieu le Père. † † † Je me recommande au doux nom de Jésus-Christ, qui est au-dessus de moi.
 >
 > Aussi vrai que le Seigneur vit et plane là-haut, aussi vrai ses saints anges me protégeront de son amour, et protégeront mon entrée et ma sortie, ici et là. Que Dieu le Père soit ma puissance. Que Dieu le Fils soit ma force. Que les saints anges de Dieu défient et chassent tous mes ennemis et toutes bandes de voleurs, et me protègent contre tous maux et griefs. Comme le soleil et la lune s'arrêtèrent au commandement de Josué, quand il combattit les Philistins sur les bords du Jourdain. Trois roses se tiennent sur le front du cher Seigneur : la première est bonté, la seconde est douceur, la troisième est sa divine volonté ; quiconque est dessous doit rester fixe et immobile. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « Josué » (nom propre biblique) — chef d'Israël au commandement de qui le soleil et la lune s'arrêtèrent
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : au moment de partir au combat
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : prononcer la formule en partant ; tracer les trois signes de croix aux deux endroits marqués († † †)
+
+</div>
 
 
 ### Une protection par les quatre Évangélistes
@@ -2067,6 +4064,24 @@
 
 > Ainsi advint-il, c'était un vendredi, quand notre Seigneur Dieu chevauchait par un champ d'herbe ; il ne portait sur lui ni argent ni bourse, car il ne possédait rien que ses cinq saintes plaies. Que Dieu nous protège contre loups, chiens et mâtins ; il donna à saint Pierre les clefs des serrures pour fermer les gueules des loups et des chiens. Au nom de † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « mâtin » (français ancien) — gros chien de garde
+- « Au nom de † † † » (signe) — « au nom du Père, du Fils et du Saint-Esprit » ; chaque croix de l'original tient lieu d'un des trois noms et marque un signe de croix
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : dire la formule (« Dites ce qui suit ») ; faire les trois signes de croix aux trois noms
+
+</div>
+
 
 ## Bible éthiopienne — Les Livres Oubliés
 
@@ -2081,11 +4096,50 @@
 > 6. Je me suis avancé à la rencontre de l'étranger ; il m'a maudit par ses idoles.
 > 7. Mais moi lui ayant arraché son épée je lui ai coupé la tête, et j'ai ôté l'opprobre de dessus les enfants d'Israël.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et guèze (psautiers grec et éthiopien, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « psaltérion » (grec *psaltêrion*) — instrument à cordes pincées, sorte de harpe
+- « l'étranger » — Goliath le Philistin, que David affronte (d'après le titre du psaume)
+- « l'huile de son onction » — onction qui consacre David comme élu de Dieu
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source (psaume « hors nombre » qui clôt les psautiers grec et éthiopien, où David raconte son élection ; aucune instruction rituelle)
+
+</div>
+
 
 ### Prière de Judith avant d'entrer au camp d'Holoferne
 *Source : Bible éthiopienne — Les Livres Oubliés, Judith 9, 2-19. Usage : longue prière prosternée, cilice et cendre, demandant à Dieu de renverser l'ennemi par la main d'une femme.*
 
 > « Seigneur, Dieu de mon père Siméon, qui lui avez donné l'épée pour se venger des étrangers qui, entraînés par la passion, avaient violé une vierge et lui avaient fait outrage pour sa confusion ; vous qui avez livré leurs femmes aux ravisseurs, leurs filles à l'esclavage et toutes leurs dépouilles en partage à vos serviteurs brûlants de zèle pour votre cause, assistez-moi, je vous en prie, Seigneur, mon Dieu, secourez une veuve. C'est vous qui avez opéré les merveilles des temps anciens, et qui avez formé le dessein de celles qui ont suivi, et elles se sont accomplies parce que vous l'avez voulu. Toutes vos voies sont tracées d'avance, et vous avez disposé vos jugements par votre prévision. Regardez en ce moment le camp des Assyriens, comme vous avez daigné autrefois regarder celui des Égyptiens, lorsqu'ils poursuivaient les armes à la main vos serviteurs, se confiant dans leurs chars, dans leurs cavaliers et dans la multitude de leurs combattants. Mais vous avez regardé leur camp, et les ténèbres leur ont ôté leur force. L'abîme a retenu leurs pieds, et les eaux les ont engloutis. Qu'il en soit de même, Seigneur, de ceux-ci, qui se confient dans leur multitude, dans leurs chars, dans leurs javelots, dans leurs boucliers et dans leurs flèches, et qui sont fiers de leurs lances. Ils ne savent pas que c'est vous qui êtes notre Dieu, vous qui dès le commencement terrassiez les armées et dont le nom est Seigneur. Levez votre bras, comme aux siècles passés ; brisez leur puissance par votre puissance ; que leur force tombe devant votre colère, eux qui se promettent de violer votre sanctuaire, de profaner le tabernacle de votre nom et d'abattre de leur épée les cornes de votre autel. Faites, Seigneur, que l'orgueil de cet homme soit abattu par sa propre épée. Qu'il se prenne aux lacs de son regard sur moi, et frappez-le par les douces paroles de mes lèvres. Mettez dans mon cœur assez de fermeté pour le mépriser, assez de force pour le perdre. Ce sera pour votre nom une gloire mémorable qu'il soit abattu par la main d'une femme. Car votre puissance, Seigneur, n'est point dans le grand nombre, et votre volonté ne dépend pas de la force des chevaux ; et dès le commencement les superbes ne vous ont pas plu, mais vous avez toujours eu pour agréable la prière des hommes humbles et doux. Dieu du ciel, Créateur des eaux et Seigneur de toute la création, exaucez-moi, malheureuse, qui vous supplie et qui mets ma confiance en votre miséricorde. Souvenez-vous, Seigneur, de votre alliance, donnez la parole à ma bouche, la force au dessein qui est dans mon cœur, afin que votre maison conserve la sainteté dont vous l'avez revêtue, et que toutes les nations reconnaissent que vous êtes Dieu, et qu'il n'y en a point d'autre que vous. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Siméon » (hébreu *Shim'on*) — fils de Jacob, ancêtre de Judith ; l'épée « pour se venger des étrangers » renvoie à la vengeance de l'outrage fait à une vierge
+- « Assyriens » — l'armée d'Holoferne qui assiège le peuple
+- « cornes de votre autel » — saillies dressées aux angles de l'autel du sanctuaire
+- « lacs » (français ancien) — lacets, pièges
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : dans son oratoire (Judith 9, 1)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Judith, revêtue d'un cilice, la tête couverte de cendre, se prosterne devant le Seigneur et l'invoque (9, 1) ; la prière finie, elle se relève du lieu où elle était prosternée à terre et quitte le cilice (10, 1-2)
+
+</div>
 
 
 ### Invocation de Judith au moment de frapper
@@ -2094,6 +4148,23 @@
 > « Seigneur, Dieu d'Israël, fortifiez-moi, et jetez en ce moment un regard favorable sur l'œuvre de mes mains, afin que, selon votre promesse, vous releviez votre ville de Jérusalem, et que j'achève ce que j'ai cru possible par votre assistance. »
 >
 > « Seigneur Dieu, fortifiez-moi à cette heure ! »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : de nuit, pendant qu'Holoferne dort dans son ivresse (Judith 13, 18 : « cette nuit »)
+- Lieu : dans la chambre d'Holoferne, debout devant son lit (Judith 13, 6)
+- Fréquence / nombre de fois : deux invocations successives : la première avant de décrocher l'épée, la seconde en saisissant Holoferne par les cheveux (13, 7-9) ; elle frappe ensuite deux coups (13, 10)
+- Rituel : Judith prie « debout devant le lit », quelque temps, « avec larmes, remuant les lèvres en silence » ; sa servante se tient dehors devant la chambre pour faire le guet (13, 5-6)
+
+</div>
 
 
 ### Cantique de Judith après la victoire
@@ -2156,6 +4227,27 @@
 > il livrera leur chair au feu et aux vers,
 > afin qu'ils brûlent et qu'ils éprouvent ce supplice éternellement. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Assur » (hébreu *Ashshur*) — l'Assyrie, l'envahisseur
+- « Aquilon » (latin *aquilo*) — le vent du nord, le nord
+- « Mérari » — père de Judith
+- « les Perses », « les Mèdes » — peuples de l'armée ennemie, frappés de stupeur
+- « cantique nouveau » — expression des Psaumes pour un chant de louange après une délivrance
+
+**Mode d'emploi :**
+
+- Heure : après la victoire et le partage des dépouilles des Assyriens (Judith 15, 13 – 16, 1)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : « Alors Judith chanta ce cantique au Seigneur » (16, 1) ; le cantique lui-même appelle tambourins et cymbales, et le peuple se réjouissait au son des harpes et des cithares (15, 15)
+
+</div>
+
 
 ### Supplication pour Israël et pour Sion
 *Source : Bible éthiopienne — Les Livres Oubliés, Ecclésiastique 36, 1-19. Usage : prière collective demandant à Dieu de se lever contre les nations étrangères et de rassembler les tribus de Jacob ; invoque la bénédiction d'Aaron.*
@@ -2194,17 +4286,76 @@
 > et que tous les habitants de la terre reconnaissent
 > que vous êtes le Seigneur, le Dieu des siècles ! »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec (Septante, d'après un original hébreu) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Jacob » / « Israël » — les deux noms du patriarche, désignant ici le peuple et ses tribus
+- « Sion » (hébreu *Tsiyyon*) — colline de Jérusalem, d'où la ville sainte et son sanctuaire
+- « la bénédiction d'Aaron » — bénédiction sacerdotale prononcée sur le peuple par Aaron et ses fils
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source (prière insérée dans le livre, sans cadre narratif ni geste prescrit)
+
+</div>
+
 
 ### Prière de Mardochée
 *Source : Bible éthiopienne — Les Livres Oubliés, Esther 13, 8-17. Usage : prière du juif Mardochée demandant à Dieu de sauver Israël du décret d'extermination d'Aman ; justifie son refus de se prosterner devant un homme.*
 
 > « Seigneur, Seigneur, Roi tout-puissant, toutes choses sont soumises à votre pouvoir, et il n'est personne qui puisse Vous faire obstacle, si Vous avez résolu de sauver Israël. C'est Vous qui avez fait le ciel et la terre, et toutes les merveilles qui sont sous le ciel. Vous êtes le Seigneur de toutes choses et nul ne peut Vous résister, à Vous le Seigneur ! Vous connaissez toutes choses et Vous savez que ce n'est ni par insolence, ni par orgueil, ni par quelque désir de gloire que j'ai agi en ne me prosternant pas devant le superbe Aman, car volontiers, pour le salut d'Israël, je serais prêt à baiser les traces mêmes de ses pas. Mais je l'ai fait pour ne pas mettre l'honneur d'un homme au-dessus de l'honneur dû à mon Dieu ; et jamais je ne me prosternerai devant un autre que Vous, mon Seigneur, et ce n'est pas par orgueil que j'agirai de la sorte. Maintenant donc, Seigneur mon Dieu et mon Roi, Dieu d'Abraham, ayez pitié de votre peuple, parce que nos ennemis jettent les yeux sur nous pour nous perdre et veulent détruire votre antique héritage. Ne méprisez pas votre lot, que Vous avez racheté pour Vous de la terre d'Égypte. Exaucez ma prière ! Soyez favorable à votre part d'héritage et changez notre deuil en joie, afin que, conservant la vie, nous célébrions votre nom, Seigneur, et ne fermez pas la bouche de ceux qui vous louent. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec (additions grecques d'Esther, numérotées selon la Vulgate) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Aman » — le ministre devant qui Mardochée refuse de se prosterner, auteur du décret d'extermination
+- « Dieu d'Abraham » — titre divin rappelant l'alliance avec les pères
+- « votre lot », « votre part d'héritage » — Israël, peuple que Dieu s'est acquis en le rachetant de l'Égypte
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source (après la publication du décret contre les Juifs)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : « Mardochée pria le Seigneur, se souvenant de toutes ses œuvres » (Esther 13, 8) ; aucune posture indiquée
+
+</div>
+
 
 ### Prière d'Esther en habits de deuil
 *Source : Bible éthiopienne — Les Livres Oubliés, Esther 14, 3-19. Usage : prière de la reine Esther, cendre sur la tête, avant de se présenter devant le roi Assuérus pour sauver son peuple.*
 
 > « Mon Seigneur, qui êtes seul notre Roi, assistez-moi dans mon délaissement, moi qui n'ai pas d'autre secours que Vous ; car le danger qui me menace, je le touche déjà de mes mains. J'ai appris dès mon bas âge, au sein de ma tribu paternelle, que Vous, Seigneur, avez pris Israël de préférence à toutes les nations, et nos pères de préférence à tous leurs ancêtres, pour votre héritage éternel, et que Vous avez accompli en leur faveur toutes vos promesses. Et maintenant, nous avons péché en votre présence, et Vous nous avez livrés aux mains de nos ennemis, parce que nous avons rendu hommage à leurs dieux. Vous êtes juste, Seigneur ! Et maintenant, il ne leur suffit plus de faire peser sur nous une amère servitude, mais ils ont mis leurs mains dans les mains de leurs idoles, pour faire serment d'abolir les décrets de votre bouche, d'anéantir votre héritage, de fermer la bouche de ceux qui Vous louent, et d'éteindre la gloire de votre temple et de votre autel, afin que s'ouvre la bouche des nations, pour louer la puissance des idoles et célébrer à jamais un roi de chair. Ne livrez pas, Seigneur, votre sceptre à ceux qui ne sont rien, afin qu'ils ne se rient pas de notre ruine ; mais faites retomber sur eux leur dessein et faites un exemple de celui qui le premier s'est déchaîné contre nous. Souvenez-Vous de nous, Seigneur ; faites-Vous connaître dans ce temps de notre affliction et donnez-moi du courage, Roi des Dieux et Dominateur de toute puissance ! Mettez de sages paroles sur mes lèvres en présence du lion, et faites passer son cœur à la haine de notre ennemi, afin qu'il périsse, lui et tous ceux qui ont les mêmes sentiments. Mais nous, délivrez-nous par votre main, et assistez-moi, moi qui suis seule et n'ai que Vous, Seigneur ! Vous connaissez toutes choses, et Vous savez que je hais la splendeur des méchants, que j'ai horreur de la couche des incirconcis et de tout étranger. Vous savez la contrainte que je subis, vous savez que j'ai en horreur l'insigne de mon élévation, qui est posé sur ma tête aux jours où je dois me laisser voir ; je l'ai en horreur comme un linge souillé, et je ne le porte point aux jours que je puis passer dans la retraite. Votre servante n'a jamais mangé à la table d'Aman, ni fait grand cas des festins du roi, ni bu le vin des libations. Jamais, depuis le jour où j'ai été amenée ici jusqu'à maintenant, votre servante n'a goûté la joie, si ce n'est en Vous, Seigneur Dieu, Dieu d'Abraham. Ô Dieu, qui l'emportez sur tous en puissance, exaucez la prière de ceux qui n'ont aucun autre espoir ; délivrez-nous des mains des méchants et tirez-moi de mon angoisse ! »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec (additions grecques d'Esther, numérotées selon la Vulgate) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « le lion » — désigne le roi devant qui Esther doit se présenter
+- « Roi des Dieux et Dominateur de toute puissance » — titre divin de souveraineté
+- « Aman » — l'ennemi du peuple, auteur du projet d'extermination
+- « l'insigne de mon élévation » — le diadème royal qu'Esther porte les jours où elle paraît en public
+- « vin des libations » — vin offert aux idoles
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source (Esther se sent placée « en un extrême péril de mort », avant de paraître devant le roi)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Esther quitte ses vêtements splendides et prend des habits d'angoisse et de deuil ; au lieu de parfums, elle se couvre la tête de cendre et de poussière, afflige durement son corps et s'arrache les cheveux (Esther 14, 2)
+
+</div>
 
 
 ## Sources diverses (domaine public)
@@ -2217,6 +4368,27 @@
 > PRINCE très glorieux de la milice céleste, saint Michel, Archange, défendez-nous dans le combat contre les princes et les puissances, contre les dominateurs de ce monde de ténèbres, contre les esprits méchants répandus dans l'air. Venez au secours des hommes que Dieu a faits à l'image de sa propre nature, et rachetés à grand prix de la tyrannie du démon.
 >
 > La sainte Église vous vénère comme son gardien et son protecteur. À vous le Seigneur a confié la mission d'introduire dans la céleste félicité les âmes rachetées. Priez donc le Dieu de paix d'écraser Satan sous nos pieds, afin qu'il ne puisse plus retenir les hommes dans ses chaînes et nuire à l'Église. Présentez au Très-Haut nos prières, afin que sans tarder le Seigneur nous fasse miséricorde. Vous-même, saisissez le dragon, l'antique serpent, qui est le diable et Satan, et jetez-le enchaîné dans l'abîme, pour qu'il ne séduise plus les nations.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (traduction du latin, langue originale de l'exorcisme de Léon XIII) ; noms d'origine hébraïque et grecque
+
+**Termes et traduction :**
+
+- « Michel » (hébreu *Mikha'el*, « Qui est comme Dieu ? ») — l'archange, prince de la milice céleste
+- « Archange » (grec *archangelos*) — « chef des anges »
+- « Satan » (hébreu *satan*) — « l'adversaire »
+- « diable » (grec *diabolos*) — « le calomniateur »
+- « Ainsi soit-il » — traduction de l'hébreu *Amen*
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : la prière s'ouvre par l'invocation « Au nom du Père, et du Fils, et du St-Esprit. Ainsi soit-il. » ; à réciter avec ferveur (selon la notice) ; aucun autre geste indiqué
+
+</div>
 
 
 ### Psaume 91 — « Celui qui s'abrite sous la protection du Très-Haut » (Ps. XCI Crampon, Vulg. XC)
@@ -2278,6 +4450,26 @@
 > Le Christ avec moi, Le Christ devant moi, Le Christ derrière moi, Le Christ en moi, Le Christ au-dessus de moi, Le Christ au-dessous de moi, Le Christ à ma droite, Le Christ à ma gauche, Le Christ en largeur, Le Christ en longueur, Le Christ en hauteur, Le Christ dans le cœur de tout homme qui pense à moi, Le Christ dans tout œil qui me voit, Le Christ dans toute oreille qui m'écoute.
 >
 > Au Seigneur est le salut, au Christ est le salut. Que Ton salut, Seigneur, soit toujours avec nous.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** vieil irlandais (original, avec une conclusion en latin) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Lorica » (latin) — « cuirasse » : nom donné à ce genre de prière de protection
+- « Trinité » — le Dieu un en trois personnes, dont l'invocation ouvre la prière
+- « Chérubins » (hébreu *keruvim*) — ordre angélique
+- « Confesseurs » — saints qui ont confessé la foi sans subir le martyre
+
+**Mode d'emploi :**
+
+- Heure : le matin (selon la notice ; le texte répète « Je me lève aujourd'hui »)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source
+
+</div>
 
 
 ## Sources antiques (Élie, Salomon, Jésus)
@@ -2359,6 +4551,60 @@
 </div>
 
 
+## Livres de dévotion (domaine public)
+
+### Invocation à Marie, Secours des chrétiens
+*Source : abbé J.-B. Lemarchal, « Paraphrase des litanies de la sainte Vierge » (1888), tome 2, chapitre XXXIX « Secours des chrétiens » (Auxilium christianorum), p. 201. Usage : demander à Marie de continuer sa protection bienveillante aux chrétiens qui l'honorent.*
+
+> Et vous, ô divine Marie, veuillez nous continuer votre bienveillante prédilection, en retour des hommages que nous serons toujours plus empressés de vous rendre !
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français ; latin (invocation des litanies, titre courant de la source)
+
+**Termes et traduction :**
+
+- « Auxilium christianorum » (latin) — « Secours des chrétiens », invocation des litanies de Lorette, titre courant du chapitre dans la source
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source pour la récitation ; la « Pratique » qui suit demande, « dans nos dangers personnels, comme dans les dangers communs », de recourir « à la puissante Auxiliatrice », car « qui invoqua Marie, ne le fit jamais en vain »
+
+</div>
+
+
+### Oraison finale « Deus, qui unigeniti Filii tui… » pour la protection de Dieu
+*Source : anonyme, « Méthode de faire le chemin de la croix » (Québec, imprimé par C. Le François, 1830), oraison « Oremus » qui clôt le « Court exercice de la sainte Voie de la Croix », p. 15. Usage : oraison latine qui conclut le chemin de la croix et demande que ceux qui honorent la sainte Croix jouissent partout de la protection de Dieu.*
+
+> **Oremus.**
+>
+> *Deus, qui unigeniti Filii tui pretioso sanguine vivificæ crucis vexillum sanctificare voluisti : concede, quæsumus, eos qui ejusdem Sanctæ Crucis gaudent honore, tuâ quoque ubique protectione gaudere, Per eumdem Christum Dominum nostrum.*
+>
+> R. Amen.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** latin
+
+**Termes et traduction :**
+
+- « Oremus » (latin) — « Prions »
+- « Deus, qui unigeniti Filii tui pretioso sanguine vivificæ crucis vexillum sanctificare voluisti : concede, quæsumus, eos qui ejusdem Sanctæ Crucis gaudent honore, tuâ quoque ubique protectione gaudere, Per eumdem Christum Dominum nostrum » (latin, traduction non donnée par la source) — « Ô Dieu, qui avez voulu sanctifier l'étendard de la croix vivifiante par le sang précieux de votre Fils unique, accordez, nous vous en prions, à ceux qui se réjouissent d'honorer cette même sainte Croix de se réjouir aussi partout de votre protection. Par le même Jésus-Christ notre Seigneur »
+- « Pater, Ave, et Gloria » (latin, rubrique finale) — « Notre Père », « Je vous salue, Marie », « Gloire au Père »
+
+**Mode d'emploi :**
+
+- Heure : à la fin de l'exercice, après la quatorzième station
+- Lieu : au terme du parcours des quatorze stations (non précisé autrement dans la source)
+- Fréquence / nombre de fois : une fois, en conclusion de l'exercice
+- Rituel : l'oraison est suivie d'« Un Pater, Ave, et Gloria selon l'intention du Souverain Pontife pour gagner les Indulgences »
+
+</div>
+
+
 ---
 
 # 3. Prières pour la maison et les biens
@@ -2422,11 +4668,46 @@
 
 > Voleur, homme ou femme, rapporte-moi mes biens volés, que tu sois garçon ou fille ; voleur, que tu sois femme ou homme, je te contrains, au nom. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « je te contrains, au nom. † † † » (signe) — les trois croix de l'original complètent « au nom » : du Père, du Fils et du Saint-Esprit
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : eau puisée au courant de fond d'un ruisseau, puis chez soi, sur le feu
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : se procurer un pot de terre neuf avec un couvercle ; puiser de l'eau au courant de fond d'un ruisseau en invoquant les trois noms très saints ; emplir le vase au tiers, le porter chez soi et le mettre sur le feu ; piquer trois épingles dans un morceau de la croûte inférieure d'une miche, faire bouillir le tout, ajouter quelques orties ; puis dire la formule
+
+</div>
+
 
 ### Pour clouer un voleur sur place
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : immobiliser un voleur sur place jusqu'à ce qu'on lui commande de partir.*
 
 > Marie peina et enfanta l'enfant ; trois anges furent ses gardes : le premier se nomme saint Michel, l'autre a nom saint Gabriel, le troisième s'appelle saint Pierre. Trois voleurs s'approchent pour voler l'enfant de Marie ; Marie parla : Saint Pierre, lie. Saint Pierre dit : Je les ai liés de fers, des propres mains de Dieu, en sorte qu'ils doivent rester plantés comme un bâton et regarder comme un bouc, jusqu'à ce qu'ils soient capables de compter toutes les étoiles, toutes les gouttes de pluie qui tombent dans l'océan, tous les grains de sable de-ci de-là. S'ils ne le peuvent, ils doivent rester plantés comme un bâton, regarder toujours comme un bouc, jusqu'à ce que je puisse les voir de mes propres yeux, et de ma langue leur commander de se lever et leur ordonner de s'en aller sans façon. Ainsi j'interdis aux voleurs mon bien, mon tout, et je fais que le voleur se repente et tombe. † † † Donnez au voleur trois fois trois coups, et ordonnez-lui de partir d'ici, au nom du Seigneur.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « saint Michel », « saint Gabriel », « saint Pierre » (noms propres) — deux archanges et l'apôtre Pierre, donnés ici comme les trois gardes de l'enfant
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois trois coups donnés au voleur ; nombre de récitations non précisé dans la source
+- Rituel : réciter la formule ; tracer les trois signes de croix († † †) ; pour libérer le voleur, lui donner trois fois trois coups et lui ordonner de partir, au nom du Seigneur
+
+</div>
 
 
 ### L'anneau d'or (bénédiction de la maison, des hommes et du bétail)
@@ -2436,17 +4717,70 @@
 >
 > Que Dieu, le Père, fasse un anneau d'or autour de cette maison, autour de cette étable, autour de tous les hommes et bêtes qui y appartiennent et qui y entrent et en sortent ; aussi autour de mes champs et de mes forêts ; oui, ce même anneau enserre notre bien-aimée Marie avec son cher enfant, Jésus-Christ ; qu'ils protègent, veillent, maintiennent, abritent, couvrent et défendent tout le genre humain, homme et femme, petit et grand, jeune et vieux, comme aussi tout le bétail, bœufs, taureaux, vaches et veaux, chevaux et poulains, moutons, chèvres, bêtes de boucherie et porcs, oies, canards, poules, pigeons, grands et petits, tout ce qui est contenu dans cette maison et ces étables et tout ce qui y entre et en sort ; contre tous les malheurs, le mal, la colique, le feu sauvage, les pertes, les épidémies et autres maladies ; contre tout sang mauvais et échauffé ; contre tous les ennemis mauvais et malveillants et les tempêtes ; contre toutes les mauvaises heures, de jour et de nuit ; contre toute puissance magique de la sorcellerie, et les desseins et pouvoirs du Diable et de ses armées infernales, visibles ou invisibles ; et contre tous les méchants qui projettent de me voler, afin qu'ils ne puissent rien emporter ni gâter — rien de ce que ces gens et ces animaux, jeunes et vieux, grands et petits, sans nulle exception, qui appartiennent à ces lieux et à leurs alentours, et qui en sortent et y entrent, d'où que ce soit ; afin qu'aucune perte ne survienne, ni qu'aucun mal ne soit fait, à la maison ou au-dehors, aux champs ou dans les bois, dans les prés et dans les plaines, dans l'herbe, le bois ou la lande, qu'il travaille ou repose, soit assis, couché, coure ou se tienne debout : qu'ils soient tous, maintenant et pour tous les temps à venir, inclus dans cet anneau, et sûrs et protégés de la balle et de l'épée, par les très saintes gouttes de sang du cher enfant bien-aimé, Jésus-Christ, qu'il a souffertes et versées pour nous par sa circoncision et sur la croix, et par lesquelles il a garanti et scellé son amour éternel ; en sorte que les magiciens ne trouveront aucune herbe qui puisse ouvrir, rompre, mouvoir ou pervertir cet anneau, car notre cher Seigneur Jésus-Christ le protège et le défend de ses mains toujours saintes et de ses cinq plaies suprêmement sacrées, en tout temps, de jour et de nuit, et à toute heure, pour toujours et éternellement. Au nom de Dieu le Père, du Fils et du Saint-Esprit.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « feu sauvage » (expression ancienne) — mal brûlant et inflammatoire, que la source cite ailleurs aux côtés de la gangrène et de l'érysipèle (sens exact non précisé)
+- « colique » (français, médecine) — violentes douleurs du ventre
+
+**Mode d'emploi :**
+
+- Heure : le vendredi, au matin
+- Lieu : sur la maison et tous les biens
+- Fréquence / nombre de fois : trois fois, trois vendredis de suite
+- Rituel : répéter la bénédiction trois fois sur la maison et tous les biens, trois vendredis matin de suite
+
+</div>
+
 
 ### Bénédiction contre les voleurs rusés
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : à prononcer chaque matin, trois fois, sur tous ses biens, avec dévotion, contre les voleurs.*
 
 > Notre chère mère vint dans un jardin. Trois anges l'y consolèrent. Le premier se nomme saint Michel ; l'autre, saint Gabriel ; le troisième, saint Pierre. Alors Pierre parla à notre bien-aimée Marie : J'ai vu trois voleurs entrer là. Ils ont dessein de voler ton cher enfant et de le tuer. Mais la bien-aimée mère Marie dit : Pierre, lie ; saint Pierre, lie ; et Pierre les lia de bandes de fer, des propres mains de Dieu, et par ses cinq saintes plaies ; que par cela, avec Gabriel, en ce jour et cette nuit, et cette année entière, et pour toujours et en tout temps, mes biens soient liés. Quiconque tente d'y voler doit rester planté comme un bâton, voire comme une brique, et demeurer immobile. Il doit rester dressé, sans pouvoir partir d'ici jusqu'à ce que je lui permette de s'en aller. C'est de ma propre langue que je dois le lui dire. Tel est mon ordre et la volonté de Gabriel, qui désormais, de jour et de nuit, et toute l'année, pour tous les temps à venir, sera signifié à tout voleur, afin qu'il se repente. Qu'à cela Dieu prête sa bénédiction. Dieu le Père, Dieu le Fils et Dieu le Saint-Esprit. Amen.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « saint Michel », « saint Gabriel », « saint Pierre » (noms propres) — deux archanges et l'apôtre Pierre, donnés ici comme trois anges
+
+**Mode d'emploi :**
+
+- Heure : chaque matin
+- Lieu : sur tous ses biens
+- Fréquence / nombre de fois : trois fois, chaque matin
+- Rituel : prononcer la bénédiction sur tous ses biens, avec dévotion
+
+</div>
+
 
 ### Une manière particulière de recouvrer des biens volés (la roue de chariot)
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : contraindre le voleur à revenir avec l'objet volé, en tournant à rebours une roue de chariot où l'on a inséré trois copeaux coupés aux trois noms très saints.*
 
 > Voleur, voleur, reviens avec l'objet volé, tu y seras contraint par l'omniscience de Dieu le Père, le Fils et le Saint-Esprit. Dieu le Père te rappelle, Dieu le Fils retourne tes pas afin que tu doives revenir, Dieu le Saint-Esprit te guide à rebrousser chemin jusqu'à ce que tu atteignes de nouveau ce lieu. Par la puissance de Dieu il te faut revenir ; par la sagesse du Fils de Dieu tu ne connaîtras ni paix ni repos que toutes les choses volées ne soient rendues à leur légitime propriétaire. Par la grâce de Dieu le Saint-Esprit, il te faudra courir et bondir, sans pouvoir ni te reposer ni dormir, jusqu'à ce que tu arrives à l'endroit où tu as commis le larcin. Dieu le Père te lie, Dieu le Fils te contraint, Dieu le Saint-Esprit te fait revenir. La roue, vous ne devez point la tourner trop vite, sinon la plante de ses pieds pourrait cloquer et brûler ; il crierait de douleur et d'angoisse, et pourrait mourir avant que vous ne l'attrapiez. Tu viendras au nom du Père, du Fils et du Saint-Esprit. Voleur, tu dois venir, † † † Voleur, tu dois venir, † † † Si tu es plus puissant, voleur, voleur, voleur, que Dieu et la Sainte Trinité, alors reste où tu es. Les dix commandements te font devoir d'observer de ne point voler ; donc tu dois revenir. † † † Amen.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « les trois noms très saints » — le Père, le Fils et le Saint-Esprit
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : à la porte par où le voleur s'en est allé, puis auprès d'un chariot
+- Fréquence / nombre de fois : non précisé dans la source (dans la formule, « Voleur, tu dois venir » revient deux fois)
+- Rituel : remarquer par quelle porte le voleur est parti ; y découper trois morceaux de bois en prononçant les trois noms très saints ; porter ces copeaux jusqu'à un chariot, sans faire de bruit ; ôter une roue et insérer le bois dans le moyeu en prononçant de nouveau les trois noms ; faire tourner la roue à rebours en s'écriant la formule, sans la tourner trop vite
+
+</div>
 
 
 ### Pour empêcher que le feu du foyer ne s'éteigne (inscription de la Trinité)
@@ -2489,11 +4823,49 @@
 
 *Note du livre : quiconque garde cette lettre dans sa maison ne souffrira point des incendies ; et si une femme en couches porte cette lettre sur elle, nulle sorcellerie, apparition ni magie ne peut lui nuire. De même, quiconque garde cette lettre chez lui, ou la porte sur sa personne, sera à l'abri des terribles épidémies et de la pestilence. † † †*
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (nom de lieu allemand)
+
+**Termes et traduction :**
+
+- « Koenigsberg » (nom de lieu allemand) — ville de Prusse où la source dit la lettre imprimée en 1715
+- « bohémien » (français ancien) — tsigane ; la source attribue la formule à un « roi bohémien d'Égypte »
+- « rançon » — ici ce que l'on abandonne au feu pour qu'il épargne le reste
+- « Jésus de Nazareth, Roi des Juifs » — inscription de la croix (Jean 19, 19)
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : lors d'un incendie
+- Lieu : sur le lieu du feu ; lettre gardée dans la maison ou portée sur soi
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : prononcer la bénédiction sur le lieu de l'incendie ; garder la lettre dans la maison contre les incendies, les épidémies et la pestilence, ou la porter sur soi ; la faire porter à une femme en couches
+
+</div>
+
 
 ### Un bon moyen d'arrêter un voleur (les trois lis)
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : immobiliser un voleur sur place ; pour le libérer, lui ordonner de partir au nom du Seigneur.*
 
 > Trois lis croissent sur la tombe de Jésus. Le premier est le courage divin ; l'autre, le sang de Dieu, si fin ; le troisième est la volonté de Dieu, sous laquelle, vous, voleurs, devez demeurer immobiles. Tiens-toi immobile, voleur ! Pas davantage notre Seigneur Jésus ne descend de la croix. Tu ne pourras quitter ce lieu. Je te le commande, au nom des quatre Évangélistes et des éléments célestes, dans les eaux ou dans le coup de feu, devant la cour de justice ou devant une apparition. Je te lie par le jour du Jugement, à demeurer immobile et à ne point avancer, jusqu'à ce que je voie toutes les étoiles du ciel et que le soleil brille clair. Par ceci j'arrête tous tes bonds et ta fuite. Cela, je te le commande, au nom de Dieu le Père, du Fils et du Saint-Esprit.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « les quatre Évangélistes » — Matthieu, Marc, Luc et Jean
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; pour remettre le voleur en liberté, lui ordonner de partir, au nom du Seigneur
+
+</div>
 
 
 ### Pour faire revenir les biens volés (le genévrier courbé)
@@ -2501,11 +4873,47 @@
 
 > Genévrier, je te courbe et te presse jusqu'à ce que le voleur ait rapporté à sa place le bien volé de N. N. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer ici le nom de la personne volée
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : de bon matin, avant le lever du soleil ; le genévrier est courbé au lever du soleil
+- Lieu : auprès d'un genévrier
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : courber le genévrier jusqu'à terre et poser une pierre dessus ; mettre sous la pierre et l'arbre le crâne d'un criminel ; dire la formule ; tracer les trois signes de croix († † †) ; quand le voleur a rapporté le butin, remettre la pierre où on l'a prise et redresser l'arbuste
+
+</div>
+
 
 ### Pour arrêter un cavalier ou plusieurs hommes à cheval
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : arrêter cavaliers, brigands et voleurs et rendre leurs armes inoffensives ; en prononçant cette grâce, retourner le couteau dans la poche et faire un nœud à sa chemise ou son mouchoir.*
 
 > En douceur je commence mon œuvre : arrête, cavalier, marcheur, brigand, arrêtez, arrêtez, voleurs. En douceur renoncez, du mal retirez-vous, puisque du sang de Jésus nous avons bu ; que votre mousquet et votre fusil soient bouchés par le sang de Jésus ; vos sabres, couteaux, épées, hallebardes et lances, qu'ils soient aussi mous que les cinq saintes plaies du Christ. Puisque trois roses seulement fleurissent sur le cœur du Sauveur — la première est bénigne, la seconde de bon vouloir, la troisième est la volonté de Dieu — tant que vous demeurez sous ces fleurs, vous devez rester immobiles aussi longtemps que je le veux ; non par moi, mais pour l'amour de Dieu le Père, de Dieu le Fils et de Dieu le Saint-Esprit, vous êtes conjurés et bannis. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « mousquet », « hallebarde » (français ancien, armes) — ancienne arme à feu portative ; arme d'hast
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : en prononçant cette grâce, retourner le couteau dans la poche de son pantalon et faire un nœud à sa chemise ou à son mouchoir ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### L'art d'éteindre le feu sans le secours de l'eau (carré SATOR)
@@ -2540,11 +4948,45 @@
 
 > Je mets pain, sel et lard sur le feu pour le voleur, pour ton péché et ta témérité si dure. Je les pose sur tes poumons, ton foie et ton cœur, pour que tu sois travaillé de terreur et de douleur ; qu'une détresse vienne sur toi avec effroi comme si tu devais être frappé mort ; que toutes les veines de ton corps éclatent et se rompent, et fassent grand ravage et grand trouble ; que tu n'aies ni paix ni repos, jusqu'à ce que ce que tu as volé tu l'aies rendu et rapporté d'où cela fut pris. À réciter trois fois, et chaque fois prononcer les trois noms les plus saints.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « les trois noms les plus saints » — le Père, le Fils et le Saint-Esprit
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : auprès d'un feu à forte flamme, en demeurant seul
+- Fréquence / nombre de fois : trois fois, en prononçant chaque fois les trois noms les plus saints
+- Rituel : prendre trois morceaux de pain, trois pincées de sel et trois morceaux de lard de porc ; faire une forte flamme, y poser le tout et dire la formule, seul
+
+</div>
+
 
 ### Pour contraindre un voleur à rendre les objets volés (les trois clous)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : contraindre un voleur à rendre les objets volés.*
 
 > Sur cette pierre je prie le Seigneur qu'il me donne trois clous sur ma parole : le premier, je l'enfonce à travers sa langue, l'autre à travers son cœur et son poumon, le troisième à travers tous ses membres, afin que le voleur se souvienne de rendre les choses ; qu'il n'ait ni paix ni repos, comme la Vierge Marie porta son enfant sur la paille. Au nom de Dieu le Père, du Fils et du Saint-Esprit.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — formule entièrement en français, sans terme étranger à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule (le texte dit « Sur cette pierre je prie… », sans autre consigne)
+
+</div>
 
 
 ### Une conjuration éprouvée (Lie, Pierre, lie)
@@ -2552,17 +4994,69 @@
 
 > Lie, Pierre, lie, Pierre, lie, Pierre, lie pour moi tous ces voleurs, mâles et femelles, qui volent dans ma maison ou sur mes terres, ou qui en ont l'intention ; lie-les avec des bandes de fer et avec les propres mains du Seigneur, avec les cinq saintes plaies, et avec les douze heures véritables, afin qu'ils se tiennent devant moi comme un bâton et regardent comme un bouc ; qu'ils me comptent les étoiles qui se tiennent au firmament ; qu'ils regardent le feuillage du Seigneur, les herbes et le gazon qui croissent sur la terre ; que le ciel soit leur couverture, la terre leur soulier. Si vous êtes plus forts que Dieu, alors vous pouvez partir d'ici ; mais si vous n'êtes pas plus forts que Dieu, restez immobiles jusqu'à ce que je vous libère par ma volonté. Qu'à cela prêtent aide Dieu le Père, Dieu le Fils et Dieu le Saint-Esprit.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « Pierre » (nom propre) — l'apôtre saint Pierre, invoqué pour lier
+- « les douze heures véritables » — expression de la formule, non expliquée dans la source
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la conjuration ; pour libérer, dire la formule de délivrance qui suit dans la source
+
+</div>
+
 
 ### Délivrance (pour libérer les voleurs liés)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : délier ceux qui ont été liés par la conjuration précédente.*
 
 > Allez, au nom de notre Seigneur Jésus-Christ, d'où vous êtes venus ; qu'à cette fin vous aident Dieu le Père, Dieu le Fils et Dieu le Saint-Esprit.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — formule entièrement en français, sans terme étranger à gloser
+
+**Mode d'emploi :**
+
+- Heure : quand on veut délier ceux que la conjuration précédente a liés
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : dire la formule de délivrance
+
+</div>
+
 
 ### Quand on vous a volé quelque chose, comment le faire revenir
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : faire revenir le voleur avec le bien volé avant trois fois vingt-quatre heures ; dit trois fois, pain, sel et lard sur le feu.*
 
 > Tout ceci, je le mets dans l'ardente braise, pour tout ton péché et ton orgueil ; le lard fera se rompre tes veines, le sel rendra ta vie amère, en sorte que ta langue cuira et cloquera ; et que ce pain te soit cuisant et rongeant comme si tu devais être frappé mort. Au nom de Dieu le Père, de Dieu le Fils et de Dieu le Saint-Esprit.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — formule entièrement en français, sans terme étranger à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : auprès du feu
+- Fréquence / nombre de fois : trois fois (« Dit trois fois »)
+- Rituel : prendre un bout de pain, une pincée de sel et un morceau de lard, les mettre sur le feu et la flamme, et dire la formule ; le voleur doit revenir avant trois fois vingt-quatre heures, et on lui dit alors de repartir au nom de Dieu
+
+</div>
 
 
 ### Grande conjuration pour contraindre un voleur à rendre le bien volé
@@ -2626,6 +5120,23 @@
 
 > Pars, au nom de la Sainte Trinité.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « saint Pierre » (nom propre) — l'apôtre, invoqué pour lier le voleur
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la formule ; pour délivrer, dire : « Pars, au nom de la Sainte Trinité. »
+
+</div>
+
 
 ### Si l'on ne peut baratter
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : mots à fixer sur la baratte quand le beurre ne prend pas.*
@@ -2661,17 +5172,71 @@
 
 > Sans peine pour toi ni pour moi, pars d'ici, au nom du Malin, sans rire ni joie.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer ici son propre nom (« prononcez ici votre nom »)
+- « au nom du Malin » — le Malin désigne le Diable ; formule de déliement donnée telle quelle par la source
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« À dire trois fois. »)
+- Rituel : dire la formule en se souvenant de l'endroit où sont ses biens et en les montrant du doigt ou de la main droite ; tracer les trois signes de croix († † †) ; pour délier, dire la seconde formule
+
+</div>
+
 
 ### Pour recouvrer le bien volé (pain, sel et lard, troisième version)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : contraindre le voleur à rendre le butin ; réciter trois fois, seul, en posant trois miettes de pain, trois pincées de sel et trois portions de lard sur un grand feu.*
 
 > Je pose pour le voleur pain, sel et lard sur la flamme, car ton péché est lourd ; je le pose sur ton poumon, ton foie et ton cœur, afin que tu ressentes une amère douleur. Il viendra sur toi détresse et effroi, comme approche une mort affreuse. Toutes les veines de ton corps éclateront, et te causeront douleur et soif inextinguible ; tu n'auras ni paix ni repos, jusqu'à ce que tout le vol tu aies rendu, et remis où tu as pris le butin, ou que tu sois saisi par l'éclair et le tonnerre. † † † Réciter trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : auprès d'un grand feu, en demeurant seul
+- Fréquence / nombre de fois : trois fois (« Réciter trois fois. »)
+- Rituel : prendre trois miettes de pain, trois pincées de sel et trois toutes petites portions de lard ; faire un grand feu, y poser ces neuf articles et dire la formule, seul ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Pour faire revenir des biens volés (Abraham, Isaac et Jacob)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : mots à écrire sur deux papiers, l'un au-dessus de la porte, l'autre sous le seuil ; le voleur reviendra le troisième jour avec les objets volés.*
 
 > Abraham † l'a lié, Isaac † l'a racheté et retrouvé, Jacob † l'a porté chez lui ; c'est lié aussi étroitement qu'acier et fer, chaînes et entraves. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « Abraham », « Isaac », « Jacob » (noms propres bibliques, d'origine hébraïque) — les trois patriarches
+- « † » après chaque nom, puis « † † † » (signe) — croix de l'original, à reproduire dans l'écrit
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : un papier au-dessus de la porte, l'autre sous le seuil
+- Fréquence / nombre de fois : formule écrite deux fois (deux papiers)
+- Rituel : écrire les mots sur deux morceaux de papier, poser l'un au-dessus de la porte et l'autre sous le seuil ; le voleur doit revenir le troisième jour avec les objets volés
+
+</div>
 
 
 ### Quand il devient difficile de baratter
@@ -2704,6 +5269,23 @@
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : arrêter un incendie en courant trois fois autour du feu.*
 
 > Feu, toi flamme ardente, le Christ, l'homme digne, te commande. Toi, feu, arrête-toi. C'est ma volonté. Ne t'étends pas davantage. Au nom de Dieu le Père, de Dieu le Fils et de Dieu le Saint-Esprit. Amen.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — formule entièrement en français, sans terme étranger à gloser
+
+**Mode d'emploi :**
+
+- Heure : lors d'un incendie
+- Lieu : autour du feu
+- Fréquence / nombre de fois : trois tours autour du feu ; nombre de récitations non précisé dans la source
+- Rituel : courir trois fois autour du feu et dire la formule
+
+</div>
 
 
 ### Un art pour éteindre le feu sans eau (carré SATOR, seconde occurrence)
@@ -2738,17 +5320,74 @@
 
 > Vous voleurs, je vous conjure d'être obéissants, comme le Christ fut obéissant à son Père céleste jusqu'à ce qu'il fût mis sur la croix ; et vous resterez immobiles pour moi, et ne partirez point de dessous mes yeux ; au nom de la Trinité, je vous ordonne, par la puissance de Dieu et l'incarnation de Jésus-Christ, de ne point vous en aller d'ici, † † † comme le Christ le Seigneur se tint sur les rives du Jourdain quand saint Jean le baptisa. Ainsi je te conjure, cheval et cavalier, de rester pour moi et de ne point quitter mes yeux, comme le Christ notre Seigneur demeura ferme quand il fut attaché à la croix, et racheta les patriarches et tout le genre humain des puissances de l'enfer. Vous voleurs, je vous lie, comme le Christ le Seigneur lia l'enfer ; ainsi êtes-vous enchaînés, vous voleurs. † † † Par les mêmes œuvres dont vous fûtes liés et fixés, je vous relâche tous de nouveau.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « patriarches » (terme biblique) — les pères de l'Ancien Testament, rachetés des enfers par le Christ
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : un jeudi matin, avant le lever du soleil
+- Lieu : sous la voûte du ciel (en plein air)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : prononcer la grâce ; tracer les trois signes de croix aux deux endroits marqués († † †) ; la dernière phrase (« Par les mêmes œuvres… je vous relâche tous de nouveau ») sert à délier
+
+</div>
+
 
 ### Comment faire qu'un voleur rende les biens volés (les trois clous du poirier)
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : contraindre le voleur à rendre le butin, avec trois clous de civière funèbre ou de fer à cheval tenus vers le soleil levant, puis enfoncés dans un poirier ; les clous doivent être graissés avec de la graisse de pécheurs repentants.*
 
 > Ô voleur ! je te lie par ce premier clou ! Je te l'enfonce dans le front et dans le crâne, afin que ce que tu as volé, tu doives le rendre à la place d'où il fut pris. Tu te sentiras si malade et si triste, en ce lieu où tu as commis le vol, comme se sentit le disciple Judas quand il trahit Jésus. Le second clou, je te l'enfoncerai dans le poumon et le foie, afin que tu te hâtes de rendre le butin ; tu te sentiras si malade et si dolent que cela t'attirera vers ce lieu, tout comme Pilate ressent les affres de l'enfer. Le troisième clou, voleur, je te l'enfonce et le brûle dans le pied, afin que tu rendes sur-le-champ les choses volées, à la place même d'où tu les as volées. Ô voleur ! je te lie et te contrains, par ces trois clous qui furent enfoncés à travers les saints pieds et les saintes mains du Christ, à rendre tout ce que tu as pris. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « civière funèbre » (français ancien) — brancard servant à porter les morts
+- « Judas », « Pilate » (noms propres bibliques) — le disciple qui trahit Jésus ; le gouverneur qui le fit crucifier
+- « graisse de pécheurs repentants » — expression donnée telle quelle, non expliquée dans la source
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : de bon matin, avant le lever du soleil
+- Lieu : auprès d'un poirier
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : prendre trois clous d'une civière funèbre, ou des clous de fer à cheval qui n'ont jamais servi ; les tenir levés vers le soleil levant et dire la formule ; tracer les trois signes de croix († † †) ; les clous doivent être graissés avec de la « graisse de pécheurs repentants » (selon l'entrée, ils sont ensuite enfoncés dans le poirier)
+
+</div>
+
 
 ### Un bon moyen de fixer les voleurs (les trois lys, seconde version)
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : fixer un voleur sur place ; dit trois fois.*
 
 > Trois lys se tiennent sur le saint tombeau de notre Seigneur. Le premier est le courage de Dieu, l'autre le sang de Dieu, le troisième la volonté de Dieu. Voleur, arrête-toi. Pas plus que Jésus-Christ ne descendit de la †, tu ne quitteras cette place. Je le commande au nom des quatre Évangélistes et des quatre éléments du ciel, que ce soit dans l'eau ou sous le feu, devant le tribunal ou face à face, que tu demeures fixé. Arrête-toi, vaurien. Arrête-toi, jusqu'à ce que je voie toutes les étoiles du ciel et que le soleil darde ses rayons, chauds ou froids. Ainsi je t'interdis de bondir et de courir. Je te l'ordonne, voleur : arrête tes voies si rusées, au nom de † † † Amen. Ceci doit être dit trois fois.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « la † » (signe) — la croix de l'original tient lieu du mot « croix »
+- « les quatre Évangélistes » — Matthieu, Marc, Luc et Jean
+- « Au nom de † † † » (signe) — « au nom du Père, du Fils et du Saint-Esprit » ; chaque croix de l'original tient lieu d'un des trois noms et marque un signe de croix
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Ceci doit être dit trois fois. »)
+- Rituel : dire la formule ; faire les trois signes de croix aux trois noms
+
+</div>
 
 
 ### Bénédiction du joug pour les bœufs
@@ -2802,17 +5441,70 @@
 
 > Le Seigneur Jésus-Christ et saint Pierre voyageaient un matin ensemble, tandis que la sainte Marie s'avançait vers une lande ; elle dit : Ah, cher Seigneur, où irons-nous ? Nous voyagerons par monts et par vaux ; protège donc, cher Seigneur, mon troupeau où qu'il soit. Saint Pierre prend sa clef et ferme par elle la gueule de chaque loup, afin qu'ils ne puissent ronger ni os ni agneau. † † † Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « lande » (français) — terre inculte couverte de bruyères
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Trois fois. »)
+- Rituel : réciter la bénédiction ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Bénédiction du joug (saint François)
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : à dire en posant pour la première fois le joug sur un bœuf.*
 
 > Bœuf, je pose sur toi le joug, au nom de saint François ; porte-le comme notre bien-aimé Seigneur Jésus-Christ porta sa croix. † † † Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « saint François » (nom propre) — saint invoqué pour la pose du joug
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : quand on pose le joug sur un bœuf pour la première fois
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Trois fois. »)
+- Rituel : dire la formule en posant le joug ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Pour empêcher les souris de faire aucun dégât dans les granges
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : protéger le grain des souris et de la vermine, en prenant les premières gerbes de la récolte dans la main droite.*
 
 > Ici je place pour l'homme son pain, mais pour souris et vermine que ce soit la mort. Au nom de Dieu le Père, et du Fils, et du Saint-Esprit.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — formule entièrement en français, sans terme étranger à gloser
+
+**Mode d'emploi :**
+
+- Heure : à la moisson, quand on ramène la première charretée
+- Lieu : dans la grange
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : en mettant les premières gerbes dans la grange, les prendre dans la main droite et dire la formule
+
+</div>
 
 
 ---
@@ -3250,6 +5942,24 @@
 
 > Toi, archi-sorcier, tu as attaqué N. N. ; que ce maléfice se retire de lui pour rentrer dans ta moelle et dans tes os, qu'il te soit retourné. Je t'exorcise pour l'amour des cinq plaies de Jésus, toi, esprit malin, et je te conjure par les cinq plaies de Jésus, hors de cette chair, de cette moelle et de ces os ; je t'exorcise pour l'amour des cinq plaies de Jésus : à cette heure même, rends la santé à N. N., au nom de Dieu le Père, de Dieu le Fils et de Dieu le Saint-Esprit. Trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « N. N. » (abréviation) — insérer ici le nom de la personne (ou de la bête) attaquée
+- « archi-sorcier » (français ancien) — maître sorcier, auteur du maléfice
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Trois fois. »)
+- Rituel : réciter la formule en nommant le malade
+
+</div>
+
 
 ### Pour bannir à jamais les gens méchants de la maison
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : bannir de la maison les gens méchants qui attaquent homme ou bête, afin qu'ils ne puissent plus faire aucun mal.*
@@ -3258,11 +5968,46 @@
 
 *Note du livre : cette formule, prononcée trois fois dans la maison de la personne que nous cherchons à aider, en ajoutant toujours, à l'endroit voulu, son nom de baptême et ses autres noms, s'est montrée excellente en plusieurs centaines de cas.*
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « lutin de la couche » (expression ancienne) — esprit malin censé tourmenter le dormeur dans son lit
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : dans la maison de la personne que l'on cherche à aider
+- Fréquence / nombre de fois : trois fois
+- Rituel : prononcer la formule en ajoutant, à l'endroit voulu, le nom de baptême et les autres noms de la personne ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Prière de sortie sous la garde de la Trinité
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier (à la suite de la formule pour la colique des petits enfants). Usage : sortir sous la protection de Dieu contre la puissance de tous les esprits ; dire trois fois et passer la main sur le mal.*
 
 > Maintenant je sors au grand nom de Dieu, je sors dans sa puissance et sa gloire, je sors sur les traces mêmes de Dieu, lesquelles sont contre la puissance de tous les esprits. Dieu le Père est devant moi, Dieu le Fils est derrière moi et à mon côté, Dieu le Saint-Esprit est en moi et avec moi. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Dites trois fois »)
+- Rituel : dire la formule et passer la main sur le mal ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Pour lier des esprits par un anathème
@@ -3270,11 +6015,48 @@
 
 > Vous autres, [arrêtez-vous] un moment, jusqu'à ce que je vous tire trois gouttes de sang que vous avez forfaites. La première, je la tire de vos dents, l'autre de votre poumon, la troisième je la tire de la maîtresse veine de votre cœur ; par là je vous ôte vos forces, et vous resterez plantés jusqu'à ce que je vous retire le lien de fer. † † † À dire trois fois.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « anathème » (français, du grec) — ici formule de bannissement, conjuration
+- « maîtresse veine » (français ancien) — veine principale
+- « forfaites » (français ancien, de « forfaire ») — perdues par sa faute
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« À dire trois fois. »)
+- Rituel : dire la formule ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Quand une personne a fait un pas fatal, comment aider et soulager
 *Source : Secrets égyptiens d'Albert le Grand, Tome second. Usage : soulager après un pas fatal ; dire trois fois et passer la main sur le mal.*
 
 > Maintenant, je sors au grand nom de Dieu ; maintenant je sors dans sa puissance et sa gloire ; maintenant je sors dans les pas de Dieu, droit contre la puissance de tous les esprits. Dieu le Père est devant moi, Dieu le Fils derrière moi et à mon côté, Dieu le Saint-Esprit est en moi et avec moi. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois (« Dites trois fois »)
+- Rituel : dire la formule et passer la main sur le mal ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ## Bible éthiopienne — Les Livres Oubliés
@@ -3287,6 +6069,24 @@
 > « Que ta miséricorde, ô Seigneur, s'élève sur ton peuple et crée en lui un esprit droit, et que l'esprit de Beliar ne règne pas sur lui pour l'accuser devant toi et le piéger de tous les sentiers de justice, afin qu'ils périssent devant ta face.
 >
 > « Mais ils sont ton peuple et ton héritage, que tu as délivré par ta grande puissance des mains des Égyptiens : crée en eux un cœur pur et un esprit saint, et qu'ils ne soient désormais plus pris au piège dans leurs péchés jusqu'à l'éternité. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Beliar » (forme grécisée de l'hébreu *Beliyya'al*, « Bélial ») — nom de l'esprit du mal, l'accusateur qui égare le peuple
+- « païens » — les nations étrangères à l'alliance
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : au mont Sinaï (selon la notice ; les Jubilés sont révélés à Moïse sur le Sinaï)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : « Moïse tomba sur sa face et pria » (Jubilés 1, 18)
+
+</div>
 
 
 ### Prière de Noé contre les mauvais esprits
@@ -3307,6 +6107,26 @@
 >
 > Et qu'ils ne dominent pas sur les esprits des vivants ; car Toi seul peux exercer leur domination sur eux. Et qu'ils n'aient plus pouvoir sur les fils des justes, désormais et à jamais. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Dieu des esprits de toute chair » — titre divin : maître du souffle de tout vivant
+- « veilleurs » — anges descendus sur terre avant le déluge, « pères de ces esprits » mauvais
+- « fils de perdition » — les hommes anéantis par le déluge
+- « lieu de condamnation » — lieu où Noé demande que les esprits soient emprisonnés
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Noé « pria devant l'Éternel son Dieu » après que ses fils lui eurent rapporté que les démons égaraient, aveuglaient et tuaient les fils de ses fils (Jubilés 10, 2-3) ; aucune posture indiquée
+
+</div>
+
 
 ### Prière d'Abram dans la nuit des étoiles
 *Source : Bible éthiopienne — Les Livres Oubliés, Jubilés 12, 19-21. Usage : prière de consécration au Dieu unique et de délivrance des mauvais esprits, prononcée par Abram après avoir renoncé à l'astrologie.*
@@ -3322,6 +6142,24 @@
 > Afin que nous ne nous égarions plus désormais et pour toujours. »
 >
 > Et il dit : Dois-je retourner à Ur des Chaldéens qui cherchent ma face, afin que je puisse revenir vers eux, dois-je rester ici en ce lieu ? Le droit chemin devant Toi prospère entre les mains de Ton serviteur afin qu'il puisse l'accomplir et que je ne puisse pas marcher dans la tromperie de mon cœur, ô mon Dieu.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Dieu Très-Haut » (correspond à l'hébreu *El 'Elyon*) — titre divin
+- « Ur des Chaldéens » — ville d'origine d'Abram, en Chaldée
+
+**Mode d'emploi :**
+
+- Heure : la nuit, à la nouvelle lune du septième mois, Abram ayant veillé du soir au matin pour observer les étoiles (Jubilés 12, 16 et 19)
+- Lieu : non précisé dans la source (« ici en ce lieu » ; Abram quittera Haran au verset 28)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Abram veille assis, seul ; une parole lui vient au cœur — tous les signes des astres sont dans la main du Seigneur — et il renonce à les scruter, puis « il pria cette nuit-là » (12, 16-19)
+
+</div>
 
 
 ## Sources diverses (domaine public)
@@ -4085,11 +6923,46 @@
 
 > Je te conjure, rameau de noisetier d'un été, par la puissance de Dieu, par l'obéissance de Jésus-Christ de Nazareth, propre fils de Dieu et de Marie, qui mourut sur la croix, et qui, par la puissance de Dieu, par la vérité de Dieu, ressuscita des morts ; Dieu le Père, le Fils et le Saint-Esprit, qui es la vérité même : montre-moi où l'argent et l'or sont cachés.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « baguette de fortune » (expression ancienne) — baguette divinatoire
+- « rameau de noisetier d'un été » — pousse de noisetier venue en une seule année
+
+**Mode d'emploi :**
+
+- Heure : dans la matinée, avant midi
+- Lieu : auprès d'un buisson de noisetier qui a poussé en une année et qui a deux rameaux
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : se placer face au soleil levant, prendre les rameaux dans les deux mains et dire la conjuration
+
+</div>
+
 
 ### Pour bien vendre du bétail
 *Source : Secrets égyptiens d'Albert le Grand, Tome premier. Usage : faire accourir les acheteurs pour le bétail qu'on veut vendre, en le faisant passer par une eau courante et en versant trois poignées d'eau sur l'animal.*
 
 > Que chacun coure après moi pour m'acheter mon bétail. Aussi vrai que le Christ fut baptisé de l'eau du fleuve du Jourdain, ainsi moi aussi je te baptise. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : dans une eau courante
+- Fréquence / nombre de fois : trois fois (à chacune des trois poignées d'eau)
+- Rituel : faire passer l'animal par une eau courante, verser sur lui trois poignées d'eau et dire chaque fois la formule ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ### Comment faire s'arrêter le gibier sauvage et d'autres animaux
@@ -5356,6 +8229,26 @@
 
 > Celui qui demeure sous l’abri du Très-Haut repose à l’ombre du Tout-Puissant. Je dis de l’Éternel : Il est mon refuge et ma forteresse, mon Dieu, en qui je me confie. Certes, il me délivrera du filet de l’oiseleur et de la peste funeste. Il te couvrira de ses plumes, et sous ses ailes tu trouveras refuge ; sa vérité sera ton bouclier et ta cuirasse. Tu ne craindras ni les terreurs de la nuit, ni la flèche qui vole de jour. Parce que tu as fait de l’Éternel, qui est mon refuge, du Très-Haut, ta demeure, aucun malheur ne t’atteindra, aucun fléau n’approchera de ta tente. Puisqu’il s’est attaché à moi par amour, je le délivrerai ; je le placerai dans les hauteurs, parce qu’il connaît mon nom. Il m’invoquera, et je lui répondrai ; je serai avec lui dans la détresse ; je le délivrerai et je l’honorerai. Je le rassasierai de longs jours et je lui ferai voir mon salut. — Qu’ainsi tu me viennes en aide, à moi et à tous ceux qui cherchent ton saint [nom], ✠ Dieu le Père, ✠ Dieu le Fils, ✠ Dieu le Saint-Esprit. Amen.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** hébreu (psaume cité en traduction française) ; français
+
+**Termes et traduction :**
+
+- « l'Éternel » — manière française de rendre le nom divin (tétragramme YHWH)
+- « ✠ » — croix marquant chacune des trois invocations finales (Père, Fils, Saint-Esprit)
+- « [nom] » — mot restitué entre crochets par l'éditeur
+- « Amen » (hébreu) — « ainsi soit-il »
+
+**Mode d'emploi :**
+
+- Heure : de nuit, aux heures que les Instructions fixent pour chaque jour (par exemple la nuit du lundi de onze heures à trois heures, la nuit du samedi de dix heures à minuit), et à la nouvelle lune (Instructions, 4-5)
+- Lieu : à l'intérieur du cercle, tracé sur parchemin avec le sang de jeunes colombes blanches (Instructions, 6)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : après avoir consacré le cercle et y être entré en disant « Tetragrammaton, Theos, Ischyros, Athanatos, Messias, Imas, Kyrie Eleison. Amen. », commencer l'opération par cette prière
+
+</div>
+
 
 ### Altissima Dei Verba — paroles coercitives des esprits
 *Source : Appendice, « NOTE — De l’usage des sceaux » (Ex VI. et VII. Libro Mosis, Bibliae Arcano Magicae). Usage : contraindre les grands princes hésitants, en plaçant le sceau au-dessus de la fumée d’encens et de myrrhe.*
@@ -5660,11 +8553,48 @@
 
 > Tu es le Seigneur des seigneurs, le Dieu des dieux et le Roi des rois, et le trône de ta gloire demeure à travers toutes les générations du monde, et ton nom est saint <et béni>, et glorieux pour toute l'éternité [et il est béni et glorieux]. C'est toi qui as tout fait, et en toi réside le pouvoir sur toutes choses ; tout est découvert et à nu devant toi ; toi, tu vois tout, et il n'est rien qui puisse se dérober à toi. Tu as vu ce qu'a fait Azazel, comment il a enseigné toute injustice sur la terre, et dévoilé les secrets éternels qui s'accomplissent dans les cieux ; <et> de quelle manière Semyaza, auquel tu avais donné le pouvoir de dominer sur ses compagnons, a instruit les hommes. Et ils s'en sont allés vers les filles des hommes, sur la terre, et ils ont couché avec elles et ils se sont souillés avec ces femmes, et ils leur ont découvert tout péché. Or ces femmes ont mis au monde des géants par qui la terre entière a été remplie de sang et d'injustice. Et maintenant voici que les âmes de ceux qui sont morts crient et se plaignent jusqu'aux portes du ciel ; et leur gémissement est monté, et il ne peut sortir devant l'injustice qui se commet sur la terre. Mais toi, tu connais toutes choses avant qu'elles soient, et toi, tu sais cela, et tu les tolères (les géants), et tu ne nous dis pas ce que nous devons leur faire pour cela.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original araméen) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Azazel » — un des chefs des anges déchus, qui « a enseigné toute injustice sur la terre » et dévoilé les secrets célestes
+- « Semyaza » — chef des anges déchus, à qui pouvoir avait été donné sur ses compagnons
+- « géants » — enfants nés des anges et des filles des hommes
+- « < > » et « [ ] » — signes de l'éditeur : mots restitués ou doublets du texte éthiopien
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : du haut du ciel, d'où Michaël, Uriel, Raphaël et Gabriel voient le sang répandu sur la terre (Hénoch 9, 1)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source (parole adressée par les saints du ciel au « Seigneur des rois », à qui ils portent la cause des âmes qui se plaignent ; aucun geste indiqué)
+
+</div>
+
 
 ### Doxologie d'Hénoch au séjour des âmes
 *Source : Bible éthiopienne — Les Livres Oubliés, Hénoch 22, 14. Usage : bénédiction prononcée après la vision du séjour des morts ; louange du Juge éternel.*
 
 > Béni soit mon Seigneur, le Seigneur de justice, qui règne pour l'éternité.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original araméen) ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : « à ce moment », aussitôt après la vision (Hénoch 22, 14)
+- Lieu : devant les cavités où sont séparées les âmes des morts, vues par Hénoch dans son voyage
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source (« je bénis le Seigneur de gloire et je dis »)
+
+</div>
 
 
 ### Louange d'Hénoch au séjour des justes (avec le Trisagion céleste)
@@ -5722,6 +8652,25 @@
 >
 > « Et que le Seigneur Dieu soit pour toi et toi, le fils premier-né, un père, et pour le peuple à jamais. Va en paix, mon fils. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Mastêmâ » (hébreu *mastemah*, « hostilité ») — prince des esprits mauvais dans le livre des Jubilés
+- « Adam, Enoch, Noé et Sem » — les patriarches dont les bénédictions sont transmises à Jacob
+- « firmament » — la voûte du ciel
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Abraham appelle Jacob sous les yeux de Rébecca sa mère, l'embrasse et le bénit (Jubilés 19, 26)
+
+</div>
+
 
 ### Action de grâces d'Abraham à la fête des prémices
 *Source : Bible éthiopienne — Les Livres Oubliés, Jubilés 22, 6-9. Usage : bénédiction du Créateur avant le repas et action de grâces d'un vieillard rassasié de jours ; prière pour la descendance.*
@@ -5737,6 +8686,25 @@
 > « L'épée de l'adversaire ne m'a pas vaincu dans tout ce que tu m'as donné, à moi et à mes enfants, tous les jours de ma vie jusqu'à ce jour.
 >
 > « Mon Dieu, que ta miséricorde et ta paix soient sur ton serviteur et sur la postérité de ses fils, afin qu'ils soient pour toi une nation choisie et un héritage parmi toutes les nations de la terre, désormais pour tous les jours des générations de la terre, jusqu'à tous les âges. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Dieu Très-Haut » (correspond à l'hébreu *El 'Elyon*) — titre divin
+- « graisses de la terre » — les meilleurs produits du sol
+- « fête des prémices » — la fête des semaines, fête des premiers fruits de la moisson (Jubilés 22, 1)
+
+**Mode d'emploi :**
+
+- Heure : à la fête des semaines (prémices de la moisson), l'année de la mort d'Abraham (Jubilés 22, 1)
+- Lieu : auprès d'Abraham ; Isaac offre le sacrifice sur l'autel que son père avait fait à Hébron (22, 3)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Abraham bénit après avoir mangé et bu : Rébecca a fait des gâteaux nouveaux avec le grain nouveau, que Jacob lui apporte avec le sacrifice d'actions de grâces envoyé par Isaac (22, 4-6)
+
+</div>
 
 
 ### Grande bénédiction d'Abraham sur Jacob
@@ -5849,6 +8817,25 @@
 >
 > « Et bénis-le de toutes tes bénédictions dès désormais jusqu'à tous les jours de l'éternité, et renouvelle ton alliance et ta grâce avec lui et avec sa postérité selon tout ton bon plaisir pour toutes les générations de la terre. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Dieu Très-Haut » (correspond à l'hébreu *El 'Elyon*) — titre divin
+- « Ur en Chaldée » — ville d'où Dieu a fait sortir Abraham
+- « sainte semence » — la descendance sainte promise à Abraham
+
+**Mode d'emploi :**
+
+- Heure : au coucher, juste avant la mort d'Abraham (selon la notice)
+- Lieu : sur le lit où Abraham et Jacob sont couchés ensemble (Jubilés 22, 26)
+- Fréquence / nombre de fois : non précisé dans la source (Abraham embrasse Jacob sept fois avant de le bénir)
+- Rituel : Jacob dort sur le sein d'Abraham, qui l'embrasse sept fois puis le bénit « de tout son cœur » (22, 26-27)
+
+</div>
+
 
 ### Bénédiction de Rébecca sur Jacob
 *Source : Bible éthiopienne — Les Livres Oubliés, Jubilés 25, 12-23. Usage : bénédiction maternelle prononcée les mains posées sur la tête du fils, quand « l'esprit de justice » descendit dans sa bouche.*
@@ -5897,6 +8884,26 @@
 > « Que le Seigneur du monde t'aime
 > Comme le cœur de ta mère et son affection se réjouissent en toi et te bénissent. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « esprit de justice » — l'inspiration qui descend dans la bouche de Rébecca pour bénir
+- « Dieu des siècles », « Seigneur du monde », « Dieu Très-Haut » — titres divins
+- « semence » — la descendance
+- « (né) » et « [Mon affection] » — mots suppléés ou incertains, signalés par l'éditeur
+
+**Mode d'emploi :**
+
+- Heure : « à cette heure-là », quand l'esprit de justice descend dans sa bouche (Jubilés 25, 14)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Rébecca lève son visage vers le ciel, étend les doigts de ses mains, ouvre la bouche et bénit le Très-Haut (25, 11) ; puis elle pose ses deux mains sur la tête de Jacob (25, 14) ; à la fin elle l'embrasse (25, 23)
+
+</div>
+
 
 ### Bénédiction d'Isaac sur Jacob
 *Source : Bible éthiopienne — Les Livres Oubliés, Jubilés 26, 22-24. Usage : la bénédiction de l'aîné (rosée du ciel et graisse de la terre), transmise à Jacob par ruse.*
@@ -5914,6 +8921,25 @@
 > Soient communiquées à toi et à ta postérité pour toujours :
 > Maudit soit celui qui te maudit,
 > Et béni soit celui qui te bénit. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « l'Éternel » — manière française de rendre le nom divin (tétragramme YHWH)
+- « rosée du ciel » — image de la fécondité donnée d'en haut
+- « (plein) » — mot suppléé par le traducteur
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Isaac fait approcher son fils, qui le baise ; il sent l'odeur de ses vêtements, puis le bénit (Jubilés 26, 21-22)
+
+</div>
 
 
 ### Bénédiction d'Isaac sur Lévi
@@ -5945,6 +8971,26 @@
 > Et béni soit celui qui te bénit,
 > Et maudite soit toute nation qui te maudira. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Lévi » (hébreu *Levi*, rapproché de *lavah*, « s'attacher ») — d'où le jeu de mots du texte : « Tu seras uni au Seigneur »
+- « anges de la présence » — anges qui servent devant la face de Dieu, modèle du service de Lévi au sanctuaire
+- « semence » — la descendance
+- « (Même) » — mot suppléé par le traducteur
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : dans la chambre où Isaac est couché, à la maison d'Abraham (Jubilés 31, 5 et 8)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : l'obscurité quitte les yeux d'Isaac, qui embrasse et baise les deux fils de Jacob ; « l'esprit de prophétie descendit dans sa bouche », et il prend Lévi par la main droite et Juda par la gauche (31, 9-12) ; Lévi est béni le premier
+
+</div>
+
 
 ### Bénédiction d'Isaac sur Juda
 *Source : Bible éthiopienne — Les Livres Oubliés, Jubilés 31, 18-20. Usage : bénédiction prophétique de la royauté et du salut d'Israël, prononcée par Isaac, la main gauche sur Juda.*
@@ -5966,17 +9012,74 @@
 > Et tous ceux qui te haïssent, t'affligent et te maudissent
 > Seront déracinés et détruits de la terre et seront maudits. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Juda » (hébreu *Yehudah*) — quatrième fils de Jacob, à qui est promise la principauté sur ses frères
+- « Jacob » / « Israël » — les deux noms du patriarche, désignant ici son peuple
+- « païens » — les nations étrangères
+- « [Et tous les peuples trembleront] » — doublet signalé entre crochets par l'éditeur
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : dans la chambre où Isaac est couché, à la maison d'Abraham (Jubilés 31, 5 et 8)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : « l'esprit de prophétie descendit dans sa bouche » ; Isaac tient Lévi par la main droite et Juda par la gauche (31, 12) ; Juda est béni après Lévi (31, 18), puis Isaac les embrasse de nouveau (31, 21)
+
+</div>
+
 
 ### Bénédiction de Raguel et Anne au matin des noces
 *Source : Bible éthiopienne — Les Livres Oubliés, Tobie 8, 17-19. Usage : bénédiction de soulagement et d'action de grâces des parents de Sara, apprenant que leur gendre est vivant.*
 
 > « Nous vous bénissons, Seigneur, Dieu d'Israël, car le malheur que nous redoutions n'est pas arrivé. Vous avez usé envers nous de miséricorde, et vous avez éloigné de nous l'ennemi qui nous persécutait. Vous avez eu pitié de deux enfants uniques. Faites, Seigneur, qu'ils vous bénissent de plus en plus, et qu'ils vous offrent un sacrifice de louange pour leur préservation, afin que toutes les nations reconnaissent que vous seul êtes Dieu sur toute la terre. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « l'ennemi qui nous persécutait » — le démon qui faisait mourir les maris de Sara, lié par l'ange Raphaël (Tobie 8, 3)
+- « deux enfants uniques » — le jeune Tobie et Sara, chacun enfant unique de ses parents
+- « sacrifice de louange » — offrande d'action de grâces
+
+**Mode d'emploi :**
+
+- Heure : vers le chant du coq, avant le jour (Tobie 8, 11 et 14)
+- Lieu : dans la maison de Raguel
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Raguel a fait creuser une fosse, puis envoie une servante qui trouve les époux sains et saufs, endormis ; à cette nouvelle, « Raguel et Anne, sa femme, bénirent le Seigneur » (8, 11-16)
+
+</div>
+
 
 ### Bénédiction de Gabélus sur Tobie et Sara
 *Source : Bible éthiopienne — Les Livres Oubliés, Tobie 9, 9-11. Usage : bénédiction prononcée par un ami de la famille en larmes de joie, pour la descendance des jeunes époux.*
 
 > « Que le Dieu d'Israël te bénisse, car tu es le fils d'un homme excellent, juste et craignant Dieu, et faisant beaucoup d'aumônes ! Que la bénédiction se répande aussi sur ta femme et sur vos parents ! Puissiez-vous voir vos fils et les fils de vos fils, jusqu'à la troisième et à la quatrième génération ! Que votre postérité soit bénie du Dieu d'Israël, qui règne dans les siècles des siècles ! »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Gabélus » (forme latine de la Vulgate) — l'homme de Ragès, ville des Mèdes, chez qui Raphaël va recouvrer l'argent et qu'il amène aux noces
+- « Dieu d'Israël » — titre divin
+
+**Mode d'emploi :**
+
+- Heure : pendant le repas de noces : Gabélus trouve Tobie à table (Tobie 9, 8)
+- Lieu : dans la maison de Raguel
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Tobie se lève aussitôt, ils s'embrassent ; Gabélus pleure et bénit Dieu (9, 8)
+
+</div>
 
 
 ### Cantique de Tobie — Jérusalem restaurée
@@ -6031,6 +9134,26 @@
 > et l'on chantera dans ses rues : Alléluia !
 > Béni soit le Seigneur qui a donné cette gloire à Jérusalem,
 > et qu'il règne sur elle aux siècles des siècles ! Amen ! »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Alléluia » (hébreu *hallelu-Yah*) — « Louez Yah (le Seigneur) »
+- « Amen » (hébreu) — « ainsi soit-il », « c'est vrai »
+- « le grand Nom » — le nom de Dieu, invoqué dans Jérusalem
+- « Roi des siècles », « Dieu des siècles » — titres divins d'éternité
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : « Le vieux Tobie, ouvrant la bouche, bénit le Seigneur » (Tobie 13, 1) ; aucun autre geste indiqué
+
+</div>
 
 
 ### Cantique d'action de grâces de Jésus, fils de Sirach
@@ -6211,11 +9334,46 @@
 >
 > Il cria à haute voix et dit : « Vous êtes grand, Seigneur, Dieu de Daniel, et il n'y en a point d'autre que vous ! »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec (additions grecques de Daniel) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : première parole : pendant les six jours passés dans la fosse, quand Habacuc apporte le repas (Daniel 14, 30-37) ; seconde parole : le septième jour, à la venue du roi (14, 39-40)
+- Lieu : à Babylone, dans la fosse aux lions (Daniel) et au bord de la fosse (le roi)
+- Fréquence / nombre de fois : non précisé dans la source (deux paroles distinctes, de deux personnages)
+- Rituel : Daniel répond à l'appel d'Habacuc, puis se lève et mange (14, 37-38) ; le roi, voyant Daniel assis au milieu des lions, « cria à haute voix » et le fit retirer de la fosse (14, 39-40)
+
+</div>
+
 
 ### Doxologie de Jacob retrouvant Joseph
 *Source : Bible éthiopienne — Les Livres Oubliés, Jubilés 45, 3-4. Usage : bénédiction spontanée du vieux Jacob (Israël) en retrouvant vivant son fils Joseph qu'il croyait mort.*
 
 > « Maintenant que le Seigneur Dieu d'Israël soit béni, le Dieu d'Abraham et le Dieu d'Isaac qui n'a pas refusé sa miséricorde et sa grâce à son serviteur Jacob. Il me suffit d'avoir vu ton visage alors que je suis encore en vie ; oui, la vision que j'ai eue à Béthel est vraie. Béni soit le Seigneur mon Dieu pour toujours et à jamais, et béni soit son nom. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Israël » — nom de Jacob ; « Dieu d'Israël » est ici dit par Israël lui-même
+- « Béthel » (hébreu *Beth-El*, « maison de Dieu ») — lieu de la vision de Jacob, qu'il déclare véridique
+
+**Mode d'emploi :**
+
+- Heure : à l'arrivée en Égypte, à la nouvelle lune du quatrième mois (Jubilés 45, 1)
+- Lieu : au pays de Goshen, en Égypte (45, 1-2)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Joseph va au-devant de son père, se jette à son cou et pleure ; Israël prononce alors la bénédiction (45, 2-3)
+
+</div>
 
 
 ### Invocations d'Abram à ses autels de Béthel
@@ -6224,6 +9382,24 @@
 > « Toi, le Dieu éternel, tu es mon Dieu. »
 >
 > « Toi, le Dieu Très-Haut, tu es mon Dieu pour toujours et à jamais. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Dieu éternel » (correspond à l'hébreu *El 'Olam*) — titre divin
+- « Dieu Très-Haut » (correspond à l'hébreu *El 'Elyon*) — titre divin
+
+**Mode d'emploi :**
+
+- Heure : première invocation : à la nouvelle lune du premier mois (Jubilés 13, 8) ; seconde : au retour d'Égypte (13, 15-16)
+- Lieu : à l'autel bâti sur la montagne, Béthel à l'ouest et Aï à l'est (13, 5 et 15)
+- Fréquence / nombre de fois : deux invocations distinctes, une à chacun des deux séjours
+- Rituel : Abram bâtit l'autel, invoque le nom du Seigneur et offre un holocauste (13, 8-9) ; à son retour il offre de nouveau un holocauste et invoque le nom du Seigneur (13, 16)
+
+</div>
 
 
 ### Bénédiction d'Abraham sur Ismaël, Isaac et les fils de Ketura
@@ -6262,6 +9438,27 @@
 > Et bénis tes fils en mon nom,
 > Afin qu'ils soient bénis comme moi. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Sodome », « Gomorrhe » — villes détruites, types de la malédiction
+- « un sifflement » — un objet de dérision (tournure biblique)
+- « dieux en fonte ou gravés » — idoles de métal fondu ou sculptées
+- « Dieu Très-Haut », « Dieu du ciel » — titres divins
+- « (d'hommes) » — mot suppléé par le traducteur
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Abraham convoque Ismaël et ses douze fils, Isaac et ses deux fils, les six fils de Ketura et leurs fils, et leur donne ses commandements (Jubilés 20, 1-2) ; il remet ensuite des présents à Ismaël et aux fils de Ketura et les renvoie loin d'Isaac (20, 11)
+
+</div>
+
 
 ### Dernière bénédiction d'Abraham sur Isaac
 *Source : Bible éthiopienne — Les Livres Oubliés, Jubilés 21, 24-25. Usage : conclusion des dernières paroles d'Abraham à Isaac sur les sacrifices et la pureté ; formule de départ en paix.*
@@ -6278,11 +9475,48 @@
 > Et puisse-t-il bénir toute ta postérité et le reste de ta postérité pour les générations et pour toujours, avec toutes les justes bénédictions,
 > Afin que tu sois une bénédiction sur toute la terre. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Dieu Très-Haut » (correspond à l'hébreu *El 'Elyon*) — titre divin
+- « plante de justice » — image de la descendance juste issue d'Isaac
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Abraham, devenu vieux, appelle Isaac son fils et lui donne ses commandements (Jubilés 21, 1) ; ces paroles en sont la conclusion, et Isaac « sortit de chez lui en se réjouissant » (21, 26)
+
+</div>
+
 
 ### Prière d'Esdras pour être rempli de l'Esprit-Saint et réécrire les Écritures brûlées
 *Source : Bible éthiopienne — Les Livres Oubliés, 4 Esdras 14, 18-22. Usage : prière prononcée sous le chêne, après que la voix du buisson a annoncé à Esdras sa mort prochaine et sa mission de réécrire les Écritures perdues.*
 
 > « Ô Seigneur, je m'en vais trouver le peuple comme vous me l'ordonnez, et je le reprendrai, mais qui instruira ceux qui viendront après nous ? Car le siècle est plongé dans d'affreuses ténèbres, et la lumière n'éclaire point les pas de ceux qui l'habitent. Le livre de votre loi a été consumé par le feu. C'est pourquoi il ne se trouve plus personne qui soit instruit des grandes choses que vous avez faites, et de celles que vous devez faire dans la suite des temps. Si donc j'ai trouvé grâce devant vous, remplissez-moi de votre Esprit-Saint, et j'écrirai tout ce que vous avez opéré dans le monde dès le commencement, et tel qu'il était écrit dans le livre de la loi, afin que les hommes puissent marcher dans vos voies et vivre jusqu'à la fin des siècles, s'ils le veulent. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** latin (4 Esdras de la Vulgate) et guèze (*Ezra Sutuel*) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « le siècle » (latin *saeculum*) — le monde, l'âge présent
+- « le livre de votre loi » — les Écritures, consumées par le feu, qu'Esdras demande à réécrire
+- « Esprit-Saint » — l'inspiration divine demandée pour écrire
+
+**Mode d'emploi :**
+
+- Heure : « le troisième jour » (4 Esdras 14, 1)
+- Lieu : sous un chêne, la voix sortant d'un buisson (14, 1-2)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Esdras est assis sous le chêne ; à l'appel de la voix il se lève aussitôt et répond « Seigneur, me voilà » (14, 1-2), puis prononce cette prière ; aucun autre geste indiqué
+
+</div>
 
 
 ### Bénédiction de Noé sur Sem et malédiction de Canaan
@@ -6294,11 +9528,47 @@
 >
 > « Dieu agrandira Japhet, et Dieu habitera dans la demeure de Sem, et Canaan sera son serviteur. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Canaan » — le plus jeune fils de Cham, sur qui tombe la malédiction
+- « Sem », « Japhet » — les deux fils de Noé qui ont couvert leur père
+- « Dieu agrandira Japhet » — jeu de mots hébreu sur le nom *Yefet*
+
+**Mode d'emploi :**
+
+- Heure : au réveil de Noé, sorti de son sommeil (Jubilés 7, 10)
+- Lieu : non précisé dans la source (Noé s'était endormi dans sa tente, 7, 7)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source (Noé « maudit son fils », puis « bénit Sem »)
+
+</div>
+
 
 ### Bénédiction de Rébecca sur Lévi et Juda
 *Source : Bible éthiopienne — Les Livres Oubliés, Jubilés 31, 7. Usage : courte bénédiction de la grand-mère Rébecca sur ses petits-fils Lévi et Juda, retrouvés à Béthel, avant la grande bénédiction prophétique que leur donnera Isaac.*
 
 > Et elle les embrassa, les baisa et les bénit, en disant : « En vous la postérité d'Abraham s'illustrera, et vous serez une bénédiction sur la terre. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : à la maison d'Abraham, où demeurent Isaac et Rébecca ; Rébecca sort de la tour au-devant de Jacob (Jubilés 31, 5-6)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Rébecca voit les deux fils de Jacob, les reconnaît, les embrasse, les baise et les bénit (31, 7)
+
+</div>
 
 
 ### Testament et bénédiction d'Isaac à Ésaü et Jacob
@@ -6309,6 +9579,27 @@
 > « Et que chacun aime son frère avec affection et justice, et que personne ne désire du mal contre son frère désormais et pour toujours, tous les jours de votre vie, afin que vous puissiez prospérer dans toutes vos actions et ne pas être détruits. [...]
 >
 > « Qu'une bénédiction repose aujourd'hui sur vous, mes fils, et sur votre postérité, car vous m'avez donné du repos, et mon cœur n'est pas peiné au sujet du droit d'aînesse [...] Que le Dieu Très-Haut bénisse l'homme qui pratique la justice, lui et sa postérité pour toujours. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « l'Éternel » — manière française de rendre le nom divin (tétragramme YHWH)
+- « la maison éternelle » — le séjour des pères, la tombe
+- « plante de justice » — image d'une descendance juste qui ne sera pas déracinée
+- « droit d'aînesse » — la part du premier-né, objet du différend entre Ésaü et Jacob
+- « [...] » — coupures de l'extrait
+
+**Mode d'emploi :**
+
+- Heure : le jour de la mort d'Isaac (Jubilés 36, 17-18)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Isaac appelle ses deux fils Ésaü et Jacob, qui viennent à lui (36, 1) ; il partage ses biens entre eux ce jour-là (36, 12) ; ses instructions et sa bénédiction achevées, ils mangent et boivent ensemble devant lui (36, 17)
+
+</div>
 
 
 ### Louange de Judith et bénédiction d'Ozias après la mort d'Holoferne
@@ -6322,6 +9613,26 @@
 >
 > Et tout le peuple répondit : « Ainsi soit-il ! Ainsi soit-il ! »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Ozias » — « le prince du peuple d'Israël », qui bénit Judith
+- « Dieu très haut » — titre divin
+- « Ainsi soit-il ! » — traduction de l'hébreu *Amen*, réponse de l'assemblée
+- « [...] » — coupure de l'extrait
+
+**Mode d'emploi :**
+
+- Heure : de nuit (« cette nuit », flambeaux allumés ; Judith 13, 16 et 18)
+- Lieu : à la porte de la ville, Judith étant montée sur un lieu élevé (13, 12 et 16)
+- Fréquence / nombre de fois : la réponse du peuple est dite deux fois : « Ainsi soit-il ! Ainsi soit-il ! »
+- Rituel : tous les habitants accourent et se rassemblent autour d'elle en allumant des flambeaux ; Judith commande le silence, puis parle (13, 15-17) et montre la tête d'Holoferne (13, 19) ; tous adorent le Seigneur, Ozias la bénit, et le peuple répond
+
+</div>
+
 
 ### Bénédiction du grand prêtre Simon sur Israël
 *Source : Bible éthiopienne — Les Livres Oubliés, Ecclésiastique 50, 20-24. Usage : bénédiction sacerdotale donnée par le grand prêtre Simon, fils d'Onias, les mains levées sur toute l'assemblée au sortir du service du sanctuaire ; le peuple se prosterne pour la recevoir.*
@@ -6330,6 +9641,24 @@
 >
 > « Et maintenant, bénissez le Seigneur de l'univers, qui fait partout de grandes choses, qui a exalté nos jours depuis l'origine, et nous a traités selon sa miséricorde. Qu'il nous donne la joie du cœur, et que la paix soit de nos jours en Israël comme aux jours du passé ! Que sa miséricorde demeure perpétuellement avec nous, et qu'il nous délivre quand son jour sera venu ! »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec (Septante, d'après un original hébreu) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « la bénédiction du Seigneur » — bénédiction donnée par le grand prêtre, « de ses lèvres », au nom de Dieu
+- « Très-Haut », « Seigneur de l'univers » — titres divins
+
+**Mode d'emploi :**
+
+- Heure : à la fin du service de l'autel, après la libation, le chant et la prière du peuple (Ecclésiastique 50, 14-19)
+- Lieu : au temple, devant toute l'assemblée des enfants d'Israël
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : le grand prêtre descend et élève sa main sur toute l'assemblée ; le peuple se prosterne de nouveau pour recevoir la bénédiction (50, 20-21)
+
+</div>
+
 
 ### Exhortation de l'ange Raphaël à bénir Dieu
 *Source : Bible éthiopienne — Les Livres Oubliés, Tobie 12, 6-20. Usage : au moment de se révéler et de repartir, l'archange Raphaël enseigne à Tobie et à son fils la vertu de la prière, du jeûne et de l'aumône, et les exhorte à bénir Dieu et à publier ses œuvres.*
@@ -6337,6 +9666,25 @@
 > « Bénissez le Dieu du ciel et rendez-lui gloire devant tout être qui a vie, parce qu'il a exercé envers vous sa miséricorde. Il est bon de tenir caché le secret du roi, mais il est honorable de révéler et de publier les œuvres de Dieu. La prière est bonne avec le jeûne, et l'aumône vaut mieux que l'or et les trésors. Car l'aumône délivre de la mort, et c'est elle qui efface les péchés, et qui fait trouver la miséricorde et la vie éternelle. [...] Lorsque tu priais avec larmes et que tu donnais la sépulture aux morts [...] je présentais ta prière au Seigneur. [...] Je suis l'ange Raphaël, un des sept qui nous tenons en présence du Seigneur. »
 >
 > « Que la paix soit avec vous ! Ne craignez point. [...] Il est donc temps que je retourne vers celui qui m'a envoyé ; mais vous, bénissez Dieu et publiez toutes ses merveilles. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Raphaël » (hébreu *Refa'el*, « Dieu guérit ») — l'ange, « un des sept qui nous tenons en présence du Seigneur »
+- « le secret du roi » — par opposition aux œuvres de Dieu, qu'il est honorable de publier
+- « [...] » — coupures de l'extrait
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : à l'écart : Tobie et son fils prennent l'ange à part, et il leur parle seul à seuls (Tobie 12, 5-6)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : l'ange exhorte à bénir Dieu et à publier ses œuvres, et recommande la prière avec le jeûne et l'aumône ; il rappelle que Tobie priait avec larmes et ensevelissait les morts
+
+</div>
 
 
 ## Sources diverses (domaine public)
@@ -6494,6 +9842,78 @@
 - Lieu : à Gabaon, haut lieu où Salomon avait offert mille holocaustes
 - Fréquence / nombre de fois : une seule demande
 - Rituel : précédée d'un sacrifice de mille holocaustes ; Dieu répond en accordant à Salomon, en plus de la sagesse demandée, la richesse et la gloire qu'il n'avait pas demandées
+
+</div>
+
+
+## Livres de dévotion (domaine public)
+
+### Prière à Marie, avocate des âmes au jour du jugement
+*Source : abbé J.-B. Lemarchal, « Paraphrase des litanies de la sainte Vierge » (1888), tome 2, chapitre XXXVI « Salut des infirmes » (Salus infirmorum), article III « Marie, avocate des âmes au jugement », p. 161. Usage : demander à Marie d'intercéder auprès de son Fils pour obtenir, au jugement, d'être avec les saints.*
+
+> Ô Marie ! quand viendra le terrible jour du jugement, où notre vie sera sévèrement examinée, intercédez auprès de votre Fils afin que notre partage soit d'être avec les saints. (*In tremendo Dei judicio.*)...
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, latin
+
+**Termes et traduction :**
+
+- « In tremendo Dei judicio » (latin) — « Au redoutable jugement de Dieu », formule latine que l'auteur place à la fin de la prière
+- « Salus infirmorum » (latin) — « Santé des malades », invocation des litanies de Lorette, titre courant du chapitre dans la source
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source pour la prière ; la « Pratique » qui la suit se fait « avant de s'endormir »
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source pour la récitation ; l'auteur fait suivre la prière de cette « Pratique » : « Se demander, avant de s'endormir, si l'on est en état de paraître au jugement. »
+
+</div>
+
+
+### Prière à Marie, Refuge des pécheurs
+*Source : abbé J.-B. Lemarchal, « Paraphrase des litanies de la sainte Vierge » (1888), tome 2, chapitre XXXVII « Refuge des pécheurs » (Refugium peccatorum), article II, p. 178. Usage : le pécheur repentant se remet à la miséricorde de Marie pour obtenir son pardon et revenir à Dieu.*
+
+> Oui, le voilà, ô tendre Mère, cet infortuné pécheur qui, profondément touché de votre miséricorde, dont il ne connaissait guère la vaste étendue, vient la saisir comme une planche de salut, pour sortir de l'abîme de ses iniquités, et retourner au Dieu qui l'appelle. Vous lui viendrez en aide, et son pardon est assuré.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français ; latin (invocation des litanies, titre courant de la source)
+
+**Termes et traduction :**
+
+- « Refugium peccatorum » (latin) — « Refuge des pécheurs », invocation des litanies de Lorette, titre courant du chapitre dans la source
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source pour la récitation ; l'auteur fait suivre la prière de cette « Pratique » : « Malgré tout l'espoir qu'on peut fonder sur la sainte Vierge, ne point différer sa conversion : si le pardon est promis au repentir, le lendemain n'est point assuré au pécheur. »
+
+</div>
+
+
+### Prière à Marie, Consolatrice des affligés
+*Source : abbé J.-B. Lemarchal, « Paraphrase des litanies de la sainte Vierge » (1888), tome 2, chapitre XXXVIII « Consolatrice des affligés » (Consolatrix afflictorum), article II « Marie, Consolatrice dans les afflictions spirituelles », p. 194. Usage : se jeter avec confiance dans les bras de Marie au milieu des peines, en acceptant de souffrir si cela est plus utile au salut.*
+
+> Ô puissante *Consolatrice des affligés*, c'est avec une confiance sans bornes qu'au milieu de nos peines nous irons nous jeter dans vos bras maternels, mais avec cette disposition de rester souffrants, si vous le jugez plus utile pour notre salut.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français ; latin (invocation des litanies, titre courant de la source)
+
+**Termes et traduction :**
+
+- « Consolatrix afflictorum » (latin) — « Consolatrice des affligés », invocation des litanies de Lorette, titre courant du chapitre dans la source
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source pour la récitation ; l'auteur fait suivre la prière de cette « Pratique » : « Compatir souvent aux douleurs de la très sainte Vierge ne peut que lui être fort agréable : nous aimons ceux qui viennent prendre part à nos peines. »
 
 </div>
 
@@ -6809,17 +10229,68 @@
 
 > Jésus, je veux me lever. Jésus, va avec moi. Jésus, mets mon cœur dans ton propre sein. Christ est monté au ciel ! La béatitude l'a revêtu ; les peines qui le tourmentaient, les épreuves qui l'éprouvaient ont glorieusement pris fin. † † †
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : réciter la bénédiction ; tracer les trois signes de croix († † †)
+
+</div>
+
 
 ### Prière du matin en voyage
 *Source : Secrets égyptiens d'Albert le Grand, Tome second (« En voyage »). Usage : à dire chaque matin en voyage.*
 
 > Accorde-moi, ô Seigneur, une bonne et plaisante heure ; que tous les malades guérissent, et que tous les affligés de corps ou d'esprit trouvent repos ou grâce, et que des anges gardiens planent sur eux ; que tous ceux qui sont captifs et enchaînés dans la servitude voient leur condition et leurs peines s'améliorer ; à tous les bons voyageurs, à cheval ou à pied, nous souhaitons un voyage sûr, joyeux et bon, et aux bonnes femmes en travail et en peine, une heureuse délivrance et de la joie.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — formule entièrement en français, sans terme étranger à gloser
+
+**Mode d'emploi :**
+
+- Heure : chaque matin, en voyage
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : chaque matin
+- Rituel : dire la prière ; aucun geste indiqué
+
+</div>
+
 
 ### Pour préserver un voyageur de tout malheur
 *Source : Secrets égyptiens d'Albert le Grand, Tome troisième. Usage : protéger un voyageur (cavalier ou piéton) ; récité trois fois de suite.*
 
 > Si c'est un cavalier, dites : Cavalier de bon courage ; si c'est un piéton, dites : Héros, sois joyeux et bon, nous avons pris part au propre sang du Christ. Dieu au ciel est mon bouclier, la terre est mon soulier ; Dieu te salue, mon homme ; si tu es plus fort que Dieu, viens donc et attaque-moi : tu ne peux m'enchaîner, tu ne peux me poignarder, tu ne peux me frapper, car Dieu le Seigneur l'empêche, lui qui m'a prêté son aide. Dieu le Fils est avec toi, Dieu le Saint-Esprit de la triple union se tient entre nous, tout proche et ferme, afin qu'en paix et bonheur nous nous séparions. † † †
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « † † † » (signe) — les trois signes de croix de l'original, tracés aux trois noms (Père, Fils, Saint-Esprit)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : trois fois de suite
+- Rituel : si le voyageur est un cavalier, commencer par « Cavalier de bon courage » ; si c'est un piéton, par « Héros, sois joyeux et bon » ; réciter la formule trois fois de suite ; tracer les trois signes de croix († † †)
+
+</div>
 
 
 ## Bible éthiopienne — Les Livres Oubliés
@@ -6830,6 +10301,25 @@
 > « Béni soit le Seigneur des esprits, le Seigneur des rois, le Seigneur des puissants, le Seigneur des riches, le Seigneur de gloire et le Seigneur de sagesse ; il éclaire tout ce qui est secret. Ta puissance (demeure) pour les générations des générations, et ta gloire pour les siècles des siècles. Tous tes secrets sont profonds et sans nombre, et ta justice est incommensurable. Maintenant nous reconnaissons que nous devons louer et bénir le Seigneur des rois, et celui qui règne sur tous les rois. »
 >
 > Et ils diront : « Qui nous donnera du repos pour (te) glorifier, et (te) rendre grâces, et (te) confesser en présence de ta gloire ? Maintenant nous soupirons après un peu de repos, et nous n'en trouvons pas ; nous sommes chassés et nous ne possédons (rien) ; la lumière s'est évanouie devant nous, et les ténèbres sont notre demeure pour les siècles des siècles. Car devant lui nous n'avons pas confessé et nous n'avons pas loué le nom du Seigneur des esprits, et nous n'avons pas loué notre Seigneur, mais notre espérance a été dans la verge de notre commandement et dans notre gloire. Aussi dans le jour de notre affliction et de notre tribulation, il ne nous a pas sauvés, et nous ne trouvons pas de repos pour confesser que notre Seigneur est fidèle en toutes ses œuvres, et (dans) son jugement, et (dans) sa justice, et que son jugement ne fait acception de personne. Nous passons loin de sa face à cause de nos actions, et tous nos péchés ont été comptés avec justice. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original araméen) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Seigneur des esprits » — titre divin caractéristique de cette partie du livre d'Hénoch
+- « la verge de notre commandement » — le sceptre, insigne du pouvoir des rois
+- « (demeure) », « (te) », « (rien) », « (dans) » — mots suppléés par le traducteur
+
+**Mode d'emploi :**
+
+- Heure : « en ces jours-là », au temps du jugement des rois et des puissants (Hénoch 63, 1)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : les puissants supplient les anges du châtiment de leur donner un peu de repos, afin de tomber devant le Seigneur des esprits, de l'adorer et de confesser leurs péchés devant lui (63, 1) ; puis ils bénissent et louent (63, 2)
+
+</div>
 
 
 ### Grande prière d'Hénoch pour que subsiste une postérité
@@ -6843,6 +10333,26 @@
 >
 > « Et maintenant donc, ô mon Seigneur, extermine de la terre la chair qui t'a irrité, mais la chair de justice et de droiture, fais-en une plante dont le germe soit éternel, et ne cache pas ta face à la demande de ton serviteur, ô Seigneur. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original araméen) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Roi des rois », « Dieu de tout l'Univers » — titres divins
+- « l'escabeau de tes pieds » — le marchepied : image de la terre sous le trône divin
+- « les anges de tes cieux » — les anges dont le péché attire la colère sur l'humanité
+- « (qui est) » — mots suppléés par le traducteur
+
+**Mode d'emploi :**
+
+- Heure : après la vision du déluge (selon la notice)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Hénoch élève ses mains dans la justice, bénit le Saint et le Grand, et parle par le souffle de sa bouche et avec la langue de chair (Hénoch 84, 1)
+
+</div>
+
 
 ### Bénédiction de Térach sur Abram partant pour Canaan
 *Source : Bible éthiopienne — Les Livres Oubliés, Jubilés 12, 29. Usage : bénédiction de départ et de voyage, donnée par un père à son fils.*
@@ -6853,6 +10363,24 @@
 > Et accorde-toi grâce, miséricorde et faveur devant ceux qui te voient,
 > Et qu'aucun des enfants des hommes n'ait pouvoir sur toi pour te faire du mal ;
 > Va en paix.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** guèze (éthiopien classique, d'après un original hébreu) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Dieu éternel » (correspond à l'hébreu *El 'Olam*) — titre divin
+- « [(soit) avec toi, et] » — mots suppléés ou incertains, signalés par l'éditeur
+
+**Mode d'emploi :**
+
+- Heure : au moment où Abram annonce à son père qu'il quitte Haran pour le pays de Canaan (Jubilés 12, 28)
+- Lieu : à Haran (12, 28)
+- Fréquence / nombre de fois : la formule « Va en paix » ouvre et clôt la bénédiction
+- Rituel : parole de bénédiction du père à son fils qui part ; aucun geste indiqué
+
+</div>
 
 
 ### Prière d'Esdras pour le peuple pécheur
@@ -6875,6 +10403,23 @@
 > Qu'est-ce donc que l'homme, pour qu'il puisse exciter votre indignation ? et quelle est cette race corrompue, pour que vous armiez contre elle toute votre fureur ?
 > Certainement, tous les hommes ont commis l'impiété, et, parmi votre peuple même, il n'y en a aucun qui ne vous ait offensé ;
 > mais, Seigneur, c'est en cela même qu'éclateront votre justice et votre bonté, lorsque vous ferez miséricorde à ceux qui n'ont rien fait pour la mériter.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** latin (4 Esdras de la Vulgate) et guèze (*Ezra Sutuel*) ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source (le texte l'introduit comme « le commencement des paroles qu'Esdras prononça avant qu'il eût été enlevé de dessus la terre », 4 Esdras 8, 20 ; Esdras vient de demander au Seigneur d'écouter ses gémissements, 8, 19)
+
+</div>
 
 
 ### Prière de Manassé, roi de Juda, captif à Babylone
@@ -6900,17 +10445,71 @@
 > 18. Vous ferez éclater sur moi toute votre bonté, en me sauvant par votre miséricorde infinie, tout indigne que j'en suis.
 > 19. Et je vous louerai tous les jours de ma vie, puisque toutes les puissances du ciel font retentir vos louanges, et que la gloire vous appartient dans tous les siècles des siècles. Ainsi soit-il.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec ; prière conservée en guèze par la tradition éthiopienne ; citée en traduction française
+
+**Termes et traduction :**
+
+- « Manassé » — roi de Juda, captif à Babylone (d'après le titre)
+- « Abraham, Isaac et Jacob » — les pères, nommés comme justes à qui la pénitence n'a pas été commandée
+- « votre nom terrible et adorable » — le nom divin dont l'abîme est scellé
+- « Ainsi soit-il » — traduction de l'hébreu *Amen*
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : à Babylone, en captivité (titre de la prière)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : le roi prie chargé de chaînes, incapable de lever la tête (v. 11), et dit : « je fléchis les genoux dans l'amertume de mon cœur » (v. 15)
+
+</div>
+
 
 ### Prière de Tobie dans son épreuve
 *Source : Bible éthiopienne — Les Livres Oubliés, Tobie 3, 2-6. Usage : prière du juste aveugle et injustement accusé, qui préfère la mort à la vie sans réparation.*
 
 > « Vous êtes juste, Seigneur ; justes sont tous vos jugements, et toutes vos voies sont miséricorde, vérité et justice. Et maintenant, Seigneur, souvenez-vous de moi ; ne tirez pas vengeance de mes péchés, et ne rappelez pas en votre mémoire mes offenses, ou celles de mes ancêtres. Car nous n'avons pas obéi à vos préceptes ; c'est pourquoi nous avons été livrés au pillage, à la captivité, à la mort, à la risée et à l'opprobre parmi toutes les nations au sein desquelles vous nous avez dispersés. Et maintenant, Seigneur, vos châtiments sont grands, parce que nous n'avons pas agi selon vos préceptes et que nous n'avons pas marché sincèrement devant vous. Et maintenant, Seigneur, traitez-moi selon votre volonté, et commandez que mon esprit soit reçu en paix, car il est meilleur pour moi de mourir que de vivre. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : « Tobie, ayant poussé un soupir, commença à prier avec larmes » (Tobie 3, 1)
+
+</div>
+
 
 ### Prière de Sara injustement accusée
 *Source : Bible éthiopienne — Les Livres Oubliés, Tobie 3, 13-23. Usage : prière d'une femme outragée, sept fois veuve sans faute, qui bénit le Seigneur avant de lui demander la délivrance ou la mort.*
 
 > « Béni soit votre nom, ô Dieu de nos pères, qui, lors même que vous êtes irrité, faites miséricorde, et qui, au temps de la tribulation, pardonnez les péchés à ceux qui vous invoquent. Vers vous, Seigneur, je tourne mon visage, vers vous j'élève mes yeux. Je vous demande, Seigneur, de me délivrer des liens de cet opprobre ; sinon, de me retirer de cette terre. Vous savez, Seigneur, que je n'ai jamais désiré un mari, et que j'ai conservé mon âme pure de toute concupiscence. Jamais je n'ai fréquenté les jeux folâtres et n'ai eu de commerce avec les hommes de conduite légère. C'est dans votre crainte, et non pour suivre ma passion, que j'ai consenti à prendre un mari. Ou bien je n'étais pas digne d'eux, ou bien peut-être n'étaient-ils pas dignes de moi, car il se pourrait que vous m'ayez conservée pour un autre époux. Il n'est pas au pouvoir de l'homme de pénétrer vos desseins. Mais quiconque vous honore tient pour assuré que sa vie, si elle a été dans l'épreuve, sera couronnée, que s'il a été dans la tribulation, il sera délivré, et que si le châtiment est venu sur lui, il pourra obtenir votre miséricorde. Car vous ne prenez point plaisir à notre perte, mais après la tempête vous ramenez le calme, et après les pleurs et les larmes vous répandez la joie. Que votre nom, Dieu d'Israël, soit béni dans tous les siècles ! »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : le troisième jour, en achevant sa prière (Tobie 3, 12)
+- Lieu : dans la chambre haute de sa maison (3, 10)
+- Fréquence / nombre de fois : trois jours et trois nuits de prière persévérante (3, 10-11)
+- Rituel : Sara monte dans la chambre haute et y reste trois jours et trois nuits sans manger ni boire, suppliant Dieu avec larmes ; le troisième jour elle achève sa prière en bénissant le Seigneur (3, 10-12)
+
+</div>
 
 
 ### Prière nuptiale de Tobie et de Sara
@@ -6919,6 +10518,25 @@
 > Tobie dit : « Seigneur, Dieu de nos pères, que le ciel et la terre, que la mer, les fontaines et les fleuves, avec toutes vos créatures qu'ils renferment, vous bénissent ! Vous avez fait Adam du limon de la terre, et vous lui avez donné Ève pour compagne. Et maintenant, Seigneur, vous savez que ce n'est point pour satisfaire ma passion que je prends ma sœur pour épouse, mais dans le seul désir de laisser des enfants qui bénissent votre nom dans tous les siècles. »
 >
 > Sara dit aussi : « Ayez pitié de nous, Seigneur, ayez pitié de nous, et puissions-nous tous deux ensemble arriver à la vieillesse dans une parfaite santé ! »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec et latin (texte de la Vulgate, suivi ici par la traduction Crampon) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « ma sœur » — terme de parenté et d'affection par lequel Tobie désigne son épouse
+- « Adam », « Ève » — le premier couple, modèle de l'union
+- « limon » — la boue de la terre dont l'homme est formé
+
+**Mode d'emploi :**
+
+- Heure : la nuit des noces, première de trois nuits de prière (Tobie 8, 4)
+- Lieu : dans la chambre nuptiale, chez Raguel
+- Fréquence / nombre de fois : Tobie invite à prier « aujourd'hui, demain et après-demain », soit trois nuits (8, 4)
+- Rituel : Tobie pose sur des charbons ardents une partie du foie du poisson (8, 2), puis exhorte Sara à se lever ; « s'étant donc levés ensemble, tous deux prièrent instamment Dieu de leur accorder la santé » (8, 4-6)
+
+</div>
 
 
 ### Prière de Salomon pour obtenir la Sagesse
@@ -6970,6 +10588,25 @@
 > et les hommes ont appris ce qui vous est agréable,
 > et ils ont été sauvés par la Sagesse. »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec (Septante) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « la Sagesse » (grec *Sophia*) — figure personnifiée, « assise près de votre trône », présente à la création
+- « saint tabernacle » — le sanctuaire céleste, modèle du temple
+- « Esprit saint » — l'esprit envoyé d'en haut avec la Sagesse
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : « je m'adressai au Seigneur, et je l'invoquai, et je lui dis du fond de mon cœur » (Sagesse 8, 21) ; aucun geste indiqué
+
+</div>
+
 
 ### Prière contre les péchés de la bouche et de la chair
 *Source : Bible éthiopienne — Les Livres Oubliés, Ecclésiastique 23, 1-6. Usage : prière de garde intérieure, demandant la maîtrise des pensées, des yeux et des désirs de la chair.*
@@ -6990,6 +10627,23 @@
 > et détournez de moi les désirs mauvais.
 > Que les désirs de la chair et la volupté ne s'emparent pas de moi,
 > et ne me livrez pas à une âme sans pudeur. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec (Septante, d'après un original hébreu) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source
+
+</div>
 
 
 ### Confession et prière du peuple en exil
@@ -7160,11 +10814,48 @@
 > qu'ils sachent que vous êtes le Seigneur, le seul Dieu,
 > et le glorieux souverain de toute la terre ! »
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec (additions grecques de Daniel) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Abraham votre ami », « Isaac votre serviteur », « Israël votre saint » — les trois pères, garants de la promesse
+- « holocauste » (grec *holokauston*) — sacrifice entièrement consumé par le feu
+- « oblation » — offrande
+- « prémices » — premiers fruits offerts à Dieu
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : au milieu du feu, dans la fournaise (Daniel 3, 24-25)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : les jeunes gens marchent au milieu de la flamme en louant Dieu ; Azarias, debout, ouvre la bouche au milieu du feu et prie (3, 24-25)
+
+</div>
+
 
 ### Cri de Suzanne devant la mort
 *Source : Bible éthiopienne — Les Livres Oubliés, Daniel 13, 42-43 (Histoire de Suzanne). Usage : brève invocation d'une innocente condamnée à mort sur un faux témoignage, adressée au Dieu qui connaît les choses cachées.*
 
 > « Dieu éternel, qui connaissez ce qui est caché et qui savez toutes choses avant qu'elles n'arrivent, vous savez qu'ils ont rendu un faux témoignage contre moi ; et voici que je meurs, sans avoir rien fait de ce qu'ils ont méchamment inventé contre moi. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** grec (additions grecques de Daniel) ; livre reçu en guèze dans le canon éthiopien ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : aussitôt après sa condamnation à mort, avant d'être conduite au supplice (Daniel 13, 41-45)
+- Lieu : devant la foule qui l'a condamnée
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : « Alors Susanne s'écria à haute voix » (13, 42)
+
+</div>
 
 
 ### Grande prière d'Esdras sur la désolation de Sion
@@ -7172,11 +10863,49 @@
 
 > Seigneur, dominateur souverain ; vous avez fait entendre votre voix dès le commencement des temps. Lorsque vous posâtes la terre sur ses fondements, vous fîtes connaître vos volontés à ceux qui l'habitaient. Vous donnâtes à Adam un corps mortel, et il fut l'ouvrage de vos mains : Vous lui inspirâtes un souffle de vie, et il fut animé en votre présence. Vous le mîtes dans le jardin de délices que vous aviez planté de vos mains avant que la terre eût encore rien produit. Vous lui ordonnâtes de marcher dans vos voies ; mais il les méprisa, et aussitôt vous le condamnâtes à la mort avec tous ses descendants. De ce premier homme sortirent les tribus, les nations, les peuples, et des hommes sans nombre. Ils marchèrent tous selon les désirs de leurs cœurs. Ils firent le mal à vos yeux, et ils méprisèrent vos commandements. Alors vous inondâtes la terre par un déluge, vous les ensevelîtes eux-mêmes sous les eaux, et ils trouvèrent la mort dans ce déluge, comme Adam l'avait trouvée dans sa prévarication. Cependant vous sauvâtes Noé avec sa famille, et de lui sortit la race des justes. Les hommes s'étant insensiblement multipliés, ils se répandirent sur la terre pour y former les peuples et les nations ; mais ils portèrent l'iniquité plus loin que ces premiers hommes qui périrent par le déluge. Et comme ils étaient tous criminels à vos yeux, vous fîtes choix de l'un d'entre eux, qui s'appelait Abraham. Vous l'aimâtes, et il fut le seul dépositaire de vos volontés. Vous fîtes avec lui une alliance éternelle ; et après lui avoir promis de ne jamais abandonner sa race, vous le rendîtes père d'Isaac, et de ce fils sortirent ensuite Ésaü et Jacob. Vous choisîtes Jacob, et vous rejetâtes Ésaü ; et de Jacob naquit un grand peuple. Lorsque vous fîtes sortir sa postérité de l'Égypte, vous la conduisîtes sur le mont Sinaï. Vous abaissâtes les cieux, vous affaissâtes la terre, vous ébranlâtes les fondements du monde, les abîmes tremblèrent, et toute la nature fut troublée. Ce fut alors que, pour donner votre loi à Jacob, et votre alliance à Israël, vous fîtes éclater votre gloire au milieu du feu, des tremblements, du vent et de la grêle. Mais vous n'ôtâtes point la malignité de leurs cœurs, afin que votre loi portât son fruit en eux. Car, le premier Adam l'a transgressée dans la malignité de son cœur, et il a entraîné dans sa chute tous ceux qui sont sortis de lui. La plaie n'a point été refermée ; et, depuis ce temps, l'homme a toujours porté dans son cœur et la loi et son penchant à la violer : car après avoir perdu ce qu'il avait de bon, il ne lui est resté en partage que la méchanceté. Enfin, après plusieurs siècles, vous suscitâtes votre serviteur David. Vous lui ordonnâtes de bâtir une ville où votre nom fût invoqué, et dans laquelle on vous offrit de l'encens et des victimes. Ce qui fut observé pendant plusieurs années ; mais les peuples de cette ville choisie ont enfin commis l'iniquité. Ils ont imité en tout la conduite d'Adam et de ceux qui l'ont suivi : car ils avaient comme eux la malignité dans le cœur. Et vous avez livré la ville sainte entre les mains de vos ennemis. Les peuples de Babylone sont-ils donc moins criminels que nous ? Et qu'ont-ils fait pour mériter d'être les vainqueurs de Sion ? Étant venu à Babylone, et ayant vu en la trentième année de la captivité, les impiétés et les crimes sans nombre qui s'y commettaient, mon cœur fut extrêmement troublé. Lorsque je considérais que vous épargnez les pécheurs et les impies, que les ennemis de votre nom triomphent, et qu'au contraire vous détruisez votre peuple sans que vous m'ayez donné aucune connaissance de ces malheurs. Était-ce donc là ce que vous nous réserviez ? et Babylone a-t-elle commis moins de crimes que Sion ? Quel autre peuple qu'Israël vous a connu, et quelle autre nation que celle de Jacob a fait alliance avec vous ? Sion cependant n'a encore reçu aucune récompense jusqu'ici. Son travail a été sans fruit. Cependant j'ai parcouru toutes les nations ; et quoiqu'elles vivent dans l'oubli de votre nom, elles jouissent néanmoins d'une éclatante prospérité. Maintenant donc, pesez dans une même balance nos iniquités, et celles des habitants du siècle, et vous reconnaîtrez qu'Israël seul a glorifié votre nom. Car quel intervalle ont-ils mis à leurs crimes, et quelle nation a gardé comme nous vos commandements ? Aucun n'y a été fidèle ; et parmi nous, vous en trouverez plusieurs qui les ont observés.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** latin (4 Esdras de la Vulgate) et guèze (*Ezra Sutuel*) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Sion » (hébreu *Tsiyyon*) — Jérusalem, la ville sainte livrée aux ennemis
+- « Babylone » — la ville de l'exil, dont la prospérité fait question
+- « jardin de délices » — le paradis terrestre (Éden)
+- « prévarication » — transgression
+
+**Mode d'emploi :**
+
+- Heure : la trentième année après la ruine de Jérusalem (4 Esdras 3, 1)
+- Lieu : à Babylone, sur son lit (3, 1)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Esdras, assis sur son lit, troublé par ses pensées sur la désolation de Sion, s'adresse au Seigneur « avec des paroles pleines de crainte et de respect » (3, 1-3)
+
+</div>
+
 
 ### Prière d'Esdras — la vigne unique et la fleur de lis
 *Source : Bible éthiopienne — Les Livres Oubliés, 4 Esdras 5, 23-30. Usage : seconde prière d'Esdras après sept jours de jeûne, se plaignant que le peuple unique choisi par Dieu ait été livré aux nations.*
 
 > Seigneur, dominateur souverain, entre toutes les forêts et entre tous les arbres, vous avez choisi une vigne unique ; dans toute l'étendue de la terre une seule fosse, et parmi toutes les fleurs le seul lis ; de tous les abîmes de la mer vous n'avez rempli qu'un seul ruisseau ; de toutes les villes vous n'avez fait alliance qu'avec celle de Sion ; de tous les animaux vous ne vous êtes réservé que la colombe ; et dans tous les troupeaux la seule brebis vous a plu ; de tous les peuples qui sont répandus sur la terre, vous n'en avez acquis qu'un seul, vous l'avez aimé et vous lui avez donné une loi digne des éloges de tous les hommes. Et maintenant, Seigneur, pourquoi avez-vous livré ce peuple unique à tant de nations ? pourquoi sur une seule tige en avez-vous élevé plusieurs autres ? pourquoi enfin avez-vous divisé cet unique héritage ? Il a été foulé aux pieds de ceux qui ont nié la vérité de vos promesses, et ont rejeté votre alliance. Si ce peuple est devenu l'objet de toute votre haine, c'est à vous à le punir de vos propres mains.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** latin (4 Esdras de la Vulgate) et guèze (*Ezra Sutuel*) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « vigne », « lis », « colombe », « brebis » — images du peuple unique que Dieu s'est choisi
+- « Sion » (hébreu *Tsiyyon*) — Jérusalem, la seule ville de l'alliance
+
+**Mode d'emploi :**
+
+- Heure : au terme de sept jours de jeûne (4 Esdras 5, 20-22)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Esdras a jeûné sept jours « dans les cris et dans les pleurs », comme l'ange Uriel le lui avait ordonné (5, 20), puis s'adresse de nouveau au Très-Haut (5, 22)
+
+</div>
 
 
 ### Prière d'Esdras — le récit des six jours de la création
@@ -7184,17 +10913,72 @@
 
 > Seigneur, vous fîtes entendre votre voix au commencement des temps, et dès le premier jour vous dites : Que le ciel et la terre sortent du néant ; et aussitôt votre parole fut accomplie. Le vent soufflait alors ; les ténèbres enveloppaient cette masse informe, un horrible silence régnait ; vous n'aviez pas fait encore la voix de l'homme. Alors vous tirâtes de vos trésors une éclatante lumière pour répandre la clarté sur votre ouvrage. Le second jour, vous créâtes le firmament et vous lui ordonnâtes de diviser les eaux d'avec les eaux ; en sorte qu'il s'en élevât une partie au-dessus du firmament, et que l'autre partie se plaçât au-dessous. Le troisième jour, vous commandâtes aux eaux de se rassembler dans la septième partie de la terre ; vous mîtes à sec les six autres parties, et vous en destinâtes quelques-unes d'entre elles à être cultivées de vos propres mains. Car votre parole se faisait entendre, et l'effet suivait aussitôt. La terre ouvrant tout d'un coup son sein, en fit sortir une infinité de fruits agréables et d'un goût différent, des fleurs qui ne devaient point se flétrir, et dont s'exhalaient des odeurs exquises : ce fut l'ouvrage du troisième jour. Le quatrième jour, vous ordonnâtes au soleil et à la lune de répandre leur lumière, et aux étoiles de s'arranger dans le ciel, et de servir à l'utilité de l'homme qui allait sortir de vos mains. Le cinquième jour, vous dites à la septième partie dans laquelle les eaux s'étaient rassemblées, de produire des animaux terrestres, des poissons et des oiseaux, et cela fut fait ainsi. Et l'eau, qui était muette et inanimée, produisit des animaux tels que vous l'aviez ordonné, afin que les nations de la terre eussent en cela un sujet continuel de publier vos merveilles. Vous créâtes ensuite deux animaux ; vous donnâtes à l'un le nom de Behémot et à l'autre celui de Léviathan. Et vous les plaçâtes chacun dans un lieu différent : car la septième partie où les eaux s'étaient rassemblées, ne les pouvait contenir tous deux ensemble. Vous mîtes Behémot dans l'une des parties qui avaient été desséchées le troisième jour, afin qu'il y restât au milieu des mille montagnes qui y sont. Mais vous mîtes Léviathan dans la septième partie où les eaux s'étaient rassemblées, et vous le destinâtes à engloutir dans les temps marqués ceux que vous aviez résolu de perdre. Le sixième jour, vous commandâtes à la terre de produire des animaux, des bêtes et des reptiles. Ensuite vous formâtes Adam et vous lui donnâtes l'empire sur tout ce que vous veniez de créer ; et c'est de lui que nous, qui sommes le peuple choisi, avons tiré notre origine. Seigneur, j'ai tenu ce discours en votre présence ; parce que c'est pour nous que vous avez formé le monde. Pour ce qui est des autres nations, qui, comme nous, sont sorties d'Adam, vous avez dit qu'elles étaient devant vous comme le néant, et que toute leur gloire était semblable à la salive, ou à l'eau qui s'écoule d'un vaisseau. Et cependant, Seigneur, ces nations si viles à vos yeux commencent à dominer sur nous, et sont près de nous dévorer. Et nous, qui sommes ce peuple que vous appeliez votre premier-né, votre fils unique le plus cher objet de vos tendresses, nous sommes livrés entre leurs mains. S'il est vrai, cependant, que ce monde ait été créé pour nous, pourquoi n'y possédons-nous point la part de notre héritage et jusques à quand ces choses dureront-elles ?
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** latin (4 Esdras de la Vulgate) et guèze (*Ezra Sutuel*) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Behémot » (hébreu *behemoth*) — monstre placé sur la terre sèche, au milieu des mille montagnes
+- « Léviathan » (hébreu *liwyathan*) — monstre placé dans les eaux
+- « firmament » — la voûte qui sépare les eaux d'en haut et d'en bas
+
+**Mode d'emploi :**
+
+- Heure : la nuit du huitième jour, après sept jours de pleurs et de jeûne (4 Esdras 6, 35-36)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Esdras a pleuré et jeûné sept jours pour achever les trois semaines qui lui avaient été prescrites (6, 35), puis s'adresse au Seigneur
+
+</div>
+
 
 ### Prière d'Esdras dans le champ d'Ardath — la femme qui pleure
 *Source : Bible éthiopienne — Les Livres Oubliés, 4 Esdras 9, 29-37. Usage : prière prononcée après sept jours passés sans jeûner au milieu des fleurs, se souvenant de la loi donnée à Israël dans le désert et de son fruit perdu.*
 
 > Seigneur, avant de vous montrer à nous, vous vous êtes fait voir à nos pères dans le désert, ce lieu stérile et inhabité, et lorsqu'ils sortirent de l'Égypte, vous leur dites : Israël, écoute-moi ; et toi, maison de Jacob, sois attentive à mes paroles. Car je vais mettre ma loi dans vos cœurs comme une semence ; elle y portera du fruit et elle vous rendra à jamais glorieux sur la terre. Mais vos pères, après avoir reçu ma loi, ne l'ont point gardée ; ils ont violé mon alliance, la loi n'a porté aucun fruit en eux, et elle ne le pouvait ; car c'était de vous qu'il devait sortir. Et ainsi ceux à qui elle avait été donnée ont été rejetés, parce qu'ils n'ont pas conservé la semence qui avait été dans leurs cœurs. Il arrive ordinairement que quand la terre a reçu la semence, qu'un vaisseau a été mis en mer, qu'on a rempli un vase de quelque nourriture, ces choses dans lesquelles tout cela a été mis venant à être détruites, ce qu'on y a semé ou inséré, ou ce qui y a été reçu, est détruit en même temps et ne subsiste plus alors parmi nous ; mais il n'en est pas de même à notre égard. Car nous avons été rejetés après avoir violé la loi que nous avions reçue, et notre cœur, où elle avait été jetée comme une semence, a eu le même sort. Mais la loi n'a point été anéantie, et elle a conservé toute sa force.
 
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** latin (4 Esdras de la Vulgate) et guèze (*Ezra Sutuel*) ; cité en traduction française
+
+**Termes et traduction :**
+
+- « Ardath » — nom du champ où Esdras se retire (4 Esdras 9, 26 ; dans le titre)
+- « Israël », « maison de Jacob » — le peuple à qui la loi fut donnée au désert
+- « vaisseau » — navire
+
+**Mode d'emploi :**
+
+- Heure : au bout des sept jours (4 Esdras 9, 27)
+- Lieu : dans le champ appelé Ardath, plein de fleurs, où il n'y a aucune maison (9, 24-26)
+- Fréquence / nombre de fois : l'ange prescrit d'y offrir ses prières « sans cesse » pendant sept jours (9, 23-25)
+- Rituel : sept jours sans jeûner, mais sans viande ni vin, en ne se nourrissant que des fleurs et des plantes du champ (9, 23-26) ; Esdras est couché sur l'herbe quand, « ouvrant [sa] bouche », il commence à parler au Très-Haut (9, 27-28)
+
+</div>
+
 
 ### Prière d'Esdras pour recevoir la force face à la vision terrible
 *Source : Bible éthiopienne — Les Livres Oubliés, 4 Esdras 12, 6-8. Usage : courte prière de supplication après la vision de l'aigle à douze ailes, demandant la force de comprendre le sens du songe.*
 
 > « Maintenant je prierai le Seigneur qu'il me soutienne jusqu'à la fin. » Et je lui dis : « Seigneur, dominateur souverain, si j'ai trouvé grâce en votre présence, si je suis plus juste à vos yeux que plusieurs autres, et que ma prière soit digne de s'élever jusqu'à vous, soutenez ma faiblesse, et faites-moi connaître clairement le sens de cette vision terrible, afin que mon âme en reçoive une parfaite consolation. »
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** latin (4 Esdras de la Vulgate) et guèze (*Ezra Sutuel*) ; cité en traduction française
+
+**Termes et traduction :**
+
+- non applicable — passage cité en traduction française continue, sans nom divin ou terme technique isolé à gloser
+
+**Mode d'emploi :**
+
+- Heure : la nuit de la vision (« cette nuit », 4 Esdras 12, 5), au sortir de la frayeur
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : Esdras s'adresse d'abord à son propre esprit (12, 3-5), décide de prier le Seigneur de le soutenir jusqu'à la fin (12, 6), puis prononce la prière ; aucun geste indiqué
+
+</div>
 
 
 ## Sources diverses (domaine public)
@@ -7292,6 +11076,28 @@
 > Car tu ne désires pas de sacrifices, — je t'en offrirais, — tu ne prends pas plaisir aux holocaustes. Les sacrifices de Dieu, c'est un esprit brisé ; ô Dieu, tu ne dédaignes pas un cœur brisé et contrit.
 >
 > Dans ta bonté, répands tes bienfaits sur Sion, bâtis les murs de Jérusalem ! Alors tu agréeras les sacrifices de justice, l'holocauste et le don parfait ; alors on offrira des taureaux sur ton autel.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** hébreu (original) ; latin (titre)
+
+**Termes et traduction :**
+
+- « Miserere » (latin, impératif de *misereri*) — « Aie pitié » : premier mot du psaume dans la Vulgate, devenu son nom
+- « Vulg. 50 » — numéro du psaume dans la Vulgate latine (51 dans la numérotation hébraïque)
+- « hysope » (hébreu *ezov*, grec *hyssôpos*) — plante servant aux aspersions de purification
+- « Nathan », « Bethsabée » — le prophète et la femme nommés dans le titre du psaume
+- « Sion » (hébreu *Tsiyyon*) — Jérusalem
+- « holocauste » (grec *holokauston*) — sacrifice entièrement consumé par le feu
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source (psaume de pénitence, sans rituel explicite dans le texte)
+
+</div>
 
 
 ### Anima Christi — Âme du Christ
@@ -7430,5 +11236,1101 @@
 </div>
 
 
+## Livres de dévotion (domaine public)
+
+### Pour demander la bénédiction de Notre-Seigneur avant de quitter l'église
+*Source : abbé Emmanuel Barbier, « L'exercice du chemin de la croix » (Paris-Lille, Desclée, De Brouwer et Cie, 1912), prière finale « Demander la bénédiction de Notre-Seigneur », sous la rubrique « Avant de quitter l'église », p. 32. Usage : au terme du chemin de la croix, demander au Christ bénédiction, pardon et sanctification pour soi-même et pour toutes les âmes, particulièrement celles qui nous sont chères.*
+
+> Jésus, mon Sauveur et mon Dieu, bénissez-moi ; pardonnez-moi ; sanctifiez-moi.
+>
+> Bénissez, pardonnez, sanctifiez toutes les âmes, et particulièrement celles qui me sont chères.
+>
+> Amen !
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : à la fin de l'exercice, après la quatorzième station
+- Lieu : à l'église, « avant de quitter l'église »
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source
+
+</div>
+
+
 ---
 
+# 8. Prières de la Passion et du Chemin de croix
+
+## Les Stations de Jérusalem (P. Adrien Parvilliers)
+
+### Acte de contrition des Stations — à Jésus-Christ crucifié
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), Première station (le Cénacle), fin de la station, p. 18-19. Usage : acte de contrition que l'auteur fait réciter à la fin de chacune des dix-huit stations, pour demander pardon et obtenir les grâces et indulgences attachées aux stations faites à Jérusalem.*
+
+> Mon très-cher et très-adorable Rédempteur Jésus-Christ crucifié, qui avez tant souffert pour moi, et qui êtes mort si généreusement pour moi, j'ai regret de tout mon cœur de vous avoir offensé, parce que vous êtes infiniment bon, infiniment aimable, et que le péché vous déplaît.
+>
+> Pardonnez-moi, mon charitable Sauveur, je vous en conjure par les entrailles de votre paternelle miséricorde et votre douloureuse passion. Accordez-moi présentement ici toutes les grâces, toutes les faveurs et toutes les indulgences que vous avez accoutumé de donner libéralement à ceux et à celles qui font en Jérusalem la Station que je viens de faire.
+>
+> Ainsi soit-il.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : « le temps le plus commode est celui auquel on est moins embarrassé d'affaires ; le matin, incontinent après le lever ; le soir, immédiatement avant le coucher ; sur le jour, en entendant la Messe, ou en assistant à Vêpres » (Pratique de la dévotion des Stations, p. 8)
+- Lieu : « Tout lieu est propre pour faire cette dévotion, la chambre, l'Église, le Cimetière, le Jardin, la Campagne » (Pratique, p. 8)
+- Fréquence / nombre de fois : une fois à la fin de chaque station ; l'auteur recommande de ne laisser passer « aucun jour de leur vie, sans faire quelque Station » (Pratique, p. 7)
+- Rituel : lire (ou se faire lire) la méditation de la station, puis se mettre à genoux, dire le Pater et l'Ave à l'intention marquée (pour la première station : « pour obtenir la vertu, l'humilité, la dévotion au Saint Sacrement de l'autel, et l'horreur du péché d'avarice »), « puis on fera cet Acte de Contrition » ; les pères et mères qui font la station le soir avec toute la famille, « publiquement, et à haute voix », plaisent davantage à Jésus-Christ crucifié (Pratique, p. 7-8)
+
+</div>
+
+
+### Prière à la deuxième station — le Jardin des Oliviers et l'Ange consolateur
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), Seconde station (la Grotte du Jardin des Oliviers, où Notre-Seigneur sua le Sang durant son Agonie), p. 25-26. Usage : prière au Christ agonisant pour chercher en lui seul la consolation, obtenir l'esprit d'oraison et l'assistance de l'Ange consolateur à l'heure de la mort.*
+
+> D'où vient que je cherche de la consolation hors de vous ? où en puis-je trouver de solide sinon en vous ? Je vous adore, ô divin et aimable Sauveur, qui me consolez en me châtiant, qui me fortifiez en m'affligeant, qui m'élevez en m'abattant, et qui me donnez vie en me fortifiant : ô Jésus que vous êtes admirable dans votre prière !
+>
+> Hélas que je vous ai bien peu imité depuis si longtemps que je fais oraison, donnez-moi, s'il vous plaît, votre esprit d'oraison ; faites que j'aie une vive foi, que je sois pénétré de votre présence, ô mon Dieu ! car la cause de mes distractions et le peu de mortification pendant le jour produit ce défaut : j'ai besoin de confiance, d'amour pour Dieu et pour le Prochain ; l'humilité, la ferveur, la résignation à la volonté de Dieu, la pureté d'intention me sont nécessaires ; faites, Seigneur, que je renonce dès à présent, à l'imitation de mon Sauveur, aux douceurs de la terre, pour goûter celles du Ciel, et que je ne cherche plus la consolation des hommes, pour avoir comme Jésus la consolation des Anges ; ô doux Jésus ! donnez-la-moi, et soyez-moi propice au temps de mon agonie, et envoyez-moi votre Ange consolateur pour m'aider à bien mourir, et à passer heureusement de ce monde à votre bienheureuse Éternité.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : la Préface conseille de passer « une partie de la nuit du Jeudi Saint au Vendredi à suivre Jésus-Christ dans les Stations de la Passion, commençant dès le soir par l'accompagner au Jardin des Olives » (p. 5) ; sinon, comme toute station : le matin après le lever, le soir avant le coucher, ou pendant la Messe ou les Vêpres (Pratique, p. 8)
+- Lieu : tout lieu (Pratique, p. 8) ; la station invite à « entrer dans ce saint Lieu » en esprit, la Grotte de l'Agonie
+- Fréquence / nombre de fois : non précisé dans la source (une station au moins chaque jour, selon la Pratique, p. 7)
+- Rituel : contempler d'abord « le Sauveur prosterné, la face contre terre, agonisant et nageant dans une sueur de Sang », et se représenter l'Ange consolateur qui le relève ; « après cette dévote contemplation, on pourra dire à ce divin Sauveur » la prière ; ensuite « on dira un Pater et un Ave pour les Agonisants, et on fera l'Acte de Contrition » de la première station
+
+</div>
+
+
+### Prière à la onzième station — à la Vierge des douleurs
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), Onzième station (le lieu où la Vierge tomba dans une extase de douleur à la vue de Notre-Seigneur son Fils portant sa Croix au Calvaire ; titrée par erreur « Première station » dans le texte courant), p. 93. Usage : prière de compassion à la Mère de Dieu lors de sa rencontre avec son Fils sur le chemin du Calvaire, pour ne jamais perdre la mémoire de ses douleurs.*
+
+> Ô Mère de Dieu ! fut-il jamais au monde une Mère plus digne de compassion que vous ? Quand vous vîtes votre Fils unique traité si cruellement, que vos entrailles furent pénétrées d'une vive douleur ; je vous conjure, par cette douleur et par tous les tourments de votre Fils bien-aimé, que je n'en perde jamais la mémoire.
+>
+> Je veux graver bien avant dans mon âme ; l'idée de cette affligeante rencontre, et m'en souvenir, s'il m'est possible, tous les jours de ma vie, pour vous en faire mes condoléances.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : le matin après le lever, le soir avant le coucher, ou pendant la Messe ou les Vêpres (Pratique, p. 8)
+- Lieu : tout lieu (Pratique, p. 8)
+- Fréquence / nombre de fois : « tous les jours de ma vie », selon les termes de la prière ; sinon non précisé dans la source
+- Rituel : « Il faut dire ici à la Vierge » cette prière ; à la fin de la station, « on dira un Pater et un Ave pour les Malades, et on fera l'Acte de Contrition » de la première station
+
+</div>
+
+
+### Prière à la seizième station — au Calvaire, devant Jésus crucifié
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), Seizième station (le Calvaire, où Notre-Seigneur fut crucifié entre deux Larrons), p. 139-140. Usage : aveu de contrition au pied de la Croix, pour demander miséricorde et le pardon de toutes les offenses passées, et ne plus offenser Dieu.*
+
+> Adorable Jésus, ce sont mes péchés qui vous ont fait mourir, ce sont mes péchés, qui vous ont mis ces épines à la tête, ces clous aux pieds et aux mains, ce sont mes péchés, qui vous ont attaché à ce bois. Ah ! grand Dieu aimable crucifié, pardonnez-moi, et faites-moi miséricorde. Miséricorde, mon Dieu, miséricorde ; je ne vous offenserai plus ; je vous en fais une protestation publique, et je vous conjure, par le Sang qui coule de vos veines, par cette tête percée d'épines, par ces mains et par ces pieds ouverts avec des clous, de me recevoir en grâce, et de me donner une absolution générale de toutes mes offenses passées.
+>
+> Ce penchement de tête que vous avez fait en expirant, est un signe que vous me pardonnez et je m'en servirai comme d'un puissant motif pour ne vous plus offenser : que je vous adore donc par des pieuses larmes, et par une vive foi, avec ce père qui vous demandait la guérison de son Fils. Agréez, adorable Jésus, ma bonne résolution, et me bénissant de votre Croix, ne permettez jamais que le péché me retire de l'obéissance que je voue à votre divine volonté.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : le matin après le lever, le soir avant le coucher, ou pendant la Messe ou les Vêpres (Pratique, p. 8)
+- Lieu : tout lieu (Pratique, p. 8)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : « prosterne-toi devant la Croix, embrasse les pieds de ton Sauveur mourant, mêle les larmes de tes yeux avec le Sang de ses veines ; témoigne-lui mille regrets de l'avoir offensé », puis « dis-lui, avec un cœur plein de contrition » la prière ; à la fin, « on dira un Pater et un Ave pour obtenir la grâce d'éviter le péché, et on fera l'Acte de Contrition » de la première station
+
+</div>
+
+
+### Prière à la dix-huitième station — consécration à la Passion du Sauveur
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), Dix-huitième et dernière station (le Mont des Oliviers, d'où Notre-Seigneur ressuscité monta glorieux et triomphant au Ciel), p. 161-163. Usage : prière finale qui clôt les stations : consécration de l'esprit, du cœur, des sens et du corps à la Passion, demande d'une parfaite contrition et de la persévérance pour tous ceux qui pratiquent la dévotion des Stations.*
+
+> *Vidimus Jesum propter Passionem mortis gloria et honore coronatum.* Nous voyons Jésus couronné de gloire et d'honneur, en récompense de sa Passion et de sa Mort.
+>
+> Ô Passion, ô souffrances, ô mort de mon Sauveur ! Je vous bénis, je vous glorifie, je vous adore, je vous consacre mon esprit, pour penser continuellement à vous ; mon cœur, pour avoir une éternelle affection pour vous ; ma langue, pour parler souvent de vous ; mes oreilles, pour entendre volontiers parler de vous : mes yeux, pour regarder avec dévotion les images et les Tableaux, qui sont de vous ; mes pieds, pour aller le plus souvent que je pourrai par les Églises faire mention de vous : tout mon corps, pour endurer quelque chose pour l'amour de vous.
+>
+> Ah ! mon aimable Jésus ! donnez-moi cette crainte salutaire, qui me fasse opérer mon salut, brisez mon cœur par un véritable regret et par le mouvement surnaturel et intérieur d'une parfaite et amère contrition. Faites-moi ressusciter à la grâce ; après avoir enseveli dans votre mort tous mes péchés, et accordez-moi la grâce d'une parfaite et véritable conversion.
+>
+> Agréez mon cher Rédempteur, agréez mon cher Jésus crucifié, la bonne volonté que vous me donnez maintenant, conservez-la jusqu'à la fin de ma vie, et ne permettez pas qu'aucun de ceux qui auront eu à cœur la dévotion des Stations de votre Passion et de votre Mort, puisse jamais périr, ni être damné. Ainsi soit-il.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, latin
+
+**Termes et traduction :**
+
+- « Vidimus Jesum propter Passionem mortis gloria et honore coronatum » (latin) — « Nous voyons Jésus couronné de gloire et d'honneur, en récompense de sa Passion et de sa Mort » (traduction donnée par la source) ; verset de l'Épître aux Hébreux (2, 9), que l'auteur attribue à saint Paul
+
+**Mode d'emploi :**
+
+- Heure : le matin après le lever, le soir avant le coucher, ou pendant la Messe ou les Vêpres (Pratique, p. 8)
+- Lieu : tout lieu (Pratique, p. 8) ; l'auteur demande de « se transporter en esprit sur ce sacré Mont » des Oliviers, parmi les disciples témoins de l'Ascension
+- Fréquence / nombre de fois : non précisé dans la source (prière de la dernière station, « pour bien conclure la dévotion de Jésus-Christ crucifié »)
+- Rituel : après avoir contemplé la gloire du Christ ressuscité, « récrie-toi avec Saint Paul » (verset latin), puis la prière ; à la fin, « on dira un Pater et un Ave pour l'augmentation et la dévotion aux Stations, et pour celui qui en est l'Auteur, et on fera l'Acte de Contrition » de la première station
+
+</div>
+
+
+### Invocations à Jésus mourant sur la Croix — pour l'heure de la mort
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), suite des Actes (de demande, de remerciement, de foi, de résignation, de contrition, d'espérance) placés après les « Puissants motifs pour obliger le chrétien à méditer sur la Passion », invocations sans titre faisant suite à l'Acte d'espérance, p. 189-191. Usage : invocations reprenant les paroles et les souffrances du Christ en croix pour obtenir le pardon, la protection de Marie, de saint Joseph et de l'Ange gardien, et une sainte mort.*
+
+> Ô Jésus ! qui avez prié pour vos ennemis, lorsqu'ils vous crucifiaient, pardonnez-moi mes offenses, comme je pardonne à ceux qui m'ont offensé.
+>
+> Ô Jésus ! qui de dessus votre Croix promîtes au bon Larron de le faire entrer avec vous dans le Ciel, accordez-moi, quoique plus criminel que lui, une place dans votre Royaume.
+>
+> Ô Jésus ! qui recommandâtes en mourant votre Disciple bien-aimé, à votre bienheureuse Mère, mettez-moi sous sa protection, et rendez-moi digne de l'avoir pour Mère pendant la vie et à la mort.
+>
+> Ô Jésus ! qui, par un ardent amour pour les souffrances avez voulu, dans le plus fort de vos douleurs, être délaissé de votre Père, ne me délaissez pas à l'heure de ma mort, soyez toujours auprès de moi, de peur que je ne sois ébranlé, et cachez-moi dans vos sacrées plaies.
+>
+> Ô Jésus ! qui dans votre grande soif ne fûtes abreuvé que de fiel et de vinaigre, allumez dans mon cœur une soif ardente pour mon salut et pour votre gloire.
+>
+> Ô Jésus ! qui consommâtes, par votre mort, l'ouvrage de notre Rédemption, faites-moi la grâce de consommer et d'accomplir, avant que de mourir, tous les desseins que vous avez sur moi pour votre honneur et pour ma sanctification.
+>
+> Ô Jésus ! qui remîtes en mourant votre esprit entre les mains de votre Père, recevez le mien entre les bras de votre miséricorde, lorsque je rendrai le dernier soupir.
+>
+> Ô Jésus ! ayez pitié de moi. Ô Jésus ! pardonnez-moi. Ô Jésus ! sauvez-moi. Soyez-moi Jésus et Sauveur à l'heure de ma mort.
+>
+> Marie, Mère de grâce, Mère de miséricorde, secourez-moi en ce dernier moment, défendez-moi contre les ennemis de mon salut ; montrez alors que vous êtes ma Mère, et ne cessez de prier pour moi, jusqu'à ce que vous m'ayez conduit devant votre cher Fils dans le Ciel.
+>
+> Grand Saint Joseph, qui eûtes le bonheur d'expirer entre les bras de Jésus et de Marie, obtenez-moi, s'il vous plaît, la grâce de mourir sous leur protection.
+>
+> Mon Saint Ange Gardien, mon Patron, et tous mes Saints Protecteurs, ne m'abandonnez point à ce dernier moment, priez pour moi, et venez au-devant de mon âme ; et vous, ô mon Jésus, l'Auteur de mon salut, donnez-moi votre sainte bénédiction pour le temps présent et pour toute l'éternité.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source (le texte vise l'heure de la mort et le « dernier moment »)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source ; l'auteur introduit l'ensemble des actes en invitant à s'entretenir « intérieurement avec ce Divin Sauveur, par divers Actes d'Adoration, d'Amour, d'Espérance, de Confiance, et autres », comme « moyen assuré pour se conserver toujours en sa sainte grâce » (p. 179)
+
+</div>
+
+
+### Acte d'abandon à Jésus-Christ en embrassant le Crucifix
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), « Acte d'Abandonnement à Jésus-Christ, en embrassant étroitement le Crucifix », p. 199-200. Usage : acte de contrition et d'abandon total au Christ crucifié, en mettant toute l'espérance de son salut dans sa Mort et sa Passion.*
+
+> Ô Jésus ! mon Sauveur, je me jette entre vos bras étendus pour moi en la Croix, et me prosterne humblement à vos pieds, en esprit de douleur et d'humilité, pour détester, de tout mon cœur, tous les péchés que j'ai commis, par pensées, paroles, et œuvres, je les ai en horreur, parce qu'ils vous déplaisent, et qu'ils ont été cause de vos souffrances et de votre mort ; en cet état je m'abandonne entièrement à vous, puisque je n'ai d'autre espérance pour mon salut éternel, qu'en votre sainte Mort et Passion.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source (l'acte porte la mention « Fait au Calvaire, par l'Auteur de ce Livre, le jour du Vendredi saint », qui indique où et quand il a été composé, non quand le réciter)
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : le réciter « en embrassant étroitement le Crucifix » (titre de l'acte)
+
+</div>
+
+
+### Oraison des trois clous — à Jésus-Christ crucifié
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), « Oraison à Jésus-Christ crucifié, tiré de la Figure du Sacré Nom de Jésus » (vignette du monogramme IHS), p. 201 ; variante gravée sous l'image de Jésus crucifié après la dernière station (p. 169 du PDF) : « attachez mon cœur à la même Croix, avec trois clous : FOI, ESPÉRANCE et CHARITÉ ». Usage : courte invocation pour attacher son cœur à la Croix par les trois vertus théologales.*
+
+> Jésus, Sauveur des Hommes, attaché à la Croix avec trois clous, attachez mon cœur à la même Croix avec une vive Foi, une ferme espérance et une ardente Charité. Ainsi soit-il.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source
+
+</div>
+
+
+### Prière pour la communion spirituelle — au Dieu caché de l'autel
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), Prières pour la sainte Communion, III « Pour communier spirituellement », p. 219-221. Usage : communion spirituelle, par la foi et la charité, au Christ présent dans le Saint-Sacrement, pour apprendre de lui, du haut de sa Croix, la douceur, l'humilité et l'esprit de sacrifice.*
+
+> Vous êtes vraiment le Dieu caché, le Dieu qui avez sauvé Israël, ô Jésus, que j'adore dans l'auguste Sacrement de nos Autels, je m'en approche présentement, non pour y recevoir, par la participation réelle à votre Sacrement, auquel vous m'avez admis tant de fois, mais pour m'y nourrir de vous dans une Communion spirituelle par la foi et par la charité.
+>
+> Ô véritable pain du Ciel, pain de Dieu, qui êtes descendu du Ciel, et qui avez donné la vie au monde, Jésus qui êtes le pain de vie, faites-moi venir à vous en vous aimant, afin que je ne sois plus affamé des faux biens du monde, faites-moi croire en vous par une foi vive, afin que je ne sois plus altéré par la cupidité ni par les désirs de la vie. Agneau de Dieu, dont est saintement rassasié et nourri celui qui vous imite, donnez-moi la grâce de vous imiter.
+>
+> Apprenez-moi du haut de votre Croix, que vous êtes doux et humble de cœur ; que vous n'êtes pas venu pour faire votre volonté, mais la volonté de votre Père qui vous a envoyé, et que je dois, pour marcher sur vos pas, souffrir avec patience et avec douceur, m'humilier en me rendant très obéissant jusqu'à la mort. Faites que j'apprenne, du mystère où vous êtes réellement présent, à aimer le silence et la vie cachée, à vivre dans un esprit de sacrifice, à chercher et à procurer en toutes choses la gloire de Dieu votre Père, à donner tout, et à me donner moi-même après avoir tout donné pour mes frères, à ne plus vivre pour moi-même, mais à vivre pour vous et à vous faire vivre en moi.
+>
+> Enfin puisque vous me donnez, dans ce Sacrement, la promesse et le gage de la résurrection glorieuse et de la vie éternelle, ôtez de mon cœur l'amour du siècle ; détachez-moi de cette vie, et formez en moi un saint désir de la dissolution de mon corps, afin que je sois avec vous, et que je contemple à jamais votre visage aimable, que les Anges ne peuvent se lasser de regarder sans cesse.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source (le texte de la prière suppose qu'on s'approche du Saint-Sacrement : « je m'en approche présentement »)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source ; d'après son titre et son texte, la prière tient lieu de communion sacramentelle (« non pour y recevoir, par la participation réelle à votre Sacrement [...] mais pour m'y nourrir de vous dans une Communion spirituelle »)
+
+</div>
+
+
+### Oraison à Jésus portant sa Croix
+*Source : Adrien Parvilliers SJ, « La Dévotion des prédestinés, ou les Stations de Jérusalem » (éd. 1810, orthographe modernisée), « Oraison à Jésus, portant sa Croix » (après les mystères du Rosaire), p. 274. Usage : prière de contrition au Christ chargé de la Croix, pour porter patiemment ses propres croix et ne pas quitter ce monde sans la grâce, l'absolution et le viatique.*
+
+> Ô doux Jésus, aimable Sauveur ! ce sont mes péchés que vous portez sur vos épaules, pour les noyer dans votre Sang précieux ; je les déteste de tout mon cœur, purement pour l'amour de vous : je voudrais mourir de regret de vous avoir tant offensé ; faites-moi la grâce de porter patiemment, pour votre amour, toutes les croix qui viendront fondre sur moi à votre exemple et imitation, vous suppliant humblement, ô miséricordieux Jésus, par vos larmes, et votre sueur de sang, par votre flagellation très douloureuse, par votre Couronnement d'Épines, par le pesant fardeau de votre Croix, par votre Agonie et Passion, par votre Mort et Sépulture, et votre bonté infinie, de ne pas permettre que je sorte de ce monde, sans être en votre sainte grâce, avoir reçu l'absolution générale de mes péchés, et votre Corps adorable au Saint Sacrement de l'Autel ; ni enfin sans avoir fait des dignes fruits de pénitence, désirant, pour cela, vous suivre sur le Mont du Calvaire, pour vous accompagner un jour sur le Mont du Tabor, qui est le séjour de votre gloire. Ainsi soit-il.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source
+
+</div>
+
+
+
+## Le Chemin royal de la croix (Benoît van Haeften, 1711)
+
+### Prière à Jésus portant sa Croix, modèle de patience
+*Source : Benoît van Haeften, « Le Chemin royal de la croix » (Paris, 1711, orthographe modernisée), livre 2, chapitre 6 « Que pour bien porter la Croix, il faut suivre l'exemple de Jésus-Christ », p. 265-266. Usage : prière pour apprendre à porter sa propre croix avec joie en gardant devant les yeux Jésus portant la sienne.*
+
+> Pourquoi les membres feront-ils difficulté de suivre leur chef : si nous voulons bien recevoir les biens du chef, pourquoi n'en recevrons-nous pas aussi les maux ? Ce n'est pas une chose extraordinaire que les membres souffrent avec le chef, avec lequel ils doivent être glorifiés. Ô heureux seront les membres qui auront en toutes choses adhéré à ce chef, et qui le suivront partout où il ira ! La raison qui a obligé le chef de souffrir, a été pour donner exemple à son corps.
+>
+> Car, mon Seigneur, vous avez enduré volontairement ; et nous, nous souffrons par nécessité. Vous avez souffert par miséricorde ; et nous, nous sommes obligés aux souffrances et aux peines par notre condition. Ainsi votre Passion volontaire est notre consolation afin que quand nous souffrirons, nous jetions les yeux de la foi sur notre chef ; et que soutenus par son exemple, nous disions : s'il a été traité de la sorte, que devons-nous attendre ? Si vous qui n'avez commis aucun péché, et de la bouche duquel nulle tromperie n'est jamais sortie : si, dis-je, vous avez souffert tant d'affronts, tant de soufflets, tant de fouets, et tant de pointes d'épines ; si vous avez porté la Croix sur vos épaules déchirées et sanglantes, que ne devons-nous pas souffrir ?
+>
+> Je souhaite, ô mon Seigneur, que vous soyez attaché au fond de mon cœur, vous qui avez été attaché pour moi à la Croix. Je souhaite que l'image de mon Sauveur portant sa Croix, ne s'éloigne jamais de devant mes yeux, afin que j'apprenne à porter aussi la mienne avec joie. Car un bon soldat ne se plaint jamais de ses fatigues, et des plaies qu'il a reçues dans un combat, lorsqu'il voit que son capitaine a été exposé aux mêmes coups, et qu'il a souffert les mêmes peines.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source ; dans le même chapitre, Jésus recommande à Staurophile, pour bien porter la Croix, de « considérer la manière dont je l'ai portée », ce que la prière demande à son tour (garder devant les yeux l'image du Sauveur portant sa Croix)
+
+</div>
+
+
+### Désormais la Croix me sera douce — acceptation des peines dans l'attente du Ciel
+*Source : Benoît van Haeften, « Le Chemin royal de la croix » (Paris, 1711, orthographe modernisée), livre 2, chapitre 11 « Autre intention pour porter la Croix : l'espérance de la récompense », p. 332-334. Usage : acte d'acceptation des peines et des afflictions, offertes dans l'espérance de la récompense éternelle.*
+
+> Désormais, mon Sauveur, la Croix me sera douce, la peine et l'affliction seront mon plaisir, et je ferai mes délices de la tribulation, puisque ce n'est qu'à ce prix que le Royaume du Ciel est à vendre. Car qu'est-ce que nous en donnons ? nous donnons des bagatelles, pour acquérir des trésors éternels, et un repos qui ne finira jamais.
+>
+> Mais, ô mon Dieu, quand pourrai-je goûter cette joie, après laquelle je soupire avec tant d'ardeur ? quand me ferez-vous boire dans le torrent de vos délices, desquelles j'ai une si grande soif ? Cependant, Seigneur, que mes larmes soient le pain dont je me nourrisse le jour et la nuit, jusqu'à ce qu'on me dise : voilà votre Dieu ; jusqu'à ce que mon âme entende cette parole si douce : voilà votre époux. En attendant cet heureux moment, nourrissez-moi de mes sanglots, fortifiez-moi dans mes douleurs, car mon âme refuse toute consolation en cette vie, afin qu'elle soit trouvée digne des consolations éternelles. Il est très juste que celui-là soit privé de vous pour jamais, qui cherche de la consolation en autre chose qu'en vous.
+>
+> Je vous conjure donc par vous-même, Vérité souveraine, que mon âme ne goûte point d'autre douceur que vous, qui êtes la douceur inestimable, par laquelle les choses les plus amères sont adoucies. Ô combien est grande, Seigneur, l'abondance de votre douceur, que vous avez cachée et réservée pour ceux qui vous craignent. C'est là cette béatitude que nous attendons, pour laquelle nous combattons sans cesse, et pour laquelle nous sommes tous les jours mortifiés. Faites, mon Dieu, qu'animés par les exemples de votre vie, nous vivions dès maintenant de la même vie qu'il vous a plu mener sur la terre, afin que nous ayons part à cette vie bienheureuse que vous avez destinée à vos Élus dans l'Éternité.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source ; dans le récit, Staurophile prononce cette prière en réponse à l'enseignement de Jésus sur la récompense promise à ceux qui portent la Croix
+
+</div>
+
+
+### Cantique de Staurophile à la Croix (« Je te salue, ô Croix sacrée »)
+*Source : Benoît van Haeften, « Le Chemin royal de la croix » (Paris, 1711, orthographe modernisée), livre 2, chapitre 14 « Qu'il faut se réjouir dans la Croix », p. 374-376 (« Cantique de Staurophile, qui se réjouit dans la Croix du Sauveur »). Usage : cantique de louange et de salutation à la Croix, pour se réjouir au milieu des épreuves.*
+
+> Je te salue, ô Croix sacrée,
+> Croix si digne d'être adorée,
+> Trône d'un Roi, lit d'un Époux ;
+> Par toi furent lavés nos crimes,
+> Quand la plus pure des victimes
+> Répandit tout son sang pour nous.
+>
+> Ce grand Dieu sur qui tout se fonde,
+> Qui d'un seul doigt soutient le monde,
+> Autrefois par toi fut porté ;
+> Prêt de mourir ce Roi suprême
+> Voulut bien te porter toi-même,
+> Et toute notre infirmité.
+>
+> J'en rappelle à regret l'histoire,
+> Mais de là vient toute ta gloire,
+> De là vient tout notre bonheur ;
+> Dès qu'à nos yeux tu te présentes,
+> Nos Croix deviennent moins pesantes,
+> La mort même n'a plus d'horreur.
+>
+> Menacé d'une horrible chute,
+> Aux traits de tout l'enfer en butte,
+> Le Juste a-t-il lieu de trembler ?
+> Non ; tu sais calmer ses alarmes,
+> De saints plaisirs naissent des larmes
+> Que les disgrâces font couler.
+>
+> Source d'une joie éternelle,
+> Ô Croix aussi douce que belle,
+> Que je te baise avec plaisir !
+> Mon ardeur en devient plus forte,
+> Et quand tu veux que je te porte,
+> Tu préviens mon plus cher désir.
+>
+> Soumis à ton charmant empire,
+> À te porter ma gloire aspire,
+> Ma Croix est de n'en point avoir ;
+> Ô Croix, ma couronne et ma vie,
+> Viens à moi, ma voix t'y convie,
+> Je brûle de te recevoir.
+>
+> Reçois donc mon profond hommage,
+> Chère Croix, infaillible gage
+> Du salut de tous les humains ;
+> Tu nous conduis par les souffrances
+> Au terme de nos espérances,
+> Nous n'avons point d'autres chemins.
+>
+> Croix mille et mille fois heureuse,
+> Objet de la flamme amoureuse,
+> Dont je sens mon cœur consumé ;
+> Croix qui fait mon bonheur suprême,
+> Tu m'unis à Jésus qui m'aime,
+> À Jésus tendrement aimé.
+>
+> Trop heureux qui dans les supplices
+> Trouvant ses plus douces délices,
+> Imite un Dieu crucifié,
+> Et qui dans l'ardeur qui l'anime,
+> Se plaît à s'offrir en victime
+> À Jésus-Christ sacrifié !
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « Prêt de mourir » (français ancien) — sur le point de mourir
+- « disgrâces » (français ancien) — malheurs, infortunes
+- « Ma Croix est de n'en point avoir » — ma seule peine serait d'être privé de croix
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : cantique destiné à être chanté : Staurophile, « transportée hors d'elle-même », se met « à chanter en l'honneur de la Croix le Cantique suivant » ; le chapitre rappelle la parole de saint Jacques (5, 13) : « quelqu'un est-il dans la joie, qu'il chante de saints cantiques »
+
+</div>
+
+
+### Ne me glorifier que dans la Croix — louange à Dieu seul
+*Source : Benoît van Haeften, « Le Chemin royal de la croix » (Paris, 1711, orthographe modernisée), livre 2, chapitre 17 « Comment il faut se glorifier dans la Croix », p. 421-422. Usage : prière pour ne chercher de gloire que dans la Croix du Christ et rendre à Dieu seul toute louange.*
+
+> S'il faut se glorifier, il n'y a pas de gloire plus solide que de souffrir pour l'amour de Dieu, il ne faut point chercher d'autre gloire que dans le Seigneur. Qui me donnera de lui être semblable dans la gloire de ses Saints, et de ne me glorifier qu'en la Croix de mon Seigneur Jésus-Christ ?
+>
+> Pour vous, mon Sauveur, vous êtes ma gloire, et toute la joie de mon cœur, c'est en vous seul que je me glorifierai, et que je serai comblée de joie tous les jours de ma vie ; pour moi, je ne me glorifierai jamais que dans ma faiblesse. Que les gens du monde recherchent la gloire ; qu'ils se donnent des louanges les uns aux autres ; quant à moi, je ne rechercherai jamais que celle qui vient de Dieu seul.
+>
+> Ô vérité infinie, miséricorde, sagesse incompréhensible, gloire de mon Dieu, soyez mon tout. À vous seul, ô mon Dieu, est due toute louange, tout honneur et toute gloire. De vous seul vient toute grâce, toute bénédiction, toute clarté, toute lumière, et toute sagesse. Que tout ce qui est sur la terre, vous en rende des actions de grâces infinies, et qu'elles durent dans tous les siècles des siècles. Ainsi soit-il.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source ; la prière clôt le chapitre et se termine par « Ainsi soit-il »
+
+</div>
+
+
+### « Entez-moi sur vous, ô divin arbre de vie » — union à Jésus crucifié
+*Source : Benoît van Haeften, « Le Chemin royal de la croix » (Paris, 1711, orthographe modernisée), livre 2, chapitre 20 « Qu'il faut être crucifié avec Jésus-Christ », p. 455-457. Usage : prière d'union à Jésus crucifié, pour mourir à soi-même et ne plus vivre qu'en lui.*
+
+> ... Entez-moi sur vous, ô divin arbre de vie, afin que je meure à moi-même pour ne plus vivre qu'en vous et par vous. Transpercez-moi de vos clous, et attachez-moi à votre Croix par un lien si serré, que rien ne soit jamais capable de m'en séparer ; car enfin je ne trouve rien de plus délicieux que de vivre et de mourir avec vous sur la Croix.
+>
+> Accordez, mon Amour crucifié, cette faveur à une amante que vous avez bien voulu appeler, lorsqu'elle vous fuyait : c'est vous, qui par votre grâce, l'avez invitée, lorsqu'elle vous résistait ; c'est vous qui avez bien voulu l'attirer doucement par vos charmes, dans le même temps qu'elle refusait de vous suivre. Je ne veux plus désormais, mon divin Maître, vous appeler autrement que mon Époux de sang, puisque la Croix, qui était la chose du monde que j'appréhendais le plus, est devenue pour moi l'objet de mes plus ardents désirs.
+>
+> Seigneur, mon repas le plus délicieux, est de souffrir ; mon plus grand plaisir est d'être crucifiée : enfin puisque Jésus-Christ est ma vie, la mort m'est un gain ; et en effet en mourant je ne mourrai pas, puisque je vous aurai toujours en moi, vous qui êtes ma vie. ...
+>
+> Ô mon unique bien ! ô vérité éternelle ! ô mon aimable Jésus ! unissez-moi avec vous dans la vérité, en sorte que je n'en sois jamais détachée. Faites, mon Dieu, qu'il me soit permis de vivre dans ce lit d'amour avec mon bien-aimé ; de mourir avec mon amour, de revivre avec ma vie ressuscitée, et de ressusciter avec elle dans la nouveauté d'une vie glorieuse.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- « Entez-moi » (français ancien, verbe « enter ») — greffez-moi ; Jésus vient d'expliquer dans le chapitre l'image de la greffe « entée » sur l'arbre de la Croix
+- « Époux de sang » — expression reprise de l'Exode (4, 25-26)
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source pour le lecteur ; dans le récit, ce sont « les paroles que dit Staurophile attachée à la Croix », après que Jésus l'a invitée à « monter » au Calvaire pour l'y rejoindre ; le chapitre explique qu'on monte spirituellement sur la Croix en recevant volontiers, et même avec joie, les tribulations et les douleurs
+
+</div>
+
+
+### Prière dans les tempêtes de la vie : la Croix, ancre de l'espérance
+*Source : Benoît van Haeften, « Le Chemin royal de la croix » (Paris, 1711, orthographe modernisée), livre 3, chapitre 4 « Que la Croix est l'ancre de l'espérance et la marque du salut », p. 518-520. Usage : prière de confiance dans les afflictions, pour traverser les épreuves de la vie et arriver au port du salut par le secours de la Croix.*
+
+> Seigneur, que vos promesses sont un puissant appui dans l'affliction ! qu'elles sont un excellent soutien de notre espérance, et un secours infini dans nos croix et dans nos peines. Quelque peine que la Croix me puisse désormais causer, ne mérite pas d'être comparée avec la consolation que je recevrai dans l'attente du salut éternel.
+>
+> Pour vous, Seigneur, qui dominez sur l'impétuosité de la mer, et qui calmez la violence de ses flots, soyez-moi propice, servez-moi de pilote, et me conduisez sur cette mer orageuse, qui est sujette à de si furieuses tempêtes, de peur que je ne sois abîmée dans les flots. Retirez-moi de ce gouffre par le secours de votre Croix, et me mettez auprès de vous, puisque vous êtes mon unique refuge. Je vous regarde comme l'étoile du matin, et comme un soleil de justice, qui me guidera et me fera arriver sur le rivage de la céleste patrie.
+>
+> Exaucez-moi, Seigneur, vous qui êtes mon Sauveur, vous qui êtes l'espérance de toutes les nations de la terre, même de celles qui sont les plus éloignées. Je suis sur une mer orageuse, toujours agitée et exposée à des tempêtes cruelles ; mais vous qui êtes en assurance sur le rivage, regardez les périls auxquels je suis exposée : ne me refusez pas votre sainte grâce, puisque sans elle, il me serait impossible de me soutenir : sauvez-moi donc, Seigneur, à cause de votre nom ; faites, je vous prie, que je passe les écueils de cette mer ; en sorte qu'ayant évité tous les dangers auxquels elle est sujette, j'arrive heureusement au port du salut que vous avez promis à vos élus.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source ; dans le récit, Staurophile prononce cette prière après que Jésus l'a tirée de la mer en la prenant « par le bout de sa Croix », qui lui sert d'ancre
+
+</div>
+
+
+
+## Méthode de faire le chemin de la croix (Québec, 1830)
+
+### Court exercice de la sainte Voie de la Croix — prières des quatorze stations
+*Source : anonyme, « Méthode de faire le chemin de la croix » (Québec, imprimé par C. Le François, 1830 ; extrait de la « Raccolta » imprimée à Rome en 1818, permis par Mgr Joseph-Octave Plessis, évêque de Québec, le 30 octobre 1823), « Court exercice de la sainte Voie de la Croix », p. 5-15 (orthographe modernisée ; le verset, le répons, le Pater, l'Ave et le Miserere, répétés à chaque station, ne sont reproduits qu'à la première). Usage : prière propre à chacune des quatorze stations, avec l'invocation à la Mère de Dieu dite en passant d'une station à l'autre.*
+
+> *In nomine Patris, et Filii, et Spiritûs Sancti. Amen.*
+>
+> **Première station. Jésus condamné à mort.**
+>
+> V. Adoramus te, Christe, et benedicimus tibi.
+> R. Quia per Sanctam Crucem tuam redemisti mundum.
+>
+> Ah ! Mon Jésus, par cette injuste sentence de mort tant de fois souscrite par mes péchés, délivrez-moi de la sentence de mort éternelle que j'ai si souvent méritée.
+>
+> *Pater, Ave, etc.*
+>
+> V. Miserere nostri, Domine,
+> R. Miserere nostri.
+>
+> *En passant d'une station à l'autre on dit :*
+>
+> Sainte Mère de Dieu, faites que les plaies du Seigneur soient imprimées dans mon cœur.
+>
+> **Seconde station. Jésus chargé de la Croix.**
+>
+> O mon Jésus, qui vous chargeâtes volontairement de la très pesante Croix de mes péchés, faites que je connaisse la grièveté de ces mêmes péchés et que je ne cesse de les pleurer tant que je vivrai.
+>
+> **Troisième station. Jésus tombé pour la première fois sous le poids de sa croix.**
+>
+> Le grand poids de mes péchés ô mon Jésus, vous fit tomber sous la croix : je ne veux cesser de les haïr : je les déteste, je vous en demande pardon et aidé de votre grâce je ne les commettrai jamais.
+>
+> **Quatrième station. Jésus rencontre sa très sainte Mère.**
+>
+> Jésus accablé de douleurs, Marie mère très affligée, si par le passé j'ai été par mes péchés la cause de vos peines et de vos angoisses ; moyennant la grâce de Dieu il n'en sera pas ainsi le reste de ma vie, je vous aimerai fidèlement jusqu'à la mort.
+>
+> **Cinquième station. Le Cyrénéen aide à Jésus à porter sa Croix.**
+>
+> Heureux le Cyrénéen, O mon Jésus, qui vous aida à porter la croix. Heureux aussi moi-même si je vous aide à porter votre croix en souffrant avec patience et volontairement celles que vous m'enverrez dans le cours de ma vie. Mais vous, mon Jésus, accordez-m'en la grâce.
+>
+> **Sixième station. Véronique essuie le visage de Jésus.**
+>
+> O Jésus rempli de bonté, imprimez, je vous prie, dans mon âme la mémoire de vos très cuisantes douleurs, comme vous imprimâtes votre très sainte face sur le linge avec lequel vous essuya la Véronique.
+>
+> **Septième station. Jésus tombé pour la seconde fois sous le poids de la Croix.**
+>
+> Ce sont mes rechutes, ô mon Jésus, qui vous ont fait retomber à terre. Donnez-moi la grâce de mettre en pratique les moyens efficaces de ne plus retomber dans le péché.
+>
+> **Huitième station. Jésus console les femmes de Jérusalem.**
+>
+> O mon Jésus, qui, en consolant les femmes pieuses, annonçâtes à Jérusalem des malheurs irréparables, apaisez votre justice que j'ai irritée et faites que je trouve des consolations dans votre miséricorde à laquelle je veux toujours correspondre.
+>
+> **Neuvième station. Jésus tombé pour la troisième fois sous le poids de la Croix.**
+>
+> Par les outrages que vous avez soufferts, ô mon Jésus, tombé pour la troisième fois sous le poids de votre croix, faites, je vous prie, que je ne retombe plus dans le péché. Oui, mon Jésus, plutôt mourir que de pécher de nouveau.
+>
+> **Dixième station. Jésus dépouillé de ses vêtements et abreuvé de fiel.**
+>
+> Mon Jésus, qui fûtes dépouillé de vos vêtements et abreuvé de fiel, dépouillez-moi de toute affection aux choses terrestres et rendez-moi amer tout ce qui tient au monde et au péché.
+>
+> **Onzième station. Jésus cloué sur la croix.**
+>
+> Par les cuisantes douleurs que vous éprouvâtes, O mon Jésus, lorsque, pour vous attacher à la Croix, on vous enfonça de rudes clous dans les mains et dans les pieds, faites que je ne cesse de crucifier ma chair avec ses vices.
+>
+> **Douzième station. Jésus mort sur la Croix.**
+>
+> O mon Jésus, qui élevé sur la Croix y expirâtes après trois heures de l'agonie la plus pénible ; hélas, faites que je m'élève dans la pratique des saintes vertus et que je meure à toutes les choses de cette misérable terre.
+>
+> **Treizième station. Jésus descendu de la Croix et remis à sa très Sainte Mère.**
+>
+> Marie, mère très affligée, qui après la mort de Jésus le reçûtes sur votre sein, obtenez-moi, je vous prie, une vraie contrition de mes péchés ; obtenez encore que ce divin Jésus venant reposer dans ma poitrine en la Sainte Communion, je le reçoive toujours dignement.
+>
+> **Quatorzième station. Jésus déposé dans le Saint Sépulcre.**
+>
+> Je veux après ma mort être toujours avec vous, ô mon Jésus ; et tant que je vivrai, je ne veux vivre que pour vous, afin de jouir ensuite avec vous dans le Ciel du fruit de votre Sainte Passion et de votre mort.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, latin
+
+**Termes et traduction :**
+
+- « In nomine Patris, et Filii, et Spiritûs Sancti. Amen. » (latin) — « Au nom du Père, et du Fils, et du Saint-Esprit. Ainsi soit-il. »
+- « Adoramus te, Christe, et benedicimus tibi. — Quia per Sanctam Crucem tuam redemisti mundum » (latin) — « Nous vous adorons, ô Christ, et nous vous bénissons. — Parce que vous avez racheté le monde par votre sainte Croix »
+- « Pater, Ave » (latin) — « Notre Père », « Je vous salue, Marie »
+- « Miserere nostri, Domine. — Miserere nostri » (latin) — « Ayez pitié de nous, Seigneur. — Ayez pitié de nous »
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : le long des quatorze stations « marqués par autant de tableaux placés à égale distance les uns des autres », qui « peuvent être remplacés par autant de petites croix plantées à égale distance, autour d'une croix principale d'où l'on part pour commencer les stations » ; « Chaque fidèle peut faire cet exercice ou seul ou avec d'autres »
+- Fréquence / nombre de fois : une prière à chaque station ; l'invocation « Sainte Mère de Dieu… » en passant d'une station à l'autre
+- Rituel : « In nomine Patris… », puis « On commence par un acte de Contrition » ; à chaque station : verset « Adoramus te » et répons, prière propre, « Pater, Ave, etc. », puis « Miserere nostri, Domine » ; à la fin, l'oraison « Deus, qui unigeniti… » et « un Pater, Ave, et Gloria selon l'intention du Souverain Pontife pour gagner les Indulgences » ; d'après la notice, on gagne les indulgences des Lieux saints de Jérusalem en méditant la Passion et en passant d'une station à l'autre, la récitation des versets, du Pater et de l'Ave n'étant qu'« une pieuse et louable coutume » ; les infirmes, prisonniers, navigateurs ou autres empêchés peuvent les gagner « en récitant quatorze Pater et Ave avec le Gloria Patri, et un pour le Souverain Pontife, tenant en main, pendant ce temps, un crucifix de cuivre béni » par un supérieur franciscain habilité (faveur de Clément XIV, 26 janvier 1773)
+
+</div>
+
+
+
+## Stations du Jeudi-saint (Montréal, 1843)
+
+### Jésus au jardin des Oliviers — prière de la première station
+*Source : anonyme, « Stations du Jeudi-saint : Passion de Jésus-Christ » (Montréal, imprimé par Stanislas Drapeau, 1843 ; approbation de l'évêque de Québec du 6 avril 1843), première station « Jésus-Christ au Jardin des Oliviers », p. 4-5 (orthographe modernisée). Usage : adorer le Christ en agonie, détester les péchés qui l'ont causée et demander la force de résister aux tentations jusqu'au sang et de se conformer en tout à la volonté de Dieu.*
+
+> O Jésus, mon Sauveur ! qui avez sué le sang et l'eau dans le jardin de Gethsémanie, à la vue de vos tourments et de mes péchés, et qui vous êtes dépouillé de votre force pour vous revêtir de mes infirmités, jusqu'au point qu'un ange fut envoyé du ciel pour vous fortifier, je vous adore tout baigné dans votre sang : je vous remercie très humblement d'avoir voulu tant souffrir pour moi. Je déteste tous les péchés qui vous ont causé une si triste agonie, et je suis résolu de plutôt mourir que jamais renouveler votre passion intérieure. Faites-moi la grâce de concevoir de mes iniquités une si grande et si vive douleur, que je résiste désormais jusqu'au sang aux tentations du démon, du monde et de la chair, et que je me conforme en toutes choses à votre divine volonté, comme vous le fîtes alors à celle de votre Père céleste. Ainsi soit-il.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (suivi dans la source d'une strophe latine)
+
+**Termes et traduction :**
+
+- « O crux, ave spes unica : Hoc passionis tempore Auge piis justitiam, Reisque dona veniam » (latin, strophe de l'hymne « Vexilla regis » imprimée après la prière, avec les coquilles « pasionis tempora » p. 5, texte correct p. 16) — « Salut, ô Croix, unique espérance ! En ce temps de la Passion, accrois la justice des fidèles et accorde aux coupables le pardon »
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source pour l'heure du jour ; le titre rattache ces stations au Jeudi saint
+- Lieu : non précisé dans la source (on médite « en se mettant devant les yeux les différentes Stations de la Passion, qui sont au nombre de sept »)
+- Fréquence / nombre de fois : ces stations « qu'on pourra lire tous les vendredis de l'année, et particulièrement les deux dernières semaines du Carême »
+- Rituel : non précisé dans la source, sinon que la prière est suivie de la strophe latine « O crux, ave spes unica »
+
+</div>
+
+
+### Petite couronne des cinq plaies de Jésus-Christ
+*Source : anonyme, « Stations du Jeudi-saint : Passion de Jésus-Christ » (Montréal, imprimé par Stanislas Drapeau, 1843), « Petite couronne des cinq plaies de Jésus-Christ » ajoutée à cette nouvelle édition, p. 16-19 (orthographe modernisée). Usage : adorer tour à tour les cinq plaies du Christ (pied gauche, pied droit, main gauche, main droite, côté) en demandant le pardon des péchés, la persévérance, la délivrance de l'enfer, la gloire du paradis et le don du saint amour.*
+
+> Mon Seigneur Jésus-Christ, j'adore la plaie de votre pied gauche. Je vous rends grâces de l'avoir soufferte avec tant de douleurs et avec tant d'amour. Je compatis à votre peine et à celle de votre mère affligée.
+>
+> Et par le mérite de cette plaie sacrée, je vous prie de m'accorder le pardon de mes péchés ; car je m'en repens de tout mon cœur et par-dessus tout, parce qu'ils ont offensé votre bonté infinie. Marie pleine de douleur, priez Jésus pour moi.
+>
+> *Pater. Ave. Gloria, etc.*
+>
+> « Par les plaies vous souffrîtes avec tant d'amour pour vous, Jésus ayez pitié de moi. »
+>
+> Mon Seigneur Jésus-Christ, j'adore la plaie de votre pied droit, je vous rends grâces de l'avoir soufferte, etc.
+>
+> Et par le mérite de cette plaie sacrée, je vous prie de me donner la force de ne plus retomber en péché mortel, et de persévérer au contraire dans votre grâce jusqu'à la mort, Marie, pleine de douleur, priez Jésus pour moi.
+>
+> *Pater. Ave. Gloria, etc.* Par les plaies, etc.
+>
+> Mon Seigneur Jésus-Christ, j'adore la plaie de votre main gauche, et je rends grâce, etc.
+>
+> Et par les mérites de cette plaie féconde, je vous prie de me délivrer de l'enfer que j'ai si souvent mérité, et où il ne me serait plus permis de vous aimer. Marie, pleine de douleur, priez Jésus pour moi.
+>
+> *Pater. Ave. Gloria, etc.* Par les plaies, etc.
+>
+> Mon Seigneur Jésus-Christ, j'adore la plaie de votre main droite, et je vous rends, etc.
+>
+> Et par le mérite de cette plaie sacrée, je vous prie de m'accorder la gloire du paradis, où je vous aimerai parfaitement et de toutes mes forces. Marie, pleine de douleur, priez Jésus pour moi.
+>
+> *Pater. Ave. Gloria, etc.* Par les plaies, etc.
+>
+> Mon Seigneur Jésus-Christ, j'adore la plaie de votre côté, et je vous rends grâces d'avoir voulu, même après votre mort, souffrir cette dernière injure, sans douleur il est vrai, mais avec un amour infini ; je compatis à l'affection de votre mère qui souffrit seule toute la peine.
+>
+> Et par le mérite de cette plaie sacrée, je vous prie de m'accorder le don de votre saint amour, afin que je vous aime toujours dans cette vie, et que j'aille ensuite vous aimer éternellement dans le paradis. Marie affligée, priez Jésus pour moi.
+>
+> *Pater. Ave. Gloria, etc.* Par les plaies, etc.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, latin
+
+**Termes et traduction :**
+
+- « Pater », « Ave », « Gloria » (latin) — « Notre Père », « Je vous salue, Marie », « Gloire au Père »
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : cinq stations de prière, une pour chaque plaie (pied gauche, pied droit, main gauche, main droite, côté)
+- Rituel : après chaque plaie, « Pater. Ave. Gloria, etc. » puis l'invocation « Par les plaies vous souffrîtes avec tant d'amour pour vous, Jésus ayez pitié de moi », abrégée « Par les plaies, etc. » à partir de la deuxième plaie ; les « etc. » des plaies suivantes renvoient à la formule complète d'action de grâces et de compassion donnée pour la première plaie
+
+</div>
+
+
+### Prière finale « O Dieu, qui, pour racheter le monde… »
+*Source : anonyme, « Stations du Jeudi-saint : Passion de Jésus-Christ » (Montréal, imprimé par Stanislas Drapeau, 1843), « Prière » qui clôt le livret, p. 19-20 (orthographe modernisée). Usage : en rappelant une à une les souffrances de la Passion, demander d'être délivré des peines de l'enfer et conduit, comme le bon larron, là où le Christ l'a conduit.*
+
+> O Dieu, qui, pour racheter le monde, avez voulu naître, être circoncis, réprouvé des Juifs, trahi par un baiser du traître Judas, chargé de liens, conduit au sacrifice comme l'agneau innocent traîné avec tant d'ignominie en présence d'Anne, de Caïphe, de Pilate et d'Hérode, accusé par de faux témoins, battu de verges, souffleté, chargé d'opprobres, conspué, couronné d'épines, frappé d'un roseau, couvert d'un mouchoir sur la tête, dépouillé de vos vêtements, attaché à la croix avec des clous, élevé sur la croix, mis au nombre des voleurs, abreuvé de vinaigre et de fiel, et blessé d'une lance : Vous Seigneur, par ces très saintes douleurs que je vénère, par la très sainte croix et par votre mort, délivrez-moi quoique indigne, des peines de l'enfer, et daignez me conduire où vous conduisîtes le bon larron crucifié avec vous : Vous qui vivez et régnez avec le Père et le Saint-Esprit, pendant tous les siècles des siècles. Amen. Je l'espère : Ainsi soit-il.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source
+
+</div>
+
+
+
+## Paraphrase des litanies de la sainte Vierge (abbé Lemarchal, 1888)
+
+### Oraison préparatoire au chemin de la croix
+*Source : abbé J.-B. Lemarchal, « Paraphrase des litanies de la sainte Vierge » (1888), tome 2, chapitre LII « Exercices pour le chemin de la croix », premier exercice (« Premier chemin de la croix »), oraison préparatoire, p. 367. Usage : se reconnaître pécheur et s'unir à Jésus avant de parcourir les stations, pour soi et pour les âmes du purgatoire.*
+
+> Aimable Sauveur, infiniment bon, prosternés à vos pieds, et le cœur repentant, nous reconnaissons devant votre divine Majesté que nous sommes pécheurs. C'est pour les expier que nous venons nous joindre à vous dans ce pénible voyage que vous avez fait du Prétoire de Pilate au Calvaire, chargé de votre croix.
+>
+> C'est de vous, Seigneur, que nous attendons le mérite de ce saint exercice et surtout celui des indulgences qui y sont attachées tant pour nous que pour les âmes du purgatoire.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français (la méthode de la source, résumée dans le mode d'emploi, comporte aussi des formules latines)
+
+**Termes et traduction :**
+
+- « O Crux, ave, spes unica, Mundi salus et gloria, Auge piis justitiam, Reisque dona veniam » (latin) — « Salut, ô Croix, unique espérance, salut et gloire du monde, accrois la justice chez les âmes pieuses et accorde le pardon aux coupables » ; variante d'une strophe de l'hymne à la Croix *Vexilla Regis*, par laquelle la source propose de commencer
+- « Adoramus te, Christe, et benedicimus tibi : Quia per sanctam Crucem tuam redemisti mundum » (latin) — traduit par la source : « Nous vous adorons et nous vous bénissons, Seigneur : Parce que vous avez racheté le monde par votre sainte Croix »
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : à l'église, « devant l'autel », avant de parcourir les stations ; à défaut d'images, ou si l'on ne peut aller là où le chemin de la croix est canoniquement érigé, la source permet d'y suppléer avec un crucifix bénit à cette fin
+- Fréquence / nombre de fois : une fois, au début de l'exercice ; la source exhorte en général : « Venons souvent puiser dans cet immense trésor » (p. 361-362)
+- Rituel : selon la source (p. 363-367), commencer si l'on veut par « O Crux, ave... » puis une des prières placées avant chaque exercice ; devant chaque tableau, faire une inclination profonde et dire le verset « Nous vous adorons... » ; après l'exhortation de la station, Notre Père, Je vous salue, Gloire soit au Père (pratique « très convenable », mais « pas rigoureusement nécessaire »), « Ayez pitié de nous, Seigneur », « Que par la miséricorde de Dieu, les âmes des fidèles trépassés reposent en paix » et « Faites, ô Mère toute sainte, que les plaies de Jésus crucifié restent profondément gravées dans mon cœur » ; changer de place et se mettre à genoux à chaque station ; parcourir les 14 stations « tout d'un trait » et, pour gagner les indulgences, être en état de grâce ; la source conseille aussi les 6 Pater, Ave et Gloria à la fin. Quand on fait le chemin de la croix en particulier, « à la rigueur, il suffit, après une Prière préparatoire devant l'autel, de s'exciter à quelques affections pieuses devant chaque tableau, et d'y dire au moins un Pater et un Ave »
+
+</div>
+
+
+### Prière à la 4e station : Jésus rencontre sa Mère (pour la conversion des pécheurs)
+*Source : abbé J.-B. Lemarchal, « Paraphrase des litanies de la sainte Vierge » (1888), tome 2, chapitre LII « Exercices pour le chemin de la croix », second exercice « Pour demander la conversion des pécheurs et les exciter à la confiance », 4e station, p. 377. Usage : à la 4e station, confier à Marie les pécheurs obstinés pour qu'elle les conduise au repentir et à la réconciliation avec Jésus.*
+
+> Qui pourra jamais comprendre, ô Marie ! l'immensité de vos douleurs, quand, accourue vers votre cher Fils, vous le vîtes garroté, tout meurtri, entre les mains d'une soldatesque à l'œil féroce, qui le traînait au supplice des scélérats ? Mais elle doit être bien autrement vive, votre affliction, à la vue de tant de pécheurs si chèrement rachetés, et qui s'obstinent à se perdre ! Ils sont vos enfants, et d'autant plus dignes de votre tendresse, que leur malheur est plus grand et leurs iniquités plus abominables. Vous qui êtes si pure, ne voudrez-vous pas les voir disparues au plus tôt ? Bonne Mère, vous aiderez leur désir naissant, vous les toucherez de repentir et les conduirez à votre Jésus, pour conclure avec lui le traité de leur réconciliation.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : devant le tableau de la 4e station du chemin de la croix (à défaut, la source permet d'y suppléer avec un crucifix bénit à cette fin)
+- Fréquence / nombre de fois : une fois, à cette station, au cours de l'exercice
+- Rituel : selon la méthode de la source, arrivé devant le tableau, faire une inclination profonde et dire « Nous vous adorons et nous vous bénissons, Seigneur : Parce que vous avez racheté le monde par votre sainte Croix » ; après cette exhortation, Notre Père, Je vous salue, Gloire soit au Père et les versets qui suivent ; aller à genoux à la station suivante
+
+</div>
+
+
+### Prière finale du chemin de la croix pour les âmes du purgatoire (14e station)
+*Source : abbé J.-B. Lemarchal, « Paraphrase des litanies de la sainte Vierge » (1888), tome 2, chapitre LII « Exercices pour le chemin de la croix », sixième exercice « Sur les tourments du purgatoire : — Mode d'appliquer les indulgences », 14e station « Descente dans les limbes », p. 410-411. Usage : à la dernière station, prier Jésus de délivrer et de conduire au ciel les âmes du purgatoire recommandées pendant l'exercice.*
+
+> Pendant que votre corps, toujours uni à la divinité, repose dans le silence de la tombe, vous ne restez point inactif, ô Jésus ! votre sainte âme va consoler les justes retenus dans les limbes, et leur apprendre qu'étant rachetés, le jour de leur délivrance est proche. Ah ! du haut du ciel où vous êtes assis dans le repos de votre gloire, daignez venir visiter et consoler au purgatoire, autres limbes, des âmes justes aussi, mais pas suffisamment épurées. Annoncez-leur la fin de leur captivité, et emmenez-les triomphantes pour régner avec vous durant les perpétuelles éternités. Puissent ces saints *Exercices* avoir procuré ce bonheur à celles que nous avons recommandées !
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : devant le tableau de la 14e station du chemin de la croix (à défaut, la source permet d'y suppléer avec un crucifix bénit à cette fin)
+- Fréquence / nombre de fois : une fois, à la dernière station de l'exercice
+- Rituel : selon la note de la source en tête du sixième exercice (p. 404), « On peut ici former son intention de soulager par l'indulgence l'âme de tel parent, de tel ami, de la personne à laquelle on est plus obligé, de la plus abandonnée, de la dernière décédée dans la paroisse, etc... ou se la désigner à chaque station. Cette manière est également praticable à tous les autres *Exercices*. » ; pour le reste, même méthode qu'aux autres stations (inclination, verset « Nous vous adorons... », Notre Père, Je vous salue, Gloire soit au Père), puis, selon le conseil de la source, les 6 Pater, Ave et Gloria à la fin
+
+</div>
+
+
+
+## Nouveau chemin de la Croix (A.-B. Routhier, 1891)
+
+### Au pied de l'autel, avant le chemin de la croix
+*Source : A.-B. Routhier, « Nouveau chemin de la Croix : méditations » (Québec, Imprimerie générale A. Côté et Cie, 1891), prière d'ouverture « Au pied de l'autel », p. 19-20. Usage : prière préparatoire pour se ranger à la suite de Jésus sur la Voie douloureuse et lui demander que notre vie ressemble à la sienne et que notre âme le suive au-delà du tombeau.*
+
+> O Jésus, mon Sauveur, je viens me ranger à votre suite, et vous accompagner dans le chemin qui vous conduit au supplice.
+>
+> Ce n'est plus par des paroles, mais par des actes, que vous allez maintenant m'enseigner la science de vivre.
+>
+> C'est quand vous souffrez que j'ose m'approcher de vous parce que la souffrance vous rend plus semblable à nous. Mais, quelque défiguré que vous m'apparaissiez dans la *Voie Douloureuse*, je vous reconnais encore pour mon Dieu, afin que vous reconnaissiez aussi mon âme sous les haillons et les plaies qui la couvrent. Faites que ma vie ressemble à la vôtre, et quand j'arriverai à mon Calvaire à votre suite, faites que mon âme, en s'échappant de mon corps crucifié, vous suive également au delà du tombeau.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : au début de l'exercice, avant la première station
+- Lieu : « au pied de l'autel »
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source
+
+</div>
+
+
+### Prières avant et après chaque station : « Nous vous adorons, ô Jésus… »
+*Source : A.-B. Routhier, « Nouveau chemin de la Croix : méditations » (Québec, Imprimerie générale A. Côté et Cie, 1891), « Prières facultatives avant et après chaque station », p. 17-18 (latin et français en regard). Usage : verset et répons d'adoration de la croix à dire avant chaque station, puis Pater, Ave, Gloria et prière pour les défunts après chaque station.*
+
+> **Avant.**
+>
+> *V. Adoramus te, Christe, et benedicimus tibi.*
+> *R. Quia per sanctam crucem tuam redemisti mundum.*
+>
+> V. Nous vous adorons, ô Jésus, et nous vous bénissons.
+> R. Parce que vous avez racheté le monde par votre sainte croix.
+>
+> **Après.**
+>
+> *Pater Noster, etc.*
+> *Ave Maria, etc.*
+> *Gloria Patri, etc.*
+> *V. Miserere nostri, Domine.*
+> *R. Miserere nostri.*
+> *V. Fidelium animæ per misericordiam Dei requiescant in pace.*
+> *R. Amen.*
+>
+> Notre Père, etc.
+> Je vous salue, Marie, etc.
+> Gloire au Père, etc.
+> V. Ayez pitié de nous, Seigneur.
+> R. Ayez pitié de nous.
+> V. Que par la miséricorde de Dieu les âmes des fidèles trépassés reposent en paix.
+> R. Ainsi soit-il.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, latin
+
+**Termes et traduction :**
+
+- « Adoramus te, Christe, et benedicimus tibi. — Quia per sanctam crucem tuam redemisti mundum » (latin) — traduction donnée en regard par la source : « Nous vous adorons, ô Jésus, et nous vous bénissons. — Parce que vous avez racheté le monde par votre sainte croix » (littéralement « ô Christ »)
+- « Pater Noster », « Ave Maria », « Gloria Patri » (latin) — « Notre Père », « Je vous salue, Marie », « Gloire au Père »
+- « Miserere nostri, Domine. — Miserere nostri » (latin) — « Ayez pitié de nous, Seigneur. — Ayez pitié de nous »
+- « Fidelium animæ per misericordiam Dei requiescant in pace. — Amen » (latin) — « Que par la miséricorde de Dieu les âmes des fidèles trépassés reposent en paix. — Ainsi soit-il »
+- « aliquem corporis motum » (latin, notice des indulgences) — « quelque mouvement du corps »
+
+**Mode d'emploi :**
+
+- Heure : le verset et le répons avant chaque station, le reste après chaque station
+- Lieu : devant chacune des quatorze stations ; si l'exercice se fait publiquement, selon la méthode de saint Léonard de Port-Maurice, « le prêtre, accompagné des clercs ou des chantres, parcourt seul les stations, et les fidèles restent à leur place, se levant et s'agenouillant à chaque station et répondant aux prières »
+- Fréquence / nombre de fois : à chacune des quatorze stations ; d'après la notice, l'exercice fait une seule fois le jour obtient toutes les indulgences plénières et partielles qui y sont attachées (une seule plénière pour soi-même, les autres applicables aux âmes du purgatoire)
+- Rituel : prières facultatives — « On peut omettre ces prières, et lire seulement les Méditations, ou bien réciter seulement les prières, sans lire les Méditations, mais en méditant les sujets qui y sont développés » ; pour les indulgences (celles des pèlerins des Lieux saints de Jérusalem, applicables aux défunts) : parcourir toutes les stations sans en omettre aucune, en changeant de place (ou, si c'est impossible, faire au moins un mouvement du corps et se tourner vers la station), sans interruption notable, en méditant la Passion ; être en état de grâce avec un sincère repentir (confession et communion non nécessaires) ; « Aucune prière vocale n'est exigée »
+
+</div>
+
+
+### Actes de foi, d'espérance et de charité au pied de l'autel, après le chemin de la croix
+*Source : A.-B. Routhier, « Nouveau chemin de la Croix : méditations » (Québec, Imprimerie générale A. Côté et Cie, 1891), prière de clôture « Au pied de l'autel » (Acte de Foi, Acte d'Espérance, Acte d'Amour et de Charité), p. 63-64. Usage : renouveler, au terme du chemin de la croix, la foi, l'espérance et la charité ; actes indulgenciés.*
+
+> **Acte de Foi.**
+>
+> Mon Dieu, je crois fermement tout ce que la Sainte Eglise catholique croit et enseigne, par ce que c'est vous qui l'avez dit, et que vous êtes la vérité même.
+>
+> **Acte d'Espérance.**
+>
+> Mon Dieu, appuyé sur vos promesses et sur les mérites de Jésus-Christ, mon Sauveur, j'espère avec une ferme confiance que vous me ferez la grâce d'observer vos commandements en ce monde, et d'obtenir par ce moyen la vie éternelle.
+>
+> **Acte d'Amour et de Charité.**
+>
+> Mon Dieu, qui êtes digne de tout amour, à cause de vos perfections infinies, je vous aime de tout mon cœur, et j'aime mon prochain comme moi-même pour l'amour de vous.
+>
+> Ainsi soit-il.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : à la fin de l'exercice, après la quatorzième station
+- Lieu : « au pied de l'autel »
+- Fréquence / nombre de fois : les trois actes ensemble ; indulgence gagnée « chaque fois que l'on récite ces trois actes »
+- Rituel : « Indulgence de sept ans et sept quarantaines chaque fois que l'on récite ces trois actes. »
+
+</div>
+
+
+
+## L'exercice du chemin de la croix (abbé Emmanuel Barbier, 1912)
+
+### Actes d'adoration et d'offrande avant le chemin de la croix
+*Source : abbé Emmanuel Barbier, « L'exercice du chemin de la croix » (Paris-Lille, Desclée, De Brouwer et Cie, 1912), prières d'ouverture « Acte d'adoration en présence du Saint Sacrement » et « Acte d'offrande et de demande », page non numérotée en tête du livret (p. 4 du PDF, numérisation Bibliothèque municipale de Lyon). Usage : prière préparatoire pour adorer le Christ présent au Saint Sacrement, puis lui offrir l'exercice du chemin de la croix avec ses intentions (salut, indulgence, âmes du purgatoire, proches et ennemis, Église, conversion des pécheurs).*
+
+> **Acte d'adoration en présence du Saint Sacrement.**
+>
+> Jésus, mon Sauveur et mon Dieu, je crois que vous êtes présent dans le sacrement de votre amour ; réellement, substantiellement, personnellement présent, comme je le suis ici. J'adore votre divine majesté, j'adore votre toute-puissance, justice, pureté, sainteté, beauté, bonté, miséricorde et bienfaisance infinie. Je vous adore dans le sentiment profond de mon néant, de ma bassesse, de ma misère, de ma fragilité, de ma corruption et de mon indignité.
+>
+> *Adoro te, latens Deitas,*
+> *Quæ sub his figuris vere latitas ;*
+> *Tibi se cor meum totum subjicit.*
+> *Quia te contemplans totum deficit.*
+>
+> Mon Dieu, ayez pitié de moi qui suis un pécheur. *Deus, propitius esto mihi peccatori !* (Trois fois.)
+>
+> **Acte d'offrande et de demande.**
+>
+> Mon Dieu, je vous offre très humblement cet exercice du chemin de la croix, par les mérites infinis de mon Sauveur Jésus-Christ ; par sa prière agonisante au Jardin des Oliviers, par sa Passion et sa Mort, par sa Résurrection et son Ascension glorieuses, par son Cœur adorable, par ses plaies sacrées ; vous conjurant très humblement de m'accorder, en vertu de vos divines promesses et de votre infinie bonté, le salut éternel de mon âme ; l'indulgence plénière de tous mes péchés ; les grâces de la perfection chrétienne, par des communions ferventes, par la fidélité à mes exercices de piété ;... (ou : une grande perfection sacerdotale, par la parfaite célébration de la sainte Messe, par la ferveur dans l'action de grâces, la récitation de l'office divin, la lecture spirituelle et le chapelet) ; une parfaite soumission et conformité à tous vos desseins sur moi ; la délivrance des âmes du purgatoire ; la félicité éternelle et la prospérité temporelle, selon les vues de votre Providence, de toutes les âmes que vous m'avez confiées, de toutes les personnes qui me sont chères, affectionnées, dévouées, auxquelles je le suis et pour lesquelles je devrais et voudrais prier, de toutes et de chacune d'elles ; les mêmes grâces pour tous mes ennemis. J'implore aussi de votre infinie bonté la conservation, la consolation, la glorification du Souverain Pontife, le triomphe de la sainte Eglise et la sanctification de la hiérarchie ecclésiastique ; l'extension de votre règne, ô mon Dieu ! la conversion des pécheurs, des hérétiques et des infidèles.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, latin
+
+**Termes et traduction :**
+
+- « Adoro te, latens Deitas, Quæ sub his figuris vere latitas ; Tibi se cor meum totum subjicit, Quia te contemplans totum deficit » (latin) — première strophe de l'hymne eucharistique « Adoro te », traditionnellement attribuée à saint Thomas d'Aquin : « Je vous adore, Divinité cachée, qui vous dérobez vraiment sous ces apparences ; mon cœur se soumet à vous tout entier, car à vous contempler il défaille tout entier »
+- « Deus, propitius esto mihi peccatori ! » (latin) — « Mon Dieu, ayez pitié de moi, pécheur » (prière du publicain, Luc 18, 13), traduction donnée juste avant dans le texte
+
+**Mode d'emploi :**
+
+- Heure : au début de l'exercice, avant la première station (les deux actes ouvrent le livret)
+- Lieu : à l'église, en présence du Saint Sacrement (titre de l'acte d'adoration ; le livret se termine par une prière « avant de quitter l'église »)
+- Fréquence / nombre de fois : l'invocation « Mon Dieu, ayez pitié de moi qui suis un pécheur. Deus, propitius esto mihi peccatori ! » se dit trois fois (« Trois fois ») ; pour le reste, non précisé dans la source
+- Rituel : non précisé dans la source ; la parenthèse « (ou : une grande perfection sacerdotale… ) » donne la formule à dire par un prêtre à la place des « grâces de la perfection chrétienne »
+
+</div>
+
+
+### Stabat Mater en français — treizième station
+*Source : abbé Emmanuel Barbier, « L'exercice du chemin de la croix » (Paris-Lille, Desclée, De Brouwer et Cie, 1912), treizième station « Jésus est déposé de sa croix et remis à sa sainte Mère », p. 28-30 (traduction française imprimée en regard du texte latin). Usage : compatir avec Marie, Mère des douleurs, au pied de la croix, et lui demander de partager sa douleur, d'être défendu au jour du jugement et d'obtenir la gloire du paradis.*
+
+> Debout au pied de la Croix où son Fils était suspendu, la Mère des douleurs fondait en larmes.
+>
+> Son âme, en proie aux gémissements, à la désolation et à la souffrance, fut alors transpercée d'un glaive.
+>
+> Oh ! qu'elle fut triste et affligée, cette mère bénie du Fils unique de Dieu !
+>
+> Elle était plongée dans l'amertume et la douleur, cette tendre mère, à la vue des angoisses de son auguste Fils.
+>
+> Qui pourrait retenir ses larmes, en voyant la mère du Christ dans un tel supplice ?
+>
+> Qui pourrait, sans une tristesse profonde, contempler la mère du Christ souffrant avec son Fils ?
+>
+> Elle vit Jésus dans les tourments pour les péchés de son peuple ; elle le vit le corps déchiré par les fouets.
+>
+> Elle vit son tendre Fils sans consolation dans sa mort et jusqu'à son dernier soupir.
+>
+> O mère, source d'amour, faites-moi ressentir la force de votre douleur, afin que je partage votre affliction.
+>
+> Faites que mon cœur soit embrasé d'amour pour le Christ mon Dieu, afin que je ne songe qu'à lui plaire.
+>
+> O sainte mère, imprimez bien avant dans mon cœur les plaies de mon Dieu, le crucifié.
+>
+> Donnez-moi part avec vous aux souffrances que votre Fils daigne ainsi endurer pour moi.
+>
+> Faites que je pleure dévotement avec vous et que, toute ma vie, je compatisse au crucifié.
+>
+> Me tenir avec vous près de la croix et m'associer à votre deuil, c'est là tout mon désir.
+>
+> Vierge, la plus noble des vierges, ne rejetez point ma prière : laissez-moi pleurer avec vous.
+>
+> Que je porte en moi la mort du Christ, que je sois associé à sa passion et que je garde le souvenir de ses plaies.
+>
+> Faites que je sois atteint de ses blessures, que je sois enivré de sa croix et de son sang.
+>
+> Pour que je ne sois point la proie des flammes éternelles, ô vierge, défendez-moi au jour du jugement.
+>
+> O Christ, quand il me faudra sortir de cette vie, accordez-moi, par votre mère, d'arriver à la palme de la victoire.
+>
+> Et lorsque mon corps devra subir la mort, daignez accorder à mon âme la gloire du paradis. Amen.
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français, latin (la source imprime en colonne parallèle le texte latin, non reproduit ici)
+
+**Termes et traduction :**
+
+- « Stabat Mater dolorosa » (latin) — « Debout se tenait la Mère douloureuse » : incipit de la séquence latine médiévale dont le texte ci-dessus est la traduction française strophe par strophe donnée par la source
+- « Adoramus te, Christe, et benedicimus tibi, quia per sanctam crucem tuam redemisti mundum » (latin, verset dit au début de la station) — « Nous vous adorons, ô Christ, et nous vous bénissons, parce que vous avez racheté le monde par votre sainte croix »
+- « Miserere nostri, Domine, miserere nostri ! Et fidelium animæ per misericordiam Dei requiescant in pace » (latin, dit à la fin de la station) — « Ayez pitié de nous, Seigneur, ayez pitié de nous ! Et que les âmes des fidèles reposent en paix par la miséricorde de Dieu »
+
+**Mode d'emploi :**
+
+- Heure : à la treizième station du chemin de la croix
+- Lieu : devant la treizième station (l'exercice se fait à l'église : le livret se clôt par une prière « avant de quitter l'église »)
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : comme chaque station, celle-ci s'ouvre par le verset « Adoramus te, Christe… » ; la source place le Stabat après le texte de méditation de la station, et la station se termine par « Miserere nostri, Domine, miserere nostri ! Et fidelium animæ per misericordiam Dei requiescant in pace »
+
+</div>
+
+
+
+## Le Chemin de la Croix (Paul Claudel, 1919)
+
+### Les trois chutes : « Sauvez-nous du premier péché… »
+*Source : Paul Claudel, « Le Chemin de la Croix » (Paris, L'Art catholique, 1919 ; bois gravés au canif par Jean Marchand), troisième, septième et neuvième stations, p. 10, 17 et 20 (numérisation Internet Archive « lechemindelacroi00sert », cataloguée par erreur sous le nom d'A.-G. Sertillanges, « Le chemin de la croix : prologue et pieux exercice » ; la page de titre porte « par Paul Claudel »). Usage : par les trois chutes de Jésus sous la croix, demander d'être préservé du péché commis par surprise, de la rechute consentie par lassitude et du désespoir.*
+
+> **Troisième station.**
+>
+> ... Ah, Seigneur ! par ces genoux sacrés, ces deux genoux qui vous ont fait faute à la fois,
+> Par le haut-le-cœur soudain et la chute à l'entrée de l'horrible Voie,
+> Par l'embûche qui a réussi, par la terre que vous avez apprise,
+>
+> Sauvez-nous du premier péché que l'on commet par surprise !
+>
+> **Septième station.**
+>
+> ... Sauvez-nous de la Seconde chute que l'on fait volontairement par ennui.
+>
+> **Neuvième station.**
+>
+> ... Sauvez-nous du Troisième péché qui est le désespoir !
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source (le livret ne donne que le texte poétique des quatorze stations, sans rubrique ni prière vocale)
+
+</div>
+
+
+### « Par votre humiliation, Seigneur… » — dixième station
+*Source : Paul Claudel, « Le Chemin de la Croix » (Paris, L'Art catholique, 1919 ; bois gravés au canif par Jean Marchand), dixième station, p. 22-23 (même numérisation Internet Archive, cataloguée sous le nom de Sertillanges). Usage : par l'humiliation du Christ dépouillé de ses vêtements, implorer sa pitié pour les vaincus et les faibles, pour ceux qu'on déchire (l'enfant opéré, le blessé), pour les humiliés, les mourants et les cœurs déchirés.*
+
+> ... Par votre humiliation, Seigneur, par votre honte,
+> Ayez pitié des vaincus, du faible que le fort surmonte.
+> Par l'horreur de ce dernier vêtement qu'on vous retire,
+> Ayez pitié de tout ceux qu'on déchire !
+> De l'enfant opéré trois fois que le médecin encourage,
+> Et de ce pauvre blessé dont on renouvelle les bandages,
+> De l'époux humilié, du fils près de sa mère qui meurt,
+> Et de ce terrible amour qu'il faut nous arracher du cœur !
+
+<div markdown="1" class="lang-annot">
+
+**Langue(s) détectée(s) :** français
+
+**Termes et traduction :**
+
+- non applicable — prière entièrement en français, sans nom divin ni formule étrangère à gloser
+
+**Mode d'emploi :**
+
+- Heure : non précisé dans la source
+- Lieu : non précisé dans la source
+- Fréquence / nombre de fois : non précisé dans la source
+- Rituel : non précisé dans la source
+
+</div>
+
+
+---

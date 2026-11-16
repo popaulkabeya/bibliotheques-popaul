@@ -1572,7 +1572,7 @@
           "label": "Texte nettoyé",
           "type": "md",
           "path": "Grimoire-du-Pape-Honorius/Grimoire-Honorius-Texte-Nettoye-FR.md",
-          "bytes": 61342
+          "bytes": 62039
         },
         {
           "label": "Fac-similé PDF — 140 pages",
@@ -1590,13 +1590,13 @@
             "Grimoire-du-Pape-Honorius/Livre-Audio/03 - Second Livre — Sanctum Regnum.m4a"
           ],
           "sizes": [
-            119171,
-            10648814,
-            11070148
+            114324,
+            10875294,
+            11355240
           ]
         }
       ],
-      "bytes": 28427443,
+      "bytes": 28934865,
       "addedAt": "2026-09-03"
     },
     {
@@ -2143,16 +2143,16 @@
           "label": "Texte intégral",
           "type": "md",
           "path": "Recueil-Prieres-et-Invocations/Recueil-Prieres-et-Invocations-FR.md",
-          "bytes": 508573
+          "bytes": 740688
         },
         {
           "label": "Version PDF",
           "type": "pdf",
           "path": "Recueil-Prieres-et-Invocations/Recueil-Prieres-et-Invocations-FR.pdf",
-          "bytes": 888197
+          "bytes": 2494845
         },
         {
-          "label": "Livre audio — 7 pistes",
+          "label": "Livre audio — 8 pistes",
           "type": "audio",
           "path": "Recueil-Prieres-et-Invocations/Livre-Audio",
           "tracks": [
@@ -2162,20 +2162,22 @@
             "Recueil-Prieres-et-Invocations/Livre-Audio/04 - 4. Prières de délivrance et d'exorcisme.m4a",
             "Recueil-Prieres-et-Invocations/Livre-Audio/05 - 5. Prières de prospérité et de faveur.m4a",
             "Recueil-Prieres-et-Invocations/Livre-Audio/06 - 6. Invocations angéliques et divines.m4a",
-            "Recueil-Prieres-et-Invocations/Livre-Audio/07 - 7. Bénédictions diverses.m4a"
+            "Recueil-Prieres-et-Invocations/Livre-Audio/07 - 7. Bénédictions diverses.m4a",
+            "Recueil-Prieres-et-Invocations/Livre-Audio/08 - 8. Prières de la Passion et du Chemin de croix.m4a"
           ],
           "sizes": [
-            27128534,
-            26797776,
-            12004185,
-            11858499,
-            13593924,
-            39478692,
-            27875111
+            44512571,
+            40177700,
+            20113315,
+            15646230,
+            13963340,
+            58440624,
+            36002372,
+            30422926
           ]
         }
       ],
-      "bytes": 160133491,
+      "bytes": 262514611,
       "addedAt": "2026-09-03"
     },
     {
@@ -2295,7 +2297,7 @@
           "label": "Texte intégral",
           "type": "md",
           "path": "Priere-du-Matin-Deblocage-Financier/Priere-du-Matin-Deblocage-Financier-FR.md",
-          "bytes": 20358
+          "bytes": 20359
         },
         {
           "label": "Version PDF",
@@ -2318,7 +2320,7 @@
           ],
           "sizes": [
             130171,
-            996170,
+            992511,
             1276850,
             1189550,
             956791,
@@ -2327,7 +2329,7 @@
           ]
         }
       ],
-      "bytes": 7283490,
+      "bytes": 7279832,
       "addedAt": "2026-09-03"
     },
     {
@@ -2736,7 +2738,7 @@
           "label": "Texte intégral",
           "type": "md",
           "path": "Jean-de-la-Croix-Oeuvres-FR.md",
-          "bytes": 1550627
+          "bytes": 1550673
         },
         {
           "label": "Version PDF — 444 pages",
@@ -2745,7 +2747,7 @@
           "bytes": 37331051
         }
       ],
-      "bytes": 38881678,
+      "bytes": 38881724,
       "addedAt": "2026-09-03"
     },
     {
@@ -3216,10 +3218,10 @@
           "label": "Full text",
           "type": "md",
           "path": "Arbatel-of-Magic-Turner-EN.md",
-          "bytes": 75598
+          "bytes": 75402
         }
       ],
-      "bytes": 75598,
+      "bytes": 75402,
       "addedAt": "2026-09-26"
     },
     {
@@ -3280,6 +3282,245 @@
       ],
       "addedAt": "2026-10-10",
       "bytes": 233337
+    },
+    {
+      "id": "stations-jerusalem",
+      "category": "pratique",
+      "order": 19,
+      "title": "Les Stations de Jérusalem",
+      "subtitle": "La Dévotion des prédestinés — éd. 1810",
+      "author": "Adrien Parvilliers SJ",
+      "era": "XVIIᵉ s. — éd. 1810",
+      "lang": "fr",
+      "glyph": "✠",
+      "tags": [
+        "parvilliers",
+        "passion",
+        "stations",
+        "jérusalem",
+        "chemin de croix",
+        "1810"
+      ],
+      "summary": "Missionnaire jésuite en Terre sainte, le P. Parvilliers fait refaire en esprit, depuis chez soi, les dix-huit stations que les pèlerins suivaient à Jérusalem, du Cénacle au mont des Oliviers : à chacune une méditation, un Pater, un Ave et un acte de contrition. Suivent des actes pour l'heure de la mort, des prières pour la communion et l'ordinaire de la messe. Dix de ses prières sont reprises dans le Recueil de Prières et Invocations.",
+      "volumes": [
+        {
+          "label": "Version PDF — 309 pages",
+          "type": "pdf",
+          "path": "Stations-de-Jerusalem-Parvilliers-FR.pdf",
+          "bytes": 23783955
+        }
+      ],
+      "bytes": 23783955,
+      "addedAt": "2026-11-10"
+    },
+    {
+      "id": "chemin-royal-croix",
+      "category": "pratique",
+      "order": 20,
+      "title": "Le Chemin royal de la croix",
+      "subtitle": "Traduit du latin — Paris, 1711",
+      "author": "Benoît van Haeften, gravures de Cornelis Galle",
+      "era": "1635 — trad. 1711",
+      "lang": "fr",
+      "glyph": "✝",
+      "tags": [
+        "haeften",
+        "croix",
+        "épreuves",
+        "patience",
+        "gravures",
+        "1711"
+      ],
+      "summary": "Traité spirituel en dialogues : Jésus y conduit l'âme, Staurophile, « celle qui aime la croix », d'étape en étape pour lui apprendre à porter ses peines au lieu de les fuir. Chaque chapitre s'ouvre sur une gravure de Cornelis Galle. Traduction française de 1711 ; six de ses prières sont reprises dans le Recueil.",
+      "volumes": [
+        {
+          "label": "Version PDF — 768 pages, avec gravures",
+          "type": "pdf",
+          "path": "Chemin-Royal-de-la-Croix-Haeften-FR.pdf",
+          "bytes": 39188604
+        }
+      ],
+      "bytes": 39188604,
+      "addedAt": "2026-11-10"
+    },
+    {
+      "id": "methode-chemin-croix-1830",
+      "category": "pratique",
+      "order": 21,
+      "title": "Méthode de faire le chemin de la croix",
+      "subtitle": "Québec, 1830",
+      "author": "Anonyme, d'après la Raccolta de 1818",
+      "era": "1830",
+      "lang": "fr",
+      "glyph": "✟",
+      "tags": [
+        "chemin de croix",
+        "québec",
+        "quatorze stations",
+        "1830"
+      ],
+      "summary": "Petit livret québécois approuvé par Mgr Plessis : la manière de faire le chemin de la croix, un court exercice des quatorze stations et l'oraison latine qui le conclut.",
+      "volumes": [
+        {
+          "label": "Version PDF — 20 pages",
+          "type": "pdf",
+          "path": "Methode-Chemin-de-la-Croix-1830-FR.pdf",
+          "bytes": 4990359
+        }
+      ],
+      "bytes": 4990359,
+      "addedAt": "2026-11-10"
+    },
+    {
+      "id": "stations-jeudi-saint-1843",
+      "category": "pratique",
+      "order": 22,
+      "title": "Stations du Jeudi-saint",
+      "subtitle": "Passion de Jésus-Christ — Montréal, 1843",
+      "author": "Anonyme",
+      "era": "1843",
+      "lang": "fr",
+      "glyph": "✞",
+      "tags": [
+        "jeudi saint",
+        "passion",
+        "cinq plaies",
+        "montréal",
+        "1843"
+      ],
+      "summary": "Livret montréalais pour les stations du Jeudi saint : une prière par épisode de la Passion, puis une « petite couronne » des cinq plaies de Jésus-Christ et une prière finale.",
+      "volumes": [
+        {
+          "label": "Version PDF — 22 pages",
+          "type": "pdf",
+          "path": "Stations-du-Jeudi-Saint-1843-FR.pdf",
+          "bytes": 2820675
+        }
+      ],
+      "bytes": 2820675,
+      "addedAt": "2026-11-10"
+    },
+    {
+      "id": "paraphrase-litanies-lemarchal",
+      "category": "pratique",
+      "order": 23,
+      "title": "Paraphrase des litanies de la sainte Vierge",
+      "subtitle": "Trois mois de Marie et six chemins de croix",
+      "author": "Abbé J.-B. Lemarchal",
+      "era": "1888",
+      "lang": "fr",
+      "glyph": "✿",
+      "tags": [
+        "marie",
+        "litanies de lorette",
+        "mois de marie",
+        "chemin de croix",
+        "purgatoire",
+        "1888"
+      ],
+      "summary": "Chaque invocation des litanies de Lorette devient la méditation d'un jour du mois de Marie, close par une prière et une résolution pratique. Le second tome se termine par six exercices du chemin de la croix, dont un pour les âmes du purgatoire. Dans ce scan, une page manque au tome 2 (entre les p. 209 et 210).",
+      "volumes": [
+        {
+          "label": "Tome 1 — 430 pages",
+          "type": "pdf",
+          "path": "Paraphrase-Litanies-Vierge-Lemarchal-T1-FR.pdf",
+          "bytes": 24359639
+        },
+        {
+          "label": "Tome 2 — 460 pages",
+          "type": "pdf",
+          "path": "Paraphrase-Litanies-Vierge-Lemarchal-T2-FR.pdf",
+          "bytes": 26095971
+        }
+      ],
+      "bytes": 50455610,
+      "addedAt": "2026-11-10"
+    },
+    {
+      "id": "nouveau-chemin-croix-routhier",
+      "category": "pratique",
+      "order": 24,
+      "title": "Nouveau chemin de la Croix",
+      "subtitle": "Méditations — Québec, 1891",
+      "author": "Sir Adolphe-Basile Routhier",
+      "era": "1891",
+      "lang": "fr",
+      "glyph": "✢",
+      "tags": [
+        "routhier",
+        "chemin de croix",
+        "méditations",
+        "québec",
+        "1891"
+      ],
+      "summary": "Méditations sur les quatorze stations par le juriste et poète québécois, auteur des paroles du « Ô Canada », avec les prières à dire avant et après chaque station et des actes de foi, d'espérance et de charité au pied de l'autel.",
+      "volumes": [
+        {
+          "label": "Version PDF — 68 pages",
+          "type": "pdf",
+          "path": "Nouveau-Chemin-de-la-Croix-Routhier-FR.pdf",
+          "bytes": 4165742
+        }
+      ],
+      "bytes": 4165742,
+      "addedAt": "2026-11-10"
+    },
+    {
+      "id": "exercice-chemin-croix-barbier",
+      "category": "pratique",
+      "order": 25,
+      "title": "L'exercice du chemin de la croix",
+      "subtitle": "Desclée, De Brouwer, 1912",
+      "author": "Abbé Emmanuel Barbier",
+      "era": "1912",
+      "lang": "fr",
+      "glyph": "✛",
+      "tags": [
+        "barbier",
+        "chemin de croix",
+        "stabat mater",
+        "1912"
+      ],
+      "summary": "Exercice bref et complet pour faire le chemin de la croix à l'église : actes d'ouverture devant le Saint-Sacrement, prière à chaque station, Stabat Mater en français et bénédiction finale. Numérisation de la Bibliothèque municipale de Lyon (licence CC BY-NC-ND).",
+      "volumes": [
+        {
+          "label": "Version PDF — 38 pages",
+          "type": "pdf",
+          "path": "Exercice-Chemin-de-la-Croix-Barbier-FR.pdf",
+          "bytes": 3300321
+        }
+      ],
+      "bytes": 3300321,
+      "addedAt": "2026-11-10"
+    },
+    {
+      "id": "chemin-croix-claudel",
+      "category": "pratique",
+      "order": 26,
+      "title": "Le Chemin de la Croix",
+      "subtitle": "Bois gravés de Jean Marchand — 1919",
+      "author": "Paul Claudel",
+      "era": "1911 — éd. 1919",
+      "lang": "fr",
+      "glyph": "✒",
+      "tags": [
+        "claudel",
+        "poésie",
+        "chemin de croix",
+        "gravures",
+        "1919"
+      ],
+      "summary": "Les quatorze stations en versets, par Paul Claudel (texte de 1911), dans l'édition illustrée de bois gravés par Jean Marchand. Internet Archive la catalogue par erreur sous le nom de Sertillanges. Domaine public en France depuis 2026, Claudel étant mort en 1955.",
+      "volumes": [
+        {
+          "label": "Version PDF — 44 pages",
+          "type": "pdf",
+          "path": "Chemin-de-la-Croix-Claudel-FR.pdf",
+          "bytes": 3097311
+        }
+      ],
+      "bytes": 3097311,
+      "addedAt": "2026-11-10"
     },
     {
       "id": "bohme-trois-principes",
@@ -3349,6 +3590,6 @@
       "bytes": 627074
     }
   ],
-  "totalBytes": 4247556564,
-  "generatedAt": "2026-10-30"
+  "totalBytes": 4488054613,
+  "generatedAt": "2026-11-10"
 }

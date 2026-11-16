@@ -5,13 +5,21 @@
  * Usage : node scripts/serve.mjs [port]
  */
 import { createServer } from 'node:http';
-import { createReadStream, statSync } from 'node:fs';
+import { createServer as createHttpsServer } from 'node:https';
+import { createReadStream, statSync, readFileSync, existsSync } from 'node:fs';
+import { open } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
 import { join, resolve, extname, dirname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { networkInterfaces } from 'node:os';
+import { networkInterfaces, homedir, hostname } from 'node:os';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PORT = Number(process.argv[2] || process.env.PORT || 8420);
+// HTTPS pour les tablettes : Safari n'active le hors-ligne qu'en connexion sécurisée.
+// Certificats créés par scripts/certificat-ipad.sh, hors du dépôt et hors d'iCloud.
+const HTTPS_PORT = Number(process.argv[3] || process.env.HTTPS_PORT || 8443);
+const TLS = process.env.BIBLIO_TLS_DIR
+  || join(homedir(), 'Library', 'Application Support', 'Bibliotheque-Spirituelle', 'tls');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
@@ -28,10 +36,66 @@ const MIME = {
 const send = (res, code, body, type = 'text/plain; charset=utf-8') =>
   res.writeHead(code, { 'Content-Type': type }).end(body);
 
-const server = createServer((req, res) => {
+// Le projet vit dans Documents, synchronisé par iCloud Drive : quand le disque se remplit,
+// macOS ne garde qu'une coquille vide des fichiers (« dataless »). Lancé par launchd, ce
+// serveur n'a pas le droit de les rapatrier en les lisant : la lecture échoue avec EDEADLK
+// (errno 11). On demande alors le rapatriement à iCloud et on attend qu'il aboutisse.
+const EDEADLK = 11;
+const estEnIcloud = (e) => e?.code === 'EDEADLK' || Math.abs(e?.errno ?? 0) === EDEADLK;
+const RAPATRIEMENT_MS = 180_000;               // un gros PDF peut demander plusieurs minutes
+const rapatriements = new Map();               // fichier → promesse, pour ne demander qu'une fois
+
+async function lisible(file) {
+  const fh = await open(file, 'r');
+  try { await fh.read(Buffer.alloc(1), 0, 1, 0); } finally { await fh.close(); }
+}
+
+function rapatrier(file) {
+  if (rapatriements.has(file)) return rapatriements.get(file);
+  const attente = (async () => {
+    execFile('/usr/bin/brctl', ['download', file], () => {});
+    const fin = Date.now() + RAPATRIEMENT_MS;
+    while (Date.now() < fin) {
+      await new Promise((r) => setTimeout(r, 400));
+      try { await lisible(file); return true; } catch (e) { if (!estEnIcloud(e)) throw e; }
+    }
+    return false;
+  })().finally(() => rapatriements.delete(file));
+  rapatriements.set(file, attente);
+  return attente;
+}
+
+/** Vrai quand le fichier est lisible sur le disque, après rapatriement depuis iCloud si besoin. */
+async function surLeDisque(file) {
+  try { await lisible(file); return true; } catch (e) { if (!estEnIcloud(e)) throw e; }
+  return rapatrier(file);
+}
+
+// Une erreur de lecture en cours de transfert coupe la connexion au lieu d'arrêter le serveur.
+const diffuser = (stream, res) => stream.on('error', () => res.destroy()).pipe(res);
+
+const traiter = (req, res) => {
+  servir(req, res).catch((e) => {
+    console.error(`Erreur sur ${req.url} :`, e?.message || e);
+    if (!res.headersSent) send(res, 500, 'Erreur serveur'); else res.destroy();
+  });
+};
+const server = createServer(traiter);
+
+async function servir(req, res) {
   let pathname;
   try { pathname = decodeURIComponent(new URL(req.url, 'http://x').pathname); }
   catch { return send(res, 400, 'Requête invalide'); }
+
+  // Certificat de l'autorité locale (partie publique seulement), à ouvrir dans Safari sur l'iPad.
+  if (pathname === '/certificat' || pathname === '/certificat.crt') {
+    const ca = join(TLS, 'ca.crt');
+    if (!existsSync(ca)) return send(res, 404, 'Certificat absent : lancez scripts/certificat-ipad.sh');
+    return res.writeHead(200, {
+      'Content-Type': 'application/x-x509-ca-cert',
+      'Content-Disposition': 'attachment; filename="Bibliotheque-Spirituelle.crt"',
+    }).end(readFileSync(ca));
+  }
 
   // La coquille vit dans /app/ : on redirige la racine pour que les chemins
   // relatifs (src/…, vendor/…, ../Zohar-…) se résolvent correctement.
@@ -77,6 +141,11 @@ const server = createServer((req, res) => {
     return res.writeHead(304, { ETag: etag, 'Cache-Control': 'no-cache' }).end();
   }
 
+  if (req.method !== 'HEAD' && !(await surLeDisque(file))) {
+    res.writeHead(503, { 'Content-Type': 'text/plain; charset=utf-8', 'Retry-After': '30' });
+    return res.end('Fichier en cours de rapatriement depuis iCloud, réessayez dans un instant.');
+  }
+
   const range = req.headers.range;
   if (range) {
     const m = /bytes=(\d*)-(\d*)/.exec(range);
@@ -92,14 +161,14 @@ const server = createServer((req, res) => {
       res.writeHead(206, { ...headers,
         'Content-Range': `bytes ${start}-${end}/${stat.size}`,
         'Content-Length': end - start + 1 });
-      return createReadStream(file, { start, end }).pipe(res);
+      return diffuser(createReadStream(file, { start, end }), res);
     }
   }
 
   res.writeHead(200, { ...headers, 'Content-Length': stat.size });
   if (req.method === 'HEAD') return res.end();
-  createReadStream(file).pipe(res);
-});
+  diffuser(createReadStream(file), res);
+}
 
 const lanIP = () => Object.values(networkInterfaces()).flat()
   .find((i) => i && i.family === 'IPv4' && !i.internal)?.address;
@@ -120,3 +189,17 @@ server.on('error', (e) => {
   }
   throw e;
 });
+
+// HTTPS facultatif : sans certificats, ou port déjà pris par une autre instance, le HTTP suffit.
+if (existsSync(join(TLS, 'serveur.key')) && existsSync(join(TLS, 'serveur.crt'))) {
+  const securise = createHttpsServer({
+    key: readFileSync(join(TLS, 'serveur.key')),
+    cert: readFileSync(join(TLS, 'serveur.crt')),
+  }, traiter);
+  securise.on('error', (e) => console.error(`  HTTPS indisponible sur le port ${HTTPS_PORT} : ${e.code || e.message}`));
+  securise.listen(HTTPS_PORT, () => {
+    const hote = hostname().toLowerCase().replace(/(\.local)?$/, '.local');
+    console.log(`     iPad / tablette, hors-ligne possible : https://${hote}:${HTTPS_PORT}/`);
+    console.log(`     Certificat à installer d'abord : http://${lanIP() || hote}:${PORT}/certificat\n`);
+  });
+}

@@ -67,7 +67,7 @@
 >
 > Toi qui ouvres et nul ne ferme,  
 > toi qui fermes et nul n'ouvre :  
-> ouvre-moi le jour, et garde-en le seuil.
+> ouvre-moi le jour, et gardes-en le seuil.
 
 *Composée pour ce fascicule, d'après Psaume 24 et Apocalypse 3, 7.*
 
