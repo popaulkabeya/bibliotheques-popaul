@@ -131,6 +131,7 @@ button,input,select{font:inherit; color:inherit}
 .sw-warn{margin:0 0 11px; font-size:11px; line-height:1.5; color:var(--warn);
   border:1px solid rgba(193,120,95,.34); background:rgba(193,120,95,.09);
   border-radius:8px; padding:7px 9px}
+.sw-warn a{display:block; margin-top:5px; color:var(--gold); font-weight:600; text-decoration:underline}
 
 /* ── reprendre la lecture ── */
 .continue-item{display:flex; gap:10px; align-items:center; padding:8px 6px; border-radius:8px; cursor:pointer;

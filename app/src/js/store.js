@@ -197,6 +197,24 @@ export function bookUrls(book) {
 
 export const cacheSupported = () => 'caches' in self;
 
+/**
+ * En HTTP sur le réseau local, Safari et Chrome réservent le cache des livres aux adresses
+ * sécurisées. scripts/serve.mjs renvoie /securise vers son adresse HTTPS au nom fixe du Mac
+ * (jamais l'IP, que le routeur change) : renvoie ce passage, ou null quand il n'a pas lieu d'être.
+ */
+export function adresseSecurisee() {
+  const { protocol, hostname, origin } = location;
+  if (protocol !== 'http:' || ['localhost', '127.0.0.1', '[::1]'].includes(hostname)) return null;
+  return `${origin}/securise`;
+}
+
+/** Message à afficher quand le cache manque : il dit quoi faire, pas seulement ce qui manque. */
+export function raisonSansCache() {
+  return adresseSecurisee()
+    ? "cette adresse n'est pas sécurisée. Menu ☰ → Hors-ligne : installez le certificat, puis ouvrez l'adresse sécurisée"
+    : 'ce navigateur ne permet pas de garder les livres sur l\'appareil';
+}
+
 /** Un livre est-il entièrement disponible hors-ligne ? */
 export async function isCached(book) {
   if (!cacheSupported()) return false;
@@ -210,7 +228,7 @@ export async function isCached(book) {
  * @param {(done:number,total:number)=>void} [onProgress]
  */
 export async function cacheBook(book, onProgress) {
-  if (!cacheSupported()) throw new Error('Cache indisponible');
+  if (!cacheSupported()) throw new Error(raisonSansCache());
   const cache = await caches.open(BOOK_CACHE);
   const urls = bookUrls(book);
   let done = 0;

@@ -9,9 +9,10 @@ import { createServer as createHttpsServer } from 'node:https';
 import { createReadStream, statSync, readFileSync, existsSync } from 'node:fs';
 import { open } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
+import { X509Certificate } from 'node:crypto';
 import { join, resolve, extname, dirname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { networkInterfaces, homedir, hostname } from 'node:os';
+import { networkInterfaces, homedir } from 'node:os';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PORT = Number(process.argv[2] || process.env.PORT || 8420);
@@ -20,6 +21,10 @@ const PORT = Number(process.argv[2] || process.env.PORT || 8420);
 const HTTPS_PORT = Number(process.argv[3] || process.env.HTTPS_PORT || 8443);
 const TLS = process.env.BIBLIO_TLS_DIR
   || join(homedir(), 'Library', 'Application Support', 'Bibliotheque-Spirituelle', 'tls');
+// Nom Bonjour du Mac inscrit dans le certificat (« popaul-macbook-pro.local »). Le routeur change
+// l'IP du Mac de temps en temps ; or l'iPad range ses livres téléchargés sous l'adresse exacte
+// utilisée. Le passage en HTTPS (/securise) mène donc toujours à ce nom, jamais à l'IP.
+let nomSecurise = null;
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
@@ -95,6 +100,10 @@ async function servir(req, res) {
       'Content-Type': 'application/x-x509-ca-cert',
       'Content-Disposition': 'attachment; filename="Bibliotheque-Spirituelle.crt"',
     }).end(readFileSync(ca));
+  }
+  if (pathname === '/securise') {
+    if (!nomSecurise) return send(res, 404, 'HTTPS non configuré : lancez scripts/certificat-ipad.sh');
+    return res.writeHead(302, { Location: `https://${nomSecurise}:${HTTPS_PORT}/app/` }).end();
   }
 
   // La coquille vit dans /app/ : on redirige la racine pour que les chemins
@@ -192,14 +201,13 @@ server.on('error', (e) => {
 
 // HTTPS facultatif : sans certificats, ou port déjà pris par une autre instance, le HTTP suffit.
 if (existsSync(join(TLS, 'serveur.key')) && existsSync(join(TLS, 'serveur.crt'))) {
-  const securise = createHttpsServer({
-    key: readFileSync(join(TLS, 'serveur.key')),
-    cert: readFileSync(join(TLS, 'serveur.crt')),
-  }, traiter);
+  const cert = readFileSync(join(TLS, 'serveur.crt'));
+  nomSecurise = new X509Certificate(cert).subjectAltName?.match(/DNS:([^,\s]+)/)?.[1] ?? null;
+  const securise = createHttpsServer({ key: readFileSync(join(TLS, 'serveur.key')), cert }, traiter);
   securise.on('error', (e) => console.error(`  HTTPS indisponible sur le port ${HTTPS_PORT} : ${e.code || e.message}`));
   securise.listen(HTTPS_PORT, () => {
-    const hote = hostname().toLowerCase().replace(/(\.local)?$/, '.local');
-    console.log(`     iPad / tablette, hors-ligne possible : https://${hote}:${HTTPS_PORT}/`);
-    console.log(`     Certificat à installer d'abord : http://${lanIP() || hote}:${PORT}/certificat\n`);
+    const ip = lanIP();
+    console.log(`     iPad / tablette, hors-ligne possible : https://${nomSecurise || ip}:${HTTPS_PORT}/`);
+    console.log(`     Certificat à installer d'abord : http://${ip || nomSecurise}:${PORT}/certificat\n`);
   });
 }

@@ -27,12 +27,29 @@ async function majPersistance(nbLivres) {
   }
 }
 
+/**
+ * En HTTP sur le réseau local, le téléchargement est impossible : plutôt qu'un avertissement
+ * vague, on donne les deux gestes qui le rendent possible (certificat, puis adresse sécurisée).
+ */
+function majAdresse() {
+  const el = $('swWarn');
+  const sure = store.adresseSecurisee();
+  if (!el || !sure || store.cacheSupported()) return;
+  el.removeAttribute('data-i18n');          // sinon le texte générique reviendrait au changement de langue
+  const lien = (href, cle) => Object.assign(document.createElement('a'), { href, textContent: t(cle) });
+  el.replaceChildren(t('storage.httpsWarn'),
+    lien(`${location.origin}/certificat`, 'storage.httpsCert'),
+    lien(sure, 'storage.httpsOpen'));
+  el.hidden = false;
+}
+
 /* ═══════════════ Stockage hors-ligne ═══════════════ */
 
 export async function updateStorage() {
   const u = await store.usage();
   const n = lib.state.cached.size;
   majPersistance(n);
+  majAdresse();
   const bytes = lib.state.catalog.books.filter((b) => lib.state.cached.has(b.id))
     .reduce((s, b) => s + (b.bytes || 0), 0);
   $('gaugeFill').style.width = Math.min(100, (u?.ratio || 0) * 100).toFixed(1) + '%';
@@ -46,6 +63,8 @@ export async function cacheEverything() {
   const btn = $('cacheAllBtn');
   const books = lib.state.catalog.books.filter((b) => !lib.state.cached.has(b.id));
   if (!books.length) return signaler('Toute la bibliothèque est déjà sur cet appareil.');
+  // Inutile de proposer 4 Go de téléchargement qui échouera au premier livre.
+  if (!store.cacheSupported()) return signaler('Téléchargement impossible : ' + store.raisonSansCache() + '.');
   const poids = store.formatBytes(books.reduce((s, b) => s + (b.bytes || 0), 0));
   const ok = await demander({
     titre: `Télécharger ${books.length} ouvrage${books.length > 1 ? 's' : ''} ?`,

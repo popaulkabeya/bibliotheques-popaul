@@ -3,7 +3,7 @@
  * Deux caches distincts : « shell » (versionné, purgé à chaque mise à jour)
  * et « livres-v1 » (piloté par l'utilisateur, jamais purgé automatiquement).
  */
-const SHELL = 'shell-v87';
+const SHELL = 'shell-v89';
 const BOOKS = 'livres-v1';
 
 const SHELL_FILES = [
