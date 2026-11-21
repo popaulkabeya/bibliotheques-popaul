@@ -4,7 +4,7 @@
  */
 import { recent, allAlarms, faitesDuJour, marquerFaite, retirerFaite, allProgrammes, jourClef as jourCle } from './store.js';
 import { seancesCommeItems } from './pratique.js';
-import { suggestionsSemaine } from './programmes.js';
+import { suggestionsSemaine, migrerProgrammes } from './programmes.js';
 import { escapeHtml, url } from './reader.js';
 import { state, catOf, bookOf } from './library.js';
 import { resumer } from './progress.js';
@@ -55,6 +55,7 @@ export async function agendaDuJour(maintenant = new Date()) {
 
   // Les séances de programme du jour rejoignent les rappels : un seul agenda,
   // que la prière vienne d'un rappel régulier ou d'un programme sur une période.
+  await migrerProgrammes();   // un programme dont le livret a gagné des séances se met à niveau ici
   const seances = seancesCommeItems(await allProgrammes(), iso);
 
   return [...alarmes, ...seances]

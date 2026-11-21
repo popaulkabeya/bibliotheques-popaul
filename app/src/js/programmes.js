@@ -180,6 +180,33 @@ export function modeleDepuisLivret(bookId, debut) {
   };
 }
 
+/**
+ * Met à niveau les programmes déjà enregistrés quand le livret source a gagné des séances
+ * (par exemple les prières des deux heures ajoutées après coup). Idempotent : ne touche qu'un
+ * programme dont le modèle actuel produit *plus* de séances que celui stocké. Un programme
+ * jamais commencé (aucune séance cochée) dont le début est passé est réaligné pour partir
+ * aujourd'hui, afin que son premier jour tombe bien le jour où l'on reprend.
+ */
+export async function migrerProgrammes() {
+  let change = false;
+  for (const p of await allProgrammes()) {
+    const bookId = (p.seances || []).find((s) => s.bookId)?.bookId;
+    if (!bookId || !bookOf(bookId)) continue;        // séances manuelles, ou données pas prêtes
+    const actuel = modeleDepuisLivret(bookId, p.debut);
+    if (!actuel || actuel.seances.length <= (p.seances || []).length) continue;  // déjà à jour
+    const vierge = !Object.values(p.faits || {}).some((a) => a && a.length);
+    const debut = vierge && p.debut < aujourdhui() ? aujourdhui() : p.debut;
+    const neuf = modeleDepuisLivret(bookId, debut);
+    if (!neuf) continue;
+    p.seances = neuf.seances;
+    p.debut = neuf.debut;
+    p.fin = neuf.fin;
+    await saveProgramme(p);
+    change = true;
+  }
+  return change;
+}
+
 /** Livrets qui se prêtent à un modèle : ceux dont les sections sont des jours. */
 const livretsModeles = () =>
   livresIndexes().filter((b) => prieresDe(b.id).some((x) => RE_JOUR.test(x.category || '')));
@@ -318,6 +345,7 @@ function formulaireHtml({ titre = '', intention = '', debut = aujourdhui(), fin 
 }
 
 export async function renderProgrammes(id) {
+  await migrerProgrammes();   // met à niveau les programmes dont le livret a gagné des séances
   if (id) {
     // La route ne porte que l'id (voir app.js) ; le segment « modifier » se lit dans le hash.
     const troisieme = location.hash.slice(2).split('/')[2];
