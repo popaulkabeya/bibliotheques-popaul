@@ -99,6 +99,11 @@ const RE_JOUR = /^(?:\d+\.\s*)?(?:\S+\s+)?(Jour|Nuit|Soir)\b/i;
 const RE_PRIERE = /^Pri[èe]re\b/i;
 /** Ce qui se dit plutôt que ne se lit : à exclure des passages de la journée. */
 const RE_A_DIRE = /^(Pri[èe]re|Décret|Déclaration|Verset)\b/i;
+/** Une prière brève répétée à heures fixes : elle devient plusieurs séances dans la journée. */
+const RE_DEUX_HEURES = /deux\s+heures/i;
+const HEURES_DEUX = ['08:00', '10:00', '14:00', '16:00', '18:00', '20:00'];
+/** Sections « jour » factices (formes ou variantes) à écarter du calendrier des jours. */
+const RE_PAS_UN_JOUR = /intensit/i;
 
 /** L'heure se lit dans l'intitulé ; à défaut, un livret de nuits se prie le soir. */
 const heureDe = (t, defaut) => /matin/i.test(t) ? '06:00'
@@ -116,7 +121,8 @@ export function modeleDepuisLivret(bookId, debut) {
 
   const parJour = new Map();
   for (const x of prieres) {
-    if (!RE_JOUR.test(x.category || '')) continue;
+    const cat = x.category || '';
+    if (!RE_JOUR.test(cat) || RE_PAS_UN_JOUR.test(cat)) continue;
     parJour.set(x.category, [...(parJour.get(x.category) || []), x]);
   }
   const jours = [...parJour.entries()];
@@ -129,7 +135,20 @@ export function modeleDepuisLivret(bookId, debut) {
     const passage = entrees.filter((e) => !RE_A_DIRE.test(e.title)).slice(0, 2)
       .map((e) => e.title).join(' · ');
     const prises = new Set();
-    for (const e of entrees.filter((e) => RE_PRIERE.test(e.title))) {
+    for (const e of entrees.filter((e) => RE_PRIERE.test(e.title) || RE_DEUX_HEURES.test(e.title))) {
+      // Prière brève répétée toutes les deux heures : une séance par créneau.
+      if (RE_DEUX_HEURES.test(e.title)) {
+        for (const h of HEURES_DEUX) {
+          if (prises.has(h)) continue;
+          prises.add(h);
+          seances.push({
+            id: `s${i + 1}-${h.replace(':', '')}`, jour: i + 1, heure: h,
+            intitule: 'Prière des deux heures', bookId, volume: e.volume ?? 0,
+            h3: e.h3Index, passage, intention: theme,
+          });
+        }
+        continue;
+      }
       let h = heureDe(e.title, nuit ? '21:00' : '06:00');
       while (prises.has(h)) {   // même heure déjà prise : on décale d'un quart d'heure
         const [hh, mm] = h.split(':').map(Number);
