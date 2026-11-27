@@ -2431,14 +2431,14 @@
           "bytes": 25701
         },
         {
-          "label": "Fascicule PDF — 21 pages",
+          "label": "Fascicule PDF — 17 pages",
           "type": "pdf",
           "path": "Trois-Jours-contre-les-Attaques-au-Travail/Trois-Jours-contre-les-Attaques-au-Travail-FR.pdf",
-          "bytes": 389791
+          "bytes": 388425
         }
       ],
       "addedAt": "2026-11-26",
-      "bytes": 415492
+      "bytes": 414126
     },
     {
       "id": "sept-nuits-famille",
@@ -3629,6 +3629,6 @@
       "bytes": 627074
     }
   ],
-  "totalBytes": 4482659367,
+  "totalBytes": 4482658001,
   "generatedAt": "2026-11-27"
 }

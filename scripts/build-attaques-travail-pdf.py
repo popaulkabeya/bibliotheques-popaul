@@ -121,38 +121,38 @@ def sommaire_html(numbers=None):
 
 
 CSS = """
-@page { size: A5; margin: 16mm 15mm 18mm; }
+@page { size: A4; margin: 24mm 28mm 24mm; }
 @page:first { margin: 0; }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { font-family:'EB Garamond',Georgia,serif; background:#f8f2e3; color:#2b2619; font-size:11.5pt; line-height:1.52; margin:0; padding:0; }
+body { font-family:'EB Garamond',Georgia,serif; background:#f8f2e3; color:#2b2619; font-size:12.5pt; line-height:1.55; margin:0; padding:0; }
 
 /* Couverture — pleine page, sans débordement */
-.cover { position:relative; height:210mm; overflow:hidden; page-break-after:always; break-after:page;
-  background:#17233c; color:#f4eedf; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:24mm; }
-.cover:before { content:''; position:absolute; inset:10mm; border:1.5px solid #c3a95f; }
-.cover:after { content:''; position:absolute; inset:12mm; border:.5px solid #c3a95f; }
-.cover .glyph { font-size:30pt; color:#c9ad63; margin-bottom:10mm; }
-.cover h1 { font:600 26pt/1.25 'Playfair Display',serif; letter-spacing:.03em; color:#f2e7c9; text-transform:uppercase; max-width:130mm; margin:0; }
-.cover .rule { width:30mm; height:1px; background:#c3a95f; margin:9mm auto; }
-.cover p { font:italic 13.5pt/1.5 'EB Garamond',serif; color:#e6dcc3; margin:1.5mm 0; }
+.cover { position:relative; height:297mm; overflow:hidden; page-break-after:always; break-after:page;
+  background:#17233c; color:#f4eedf; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:32mm; }
+.cover:before { content:''; position:absolute; inset:14mm; border:1.5px solid #c3a95f; }
+.cover:after { content:''; position:absolute; inset:16mm; border:.5px solid #c3a95f; }
+.cover .glyph { font-size:34pt; color:#c9ad63; margin-bottom:12mm; }
+.cover h1 { font:600 31pt/1.22 'Playfair Display',serif; letter-spacing:.03em; color:#f2e7c9; text-transform:uppercase; max-width:150mm; margin:0; }
+.cover .rule { width:36mm; height:1px; background:#c3a95f; margin:11mm auto; }
+.cover p { font:italic 15pt/1.5 'EB Garamond',serif; color:#e6dcc3; margin:2mm 0; }
 
 /* Sommaire */
 .sommaire { page-break-after:always; break-after:page; padding-top:6mm; }
-.sommaire-h { font:600 22pt/1.2 'Playfair Display',serif; text-align:center; color:#17233c; margin:0 0 2mm; text-transform:uppercase; letter-spacing:.06em; }
+.sommaire-h { font:600 26pt/1.2 'Playfair Display',serif; text-align:center; color:#17233c; margin:0 0 2mm; text-transform:uppercase; letter-spacing:.06em; }
 .toc-rule { width:26mm; height:1px; background:#c3a95f; margin:0 auto 10mm; }
 ol.toc { list-style:none; margin:0; padding:0 2mm; }
-ol.toc li { display:flex; align-items:baseline; margin:0 0 5.5mm; font-size:12pt; color:#2a2620; }
+ol.toc li { display:flex; align-items:baseline; margin:0 0 6.5mm; font-size:13pt; color:#2a2620; }
 .toc-label { font-weight:500; }
 .toc-dots { flex:1 1 auto; margin:0 2mm; border-bottom:.6pt dotted #b9a876; transform:translateY(-2px); }
 .toc-num { font-variant-numeric:tabular-nums; color:#5a5340; }
 
 main { padding:0 1mm; }
-main h1 { font:600 20pt/1.28 'Playfair Display',serif; text-align:center; color:#17233c; margin:0 0 1mm; padding-top:3mm; page-break-before:always; }
+main h1 { font:600 23pt/1.26 'Playfair Display',serif; text-align:center; color:#17233c; margin:0 0 1mm; padding-top:3mm; page-break-before:always; }
 main h1:first-of-type { page-break-before:avoid; }
-main h1::after { content:"\\2756"; display:block; text-align:center; color:#c3a95f; font-size:12pt; font-weight:400; margin:3mm auto 6mm; }
-main h2 { font:600 16pt/1.3 'Playfair Display',serif; color:#243149; margin:8mm 0 3mm; page-break-after:avoid; }
-main h3 { font:600 12.5pt/1.32 'Playfair Display',serif; color:#2a3a57; margin:6mm 0 1.5mm; page-break-after:avoid; }
+main h1::after { content:"\\2756"; display:block; text-align:center; color:#c3a95f; font-size:13pt; font-weight:400; margin:3mm auto 7mm; }
+main h2 { font:600 17.5pt/1.3 'Playfair Display',serif; color:#243149; margin:9mm 0 3mm; page-break-after:avoid; }
+main h3 { font:600 13.5pt/1.32 'Playfair Display',serif; color:#2a3a57; margin:7mm 0 1.5mm; page-break-after:avoid; }
 p { margin:0 0 3mm; orphans:3; widows:3; text-align:justify; }
 strong { font-weight:600; color:#1f2a44; }
 blockquote { margin:3mm 1mm 4mm; padding:2.5mm 4mm 2.5mm 5mm; border-left:2pt solid #c3a95f; background:#fdf9ef; color:#332d1f; orphans:3; widows:3; }
@@ -251,7 +251,7 @@ def fallback_pdf(output):
     from bs4 import BeautifulSoup, NavigableString, Tag
     from reportlab.lib import colors
     from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
-    from reportlab.lib.pagesizes import A5
+    from reportlab.lib.pagesizes import A4
     from reportlab.lib.units import mm
     from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
     from reportlab.pdfbase import pdfmetrics
@@ -271,39 +271,39 @@ def fallback_pdf(output):
 
     class Doc(BaseDocTemplate):
         def __init__(self, filename):
-            super().__init__(filename, pagesize=A5, leftMargin=17*mm, rightMargin=16*mm,
-                             topMargin=17*mm, bottomMargin=18*mm, title=TITLE)
-            frame = Frame(self.leftMargin, self.bottomMargin, A5[0]-33*mm, A5[1]-35*mm, id="body")
+            super().__init__(filename, pagesize=A4, leftMargin=28*mm, rightMargin=28*mm,
+                             topMargin=24*mm, bottomMargin=24*mm, title=TITLE)
+            frame = Frame(self.leftMargin, self.bottomMargin, A4[0]-56*mm, A4[1]-48*mm, id="body")
             self.addPageTemplates([PageTemplate(id="all", frames=frame, onPage=self.paint)])
         def paint(self, canvas, doc):
             if doc.page == 1:
-                canvas.saveState(); canvas.setFillColor(colors.HexColor("#182238")); canvas.rect(0,0,*A5,fill=1,stroke=0)
-                canvas.setStrokeColor(colors.HexColor("#bda66d")); canvas.rect(12*mm,12*mm,A5[0]-24*mm,A5[1]-24*mm,fill=0,stroke=1)
-                canvas.setFillColor(colors.HexColor("#f2e8cb")); canvas.setFont("Georgia-Bold",19)
+                canvas.saveState(); canvas.setFillColor(colors.HexColor("#182238")); canvas.rect(0,0,*A4,fill=1,stroke=0)
+                canvas.setStrokeColor(colors.HexColor("#bda66d")); canvas.rect(16*mm,16*mm,A4[0]-32*mm,A4[1]-32*mm,fill=0,stroke=1)
+                canvas.setFillColor(colors.HexColor("#f2e8cb")); canvas.setFont("Georgia-Bold",26)
                 rows, row = [], ""
                 for word in TITLE.upper().split():
                     test = (row+" "+word).strip()
-                    if pdfmetrics.stringWidth(test,"Georgia-Bold",19) > A5[0]-44*mm: rows.append(row); row = word
+                    if pdfmetrics.stringWidth(test,"Georgia-Bold",26) > A4[0]-64*mm: rows.append(row); row = word
                     else: row = test
                 if row: rows.append(row)
-                y = A5[1]*.60 + len(rows)*12
-                for line in rows: canvas.drawCentredString(A5[0]/2,y,line); y -= 24
-                canvas.setStrokeColor(colors.HexColor("#bda66d")); canvas.line(A5[0]/2-17*mm,y-6,A5[0]/2+17*mm,y-6)
-                canvas.setFillColor(colors.HexColor("#e5dcc6")); canvas.setFont("Georgia-Italic",12)
-                for sub in (SUB1, SUB2): y -= 24; canvas.drawCentredString(A5[0]/2,y,sub)
+                y = A4[1]*.60 + len(rows)*16
+                for line in rows: canvas.drawCentredString(A4[0]/2,y,line); y -= 32
+                canvas.setStrokeColor(colors.HexColor("#bda66d")); canvas.line(A4[0]/2-22*mm,y-8,A4[0]/2+22*mm,y-8)
+                canvas.setFillColor(colors.HexColor("#e5dcc6")); canvas.setFont("Georgia-Italic",14)
+                for sub in (SUB1, SUB2): y -= 30; canvas.drawCentredString(A4[0]/2,y,sub)
                 canvas.restoreState()
             else:
                 canvas.saveState(); canvas.setFont("Georgia",8); canvas.setFillColor(colors.HexColor("#776f60"))
-                canvas.drawCentredString(A5[0]/2,9*mm,f"— {doc.page-1} —"); canvas.restoreState()
+                canvas.drawCentredString(A4[0]/2,12*mm,f"— {doc.page-1} —"); canvas.restoreState()
 
     styles = getSampleStyleSheet()
-    body = ParagraphStyle("Book", parent=styles["BodyText"], fontName="Georgia", fontSize=9.6,
-                          leading=13.6, alignment=TA_JUSTIFY, spaceAfter=5, textColor=colors.HexColor("#28251f"))
-    quote = ParagraphStyle("Quote", parent=body, leftIndent=8, textColor=colors.HexColor("#3a3528"))
+    body = ParagraphStyle("Book", parent=styles["BodyText"], fontName="Georgia", fontSize=11.5,
+                          leading=16, alignment=TA_JUSTIFY, spaceAfter=6, textColor=colors.HexColor("#28251f"))
+    quote = ParagraphStyle("Quote", parent=body, leftIndent=12, textColor=colors.HexColor("#3a3528"))
     headings = [ParagraphStyle(f"H{i}", parent=body, fontName="Georgia-Bold", fontSize=s,
                                leading=s*1.23, alignment=TA_CENTER if i==1 else TA_LEFT,
-                               spaceBefore=13 if i<3 else 8, spaceAfter=7, keepWithNext=True)
-                for i, s in ((1,18),(2,15),(3,11.5))]
+                               spaceBefore=15 if i<3 else 9, spaceAfter=8, keepWithNext=True)
+                for i, s in ((1,22),(2,17),(3,13))]
     story = [Spacer(1,1), PageBreak()]
 
     def markup(node):
