@@ -1,9 +1,5 @@
 # Trois Jours contre les Attaques au Travail
 
-*Office de trois jours — matin, midi et soir — pour l'homme attaqué dans son métier : se mettre sous garde et voir clair, faire taire les accusateurs et renverser le conseil qui nuit, trouver grâce devant les chefs, recevoir l'élévation et sceller. Il reprend, resserrée en trois jours, la marche de l'office des sept jours : le premier couvre et éclaire, le deuxième fait taire et renverse, le troisième incline, élève et scelle. Chaque jour porte une prière et un psaume du matin, un décret à dire à la porte, un verset à porter au long des heures, une halte de midi et une prière du soir. On prie contre le conseil, contre la langue et contre le piège — jamais contre la vie de celui qui les tient.*
-
----
-
 # 1. Jour premier — Se mettre sous garde et voir clair
 
 ### Prière du matin — sous la garde et dans la lumière
