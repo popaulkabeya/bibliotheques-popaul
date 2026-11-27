@@ -2428,17 +2428,17 @@
           "label": "Texte intégral",
           "type": "md",
           "path": "Trois-Jours-contre-les-Attaques-au-Travail/Trois-Jours-contre-les-Attaques-au-Travail-FR.md",
-          "bytes": 28909
+          "bytes": 25701
         },
         {
-          "label": "Fascicule PDF — 25 pages",
+          "label": "Fascicule PDF — 21 pages",
           "type": "pdf",
           "path": "Trois-Jours-contre-les-Attaques-au-Travail/Trois-Jours-contre-les-Attaques-au-Travail-FR.pdf",
-          "bytes": 426595
+          "bytes": 389791
         }
       ],
       "addedAt": "2026-11-26",
-      "bytes": 455504
+      "bytes": 415492
     },
     {
       "id": "sept-nuits-famille",
@@ -3629,6 +3629,6 @@
       "bytes": 627074
     }
   ],
-  "totalBytes": 4482699379,
-  "generatedAt": "2026-11-26"
+  "totalBytes": 4482659367,
+  "generatedAt": "2026-11-27"
 }

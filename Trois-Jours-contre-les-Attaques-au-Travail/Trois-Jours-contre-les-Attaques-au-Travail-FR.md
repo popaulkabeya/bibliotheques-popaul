@@ -4,28 +4,7 @@
 
 ---
 
-# 1. Avant de commencer
-
-### Ce que cet office demande, et ce qu'il ne demande pas
-*Rubrique : la limite, posée d'avance.*
-
-Cet office demande trois choses : que l'attaque cesse, que la vérité soit rendue, et que la place qui revient au serviteur lui soit donnée. Il demande l'ascendant — l'autorité qui vient d'en haut, celle qui fait qu'un homme est écouté, cru, et placé au-dessus de ce qui l'écrasait.
-
-Il ne demande pas le malheur d'un homme. La tradition des psaumes est nette sur ce point : elle prie contre le conseil, contre la langue, contre le piège, contre la main levée — jamais contre la vie de celui qui les tient. La fosse se retourne d'elle-même contre celui qui la creuse ; ce n'est pas le priant qui l'y pousse. Qui franchit cette limite ne prie plus, il maudit, et l'on sait sur qui cela retombe.
-
-Il ne dispense de rien non plus. On continue de travailler bien, d'arriver à l'heure, d'écrire ce qui doit être écrit, de garder trace de ce qui se dit. La prière et la diligence marchent du même pas ; l'une sans l'autre boite.
-
-### La préparation du matin
-*Rubrique : les gestes, brefs, qui précèdent la première parole.*
-
-Se lever avant l'heure ordinaire, assez tôt pour n'être pas pressé. Se laver le visage et les mains. Se tenir debout, la fenêtre ouverte si le temps le permet, tourné vers l'orient selon l'usage ancien.
-
-Un verre d'eau posé devant soi, que l'on boit après la prière — non comme un charme, mais comme le premier acte d'une journée que l'on a d'abord remise. Le téléphone reste éteint jusqu'après le décret : ce qui est arrivé pendant la nuit attendra ; la prière passe devant.
-
-Faire silence le temps de trois respirations avant de commencer. La prière hâtive est une prière à moitié dite.
-
-
-# 2. Jour premier — Se mettre sous garde et voir clair
+# 1. Jour premier — Se mettre sous garde et voir clair
 
 ### Prière du matin — sous la garde et dans la lumière
 *Rubrique : debout, à voix basse, avant de sortir.*
@@ -154,7 +133,7 @@ Faire silence le temps de trois respirations avant de commencer. La prière hât
 *Source : composée pour ce fascicule.*
 
 
-# 3. Jour deuxième — Faire taire les accusateurs et renverser le conseil
+# 2. Jour deuxième — Faire taire les accusateurs et renverser le conseil
 
 ### Prière du matin — contre la langue et contre le conseil
 *Rubrique : debout, avant de sortir.*
@@ -281,7 +260,7 @@ Faire silence le temps de trois respirations avant de commencer. La prière hât
 *Source : composée pour ce fascicule.*
 
 
-# 4. Jour troisième — Trouver grâce, être élevé, et sceller
+# 3. Jour troisième — Trouver grâce, être élevé, et sceller
 
 ### Prière du matin — pour la faveur et l'élévation
 *Rubrique : debout, avant de sortir ; à redire avant tout entretien avec un supérieur.*
@@ -410,7 +389,7 @@ Faire silence le temps de trois respirations avant de commencer. La prière hât
 *Source : composée pour ce fascicule, sur la trame des Psaumes 7, 23 et 138.*
 
 
-# 5. L'office bref, et la manière de s'en servir
+# 4. L'office bref
 
 ### L'office bref des jours pressés
 *Rubrique : quand le temps manque absolument ; trois minutes, debout.*
@@ -423,18 +402,7 @@ Faire silence le temps de trois respirations avant de commencer. La prière hât
 
 *Source : composé pour ce fascicule ; condensé des trois jours.*
 
-### La manière de s'en servir
-*Rubrique : notes pratiques.*
-
-Le fascicule se garde sur soi ou sur la table de nuit, non au bureau. Ce qui se prie le matin ne se laisse pas traîner là où l'on combat.
-
-On peut tenir un carnet à côté, une ligne par jour : ce qui a changé, si peu que ce soit. Au troisième soir, on relit les trois lignes. C'est là, presque toujours, que l'on voit ce que l'on n'avait pas vu en le vivant.
-
-Le cycle se reprend autant de fois qu'il le faut, avec un jour d'intervalle entre deux cycles. Qui veut jeûner le fera au deuxième jour, jusqu'au soir, et sans le dire à personne. Le jeûne n'est pas prescrit ; il fait taire le reste pour que la prière soit entendue en soi.
-
-Enfin : garder ses preuves. Écrire les faits, dater les échanges, confirmer par écrit ce qui a été dit oralement. Cet office ne remplace pas la prudence ; il la couvre.
-
-# 6. Sources
+# 5. Sources
 
 ### Textes bibliques
 *Rubrique : édition retenue.*
@@ -445,8 +413,3 @@ Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du do
 *Rubrique : ce qui n'est pas biblique dans ce fascicule.*
 
 Les prières du matin et du soir, les haltes de midi, les décrets et l'office bref ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — ouverture, exposé de la cause, demande, décret, action de grâce — sans reproduire aucun texte protégé. Deux psaumes sont sollicités sans être reproduits, dans la prière du matin du deuxième jour : le Psaume 31, pour la protection contre les langues, et le Psaume 120, dont la demande — « délivre mon âme de la lèvre mensongère, de la langue trompeuse » — y passe presque mot pour mot.
-
-### Fascicule d'origine
-*Rubrique : d'où vient cette marche.*
-
-Ce fascicule de trois jours resserre l'office *Sept Jours contre les Attaques au Travail*, de la même bibliothèque, dont il garde la marche entière — la garde, le discernement, le silence des accusateurs, le renversement du conseil, la faveur devant les chefs, l'élévation et le scellement — répartie sur trois jours au lieu de sept. Qui dispose de plus de temps, ou traverse une épreuve plus longue, tiendra l'office des sept jours.

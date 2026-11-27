@@ -29,12 +29,11 @@ SUB2 = "Pour l'homme attaqué dans son métier"
 
 # Entrées du sommaire : (libellé affiché, texte à rechercher dans le PDF rendu).
 TOC = [
-    ("Avant de commencer", "1. Avant de commencer"),
-    ("Jour premier — Se mettre sous garde et voir clair", "2. Jour premier"),
-    ("Jour deuxième — Faire taire les accusateurs et renverser le conseil", "3. Jour deuxième"),
-    ("Jour troisième — Trouver grâce, être élevé, et sceller", "4. Jour troisième"),
-    ("L'office bref, et la manière de s'en servir", "5. L'office bref"),
-    ("Sources", "6. Sources"),
+    ("Jour premier — Se mettre sous garde et voir clair", "1. Jour premier"),
+    ("Jour deuxième — Faire taire les accusateurs et renverser le conseil", "2. Jour deuxième"),
+    ("Jour troisième — Trouver grâce, être élevé, et sceller", "3. Jour troisième"),
+    ("L'office bref", "4. L'office bref"),
+    ("Sources", "5. Sources"),
 ]
 
 
