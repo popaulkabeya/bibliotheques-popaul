@@ -152,13 +152,13 @@ main h1 { font:600 23pt/1.26 'Playfair Display',serif; text-align:center; color:
 main h1:first-of-type { page-break-before:avoid; }
 main h1::after { content:"\\2756"; display:block; text-align:center; color:#c3a95f; font-size:13pt; font-weight:400; margin:3mm auto 7mm; }
 main h2 { font:600 17.5pt/1.3 'Playfair Display',serif; color:#243149; margin:9mm 0 3mm; page-break-after:avoid; }
-main h3 { font:600 13.5pt/1.32 'Playfair Display',serif; color:#2a3a57; margin:7mm 0 1.5mm; page-break-after:avoid; }
+main h3 { font:600 13.5pt/1.32 'Playfair Display',serif; color:#2a3a57; margin:7mm 0 1.5mm; page-break-after:avoid; break-after:avoid; }
 p { margin:0 0 3mm; orphans:3; widows:3; text-align:justify; }
 strong { font-weight:600; color:#1f2a44; }
 blockquote { margin:3mm 1mm 4mm; padding:2.5mm 4mm 2.5mm 5mm; border-left:2pt solid #c3a95f; background:#fdf9ef; color:#332d1f; orphans:3; widows:3; }
 blockquote p { margin:0 0 2mm; text-align:left; }
 blockquote p:last-child { margin-bottom:0; }
-.rubrique { font-size:9pt; line-height:1.4; color:#8a7a52; text-align:left; margin:0 0 2mm; }
+.rubrique { font-size:9pt; line-height:1.4; color:#8a7a52; text-align:left; margin:0 0 2mm; page-break-after:avoid; break-after:avoid; break-inside:avoid; }
 .source { font-size:8.6pt; color:#8c8470; text-align:right; margin:1mm 0 4mm; }
 .note { text-align:center; color:#5a5340; font-size:10.5pt; margin:2mm 6mm 4mm; }
 ul,ol { padding-left:7mm; margin:1mm 0 4mm; } li { margin:0 0 1.6mm; text-align:justify; }
