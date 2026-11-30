@@ -32,6 +32,7 @@ const SOURCES = [
   { bookId: 'livret-trois-prieres', file: 'Livret-Trois-Prieres-du-Jour/Livret-Trois-Prieres-du-Jour-FR.md' },
   { bookId: 'sept-jours-travail', file: 'Sept-Jours-Resistance-Professionnelle/Sept-Jours-Resistance-Professionnelle-FR.md' },
   { bookId: 'trois-jours-travail', file: 'Trois-Jours-contre-les-Attaques-au-Travail/Trois-Jours-contre-les-Attaques-au-Travail-FR.md' },
+  { bookId: 'trois-jours-limites', file: 'Trois-Jours-pour-Briser-les-Limites/Trois-Jours-pour-Briser-les-Limites-FR.md' },
   { bookId: 'sept-nuits-famille', file: 'Sept-Nuits-de-Priere-Familiale/Sept-Nuits-de-Priere-Familiale-FR.md' },
   { bookId: 'prieres-invocations', file: 'Prieres-Invocations-Exercices/Prieres-Invocations-Exercices-FR.md' },
   { bookId: 'moise-6-7', file: 'Septieme-Livres-de-Moise/Sixieme-et-Septieme-Livres-de-Moise-FR.md' },
