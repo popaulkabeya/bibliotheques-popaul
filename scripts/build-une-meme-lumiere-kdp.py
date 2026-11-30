@@ -260,7 +260,7 @@ CSS_PRINT = """
 @page ouverture { @top-left { content: none } @top-right { content: none }
   @bottom-left { content: none } @bottom-right { content: none } }
 %(pages_nommees)s
-html { font-family: 'EB Garamond', Garamond, serif; font-size: 10.6pt; line-height: 1.41; color: #111; }
+html { font-family: 'EB Garamond', Garamond, serif; font-size: 10.6pt; line-height: 1.41; color: #000; font-weight: 500; }
 body { margin: 0; }
 p { margin: 0; text-align: justify; hyphens: auto; orphans: 2; widows: 2; }
 p + p { text-indent: 1.2em; }
@@ -334,7 +334,7 @@ h1, h2, .ouverture h1, .ouverture p.part-intro, .titre .st { text-wrap: balance;
 
 blockquote { margin: 6pt 0 0 0.22in; padding: 0; font-size: 9.9pt; line-height: 1.38; }
 blockquote p { text-indent: 0 !important; margin-bottom: 3pt; }
-p.ref { font-size: 8.3pt; text-align: right; color: #444; margin: 2pt 0 8pt; text-indent: 0 !important;
+p.ref { font-size: 8.3pt; text-align: right; color: #222; margin: 2pt 0 8pt; text-indent: 0 !important;
   break-before: avoid; hyphens: manual; }
 p.ref + p { text-indent: 0; }
 span.sc { font-variant: small-caps; letter-spacing: 0.04em; }
