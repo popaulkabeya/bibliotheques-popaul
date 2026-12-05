@@ -2484,9 +2484,66 @@
       "bytes": 479875
     },
     {
-      "id": "sept-nuits-famille",
+      "id": "trois-jours-limites-famille",
       "category": "pratique",
       "order": 11,
+      "title": "Trois Jours en Famille pour Briser les Limites",
+      "subtitle": "Matin, midi et soir — version familiale",
+      "author": "Compilation",
+      "era": "—",
+      "lang": "fr",
+      "glyph": "☩",
+      "tags": [
+        "anglais",
+        "années rendues",
+        "déblocage",
+        "enfants",
+        "english",
+        "famille",
+        "jabez",
+        "limitations",
+        "matin",
+        "midi",
+        "notre père",
+        "portes ouvertes",
+        "soir",
+        "trois jours",
+        "élévation"
+      ],
+      "summary": "Version familiale du fascicule « Trois Jours pour Briser les Limites », volontairement dépouillée de tout rituel : pas de bougie, pas d'invocations des anges, pas de décrets — une prière droite adressée à Dieu au nom de Jésus-Christ, que les enfants peuvent suivre. Trois jours de suite, trois rendez-vous par jour : le matin ensemble avant de sortir (5 minutes), à midi chacun là où il est (2 minutes), le soir toute la famille réunie (15 minutes, six temps : ouverture et accord, action de grâce, lecture, prière avec le tour de chacun, déclaration répétée, Notre Père). Le premier jour nomme ce qui bloque et demande plus d'espace (Jaebets, la femme courbée, Ps 18), le deuxième demande les portes ouvertes et les années rendues (Apocalypse 3, Joël 2, Ps 126), le troisième fait monter chacun à sa place et dit merci (Ps 75, 113, Joseph, Ps 138). Chaque jour est complet et se suffit, sans renvoi. Édition bilingue : texte et fascicule PDF en français et en anglais (passages traduits de la Louis Segond 1910).",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Trois-Jours-en-Famille-pour-Briser-les-Limites/Trois-Jours-en-Famille-pour-Briser-les-Limites-FR.md",
+          "bytes": 19141
+        },
+        {
+          "label": "Fascicule PDF — 15 pages",
+          "type": "pdf",
+          "path": "Trois-Jours-en-Famille-pour-Briser-les-Limites/Trois-Jours-en-Famille-pour-Briser-les-Limites-FR.pdf",
+          "bytes": 490177
+        },
+        {
+          "label": "Texte intégral (EN)",
+          "type": "md",
+          "path": "Trois-Jours-en-Famille-pour-Briser-les-Limites/Three-Days-of-Family-Prayer-to-Break-the-Limits-EN.md",
+          "bytes": 18418
+        },
+        {
+          "label": "Édition PDF (EN) — 15 pages",
+          "type": "pdf",
+          "path": "Trois-Jours-en-Famille-pour-Briser-les-Limites/Three-Days-of-Family-Prayer-to-Break-the-Limits-EN.pdf",
+          "bytes": 492523
+        }
+      ],
+      "addedAt": "2026-12-05",
+      "bytes": 1020259
+    },
+    {
+      "id": "sept-nuits-famille",
+      "category": "pratique",
+      "order": 12,
       "title": "Sept Nuits de Prière pour la Famille",
       "subtitle": "Programme de minuit",
       "author": "Popaul Kabeya",
@@ -2690,7 +2747,7 @@
     {
       "id": "imitation",
       "category": "pratique",
-      "order": 12,
+      "order": 13,
       "title": "L'Imitation de Jésus-Christ",
       "subtitle": "Les quatre livres",
       "author": "Attribué à Thomas a Kempis",
@@ -2726,7 +2783,7 @@
     {
       "id": "vie-devote",
       "category": "pratique",
-      "order": 13,
+      "order": 14,
       "title": "Introduction à la vie dévote",
       "subtitle": "Saint François de Sales",
       "author": "François de Sales, trad. Jean Brignon",
@@ -2762,7 +2819,7 @@
     {
       "id": "combat-spirituel",
       "category": "pratique",
-      "order": 14,
+      "order": 15,
       "title": "Le Combat spirituel",
       "subtitle": "Lorenzo Scupoli, trad. Brignon 1703",
       "author": "Lorenzo Scupoli, trad. Jean Brignon",
@@ -2798,7 +2855,7 @@
     {
       "id": "jean-de-la-croix",
       "category": "pratique",
-      "order": 15,
+      "order": 16,
       "title": "Les Œuvres spirituelles de Jean de la Croix",
       "subtitle": "Traduction Maillard, 1834",
       "author": "Saint Jean de la Croix, trad. Jean Maillard",
@@ -2835,7 +2892,7 @@
     {
       "id": "prieres-invocations",
       "category": "pratique",
-      "order": 16,
+      "order": 17,
       "title": "Prières, Invocations et Exercices",
       "subtitle": "Recueil thématique",
       "author": "Compilation",
@@ -2898,7 +2955,7 @@
     {
       "id": "traite-priere",
       "category": "pratique",
-      "order": 17,
+      "order": 18,
       "title": "Traité de la Prière",
       "subtitle": "Cent cinquante-trois chapitres sur l'oraison",
       "author": "Attribué à Évagre le Pontique",
@@ -2946,7 +3003,7 @@
     {
       "id": "litanies-sacre-coeur",
       "category": "pratique",
-      "order": 18,
+      "order": 19,
       "title": "Litanies du Sacré Cœur",
       "subtitle": "Suivies de l'oraison",
       "author": "Compilation",
@@ -2991,7 +3048,7 @@
     {
       "id": "regle-augustin",
       "category": "pratique",
-      "order": 19,
+      "order": 20,
       "title": "Règle de saint Augustin",
       "subtitle": "Les douze chapitres de la vie commune",
       "author": "Attribuée à saint Augustin",
@@ -3339,7 +3396,7 @@
     {
       "id": "nuage-inconnaissance",
       "category": "pratique",
-      "order": 20,
+      "order": 21,
       "title": "Le Nuage d'inconnaissance",
       "subtitle": "The Cloud of Unknowing — éd. Evelyn Underhill",
       "author": "Anonyme anglais",
@@ -3368,7 +3425,7 @@
     {
       "id": "stations-jerusalem",
       "category": "pratique",
-      "order": 21,
+      "order": 22,
       "title": "Les Stations de Jérusalem",
       "subtitle": "La Dévotion des prédestinés — éd. 1810",
       "author": "Adrien Parvilliers SJ",
@@ -3398,7 +3455,7 @@
     {
       "id": "chemin-royal-croix",
       "category": "pratique",
-      "order": 22,
+      "order": 23,
       "title": "Le Chemin royal de la croix",
       "subtitle": "Traduit du latin — Paris, 1711",
       "author": "Benoît van Haeften, gravures de Cornelis Galle",
@@ -3428,7 +3485,7 @@
     {
       "id": "methode-chemin-croix-1830",
       "category": "pratique",
-      "order": 23,
+      "order": 24,
       "title": "Méthode de faire le chemin de la croix",
       "subtitle": "Québec, 1830",
       "author": "Anonyme, d'après la Raccolta de 1818",
@@ -3456,7 +3513,7 @@
     {
       "id": "stations-jeudi-saint-1843",
       "category": "pratique",
-      "order": 24,
+      "order": 25,
       "title": "Stations du Jeudi-saint",
       "subtitle": "Passion de Jésus-Christ — Montréal, 1843",
       "author": "Anonyme",
@@ -3485,7 +3542,7 @@
     {
       "id": "paraphrase-litanies-lemarchal",
       "category": "pratique",
-      "order": 25,
+      "order": 26,
       "title": "Paraphrase des litanies de la sainte Vierge",
       "subtitle": "Trois mois de Marie et six chemins de croix",
       "author": "Abbé J.-B. Lemarchal",
@@ -3521,7 +3578,7 @@
     {
       "id": "nouveau-chemin-croix-routhier",
       "category": "pratique",
-      "order": 26,
+      "order": 27,
       "title": "Nouveau chemin de la Croix",
       "subtitle": "Méditations — Québec, 1891",
       "author": "Sir Adolphe-Basile Routhier",
@@ -3550,7 +3607,7 @@
     {
       "id": "exercice-chemin-croix-barbier",
       "category": "pratique",
-      "order": 27,
+      "order": 28,
       "title": "L'exercice du chemin de la croix",
       "subtitle": "Desclée, De Brouwer, 1912",
       "author": "Abbé Emmanuel Barbier",
@@ -3578,7 +3635,7 @@
     {
       "id": "chemin-croix-claudel",
       "category": "pratique",
-      "order": 28,
+      "order": 29,
       "title": "Le Chemin de la Croix",
       "subtitle": "Bois gravés de Jean Marchand — 1919",
       "author": "Paul Claudel",
@@ -3714,6 +3771,6 @@
       "addedAt": "2026-11-28"
     }
   ],
-  "totalBytes": 4512733891,
-  "generatedAt": "2026-11-30"
+  "totalBytes": 4513754150,
+  "generatedAt": "2026-12-05"
 }

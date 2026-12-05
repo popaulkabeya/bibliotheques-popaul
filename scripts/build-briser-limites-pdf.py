@@ -71,8 +71,16 @@ def markdown_to_html(text):
 
     def flush_quote():
         if quote:
-            body = " ".join(x.strip() for x in quote)
-            out.append("<blockquote><p>" + inline(body) + "</p></blockquote>")
+            paras, cur = [], []
+            for ln in quote:
+                if ln.strip():
+                    cur.append(ln.strip())
+                elif cur:
+                    paras.append(cur); cur = []
+            if cur:
+                paras.append(cur)
+            out.append("<blockquote>" + "".join(
+                "<p>" + inline(" ".join(p)) + "</p>" for p in paras) + "</blockquote>")
             quote.clear()
 
     def flush_list():
