@@ -20,7 +20,7 @@ Si un matin est manqué, on ne recommence pas le cycle : on reprend le soir mêm
 
 Cet office demande trois choses : que l'attaque cesse, que la vérité soit rendue, et que la place qui revient au serviteur lui soit donnée. Il demande l'ascendant — l'autorité qui vient d'en haut, celle qui fait qu'un homme est écouté, cru, et placé au-dessus de ce qui l'écrasait.
 
-Il ne demande pas le malheur d'un homme. La tradition des psaumes est nette sur ce point : elle prie contre le conseil, contre la langue, contre le piège, contre la main levée — jamais contre la vie de celui qui les tient. La fosse se retourne d'elle-même contre celui qui la creuse ; ce n'est pas le priant qui l'y pousse. Qui franchit cette limite ne prie plus, il maudit, et l'on sait sur qui cela retombe.
+Il ne reste pas sur la défensive. À la suite des psaumes imprécatoires, il demande à Dieu de juger : qu'il brise le conseil, fasse taire la langue menteuse, déjoue le piège, fasse retomber la main levée, et retourne contre leurs auteurs ce qu'ils ont tramé — que la fosse creusée reçoive celui qui l'a creusée. Demander ce jugement n'est pas maudire : c'est le remettre à Dieu, à qui seul appartient la vengeance (« À moi la vengeance, dit le Seigneur »). La seule limite n'a rien de défensif : on ne se venge pas soi-même, on ne garde pas la haine, et on laisse les personnes à Dieu — qu'il brise l'adversaire ou qu'il le change.
 
 Il ne dispense de rien non plus. On continue de travailler bien, d'arriver à l'heure, d'écrire ce qui doit être écrit, de garder trace de ce qui se dit. La prière et la diligence marchent du même pas ; l'une sans l'autre boite.
 
@@ -220,7 +220,7 @@ Faire silence le temps de trois respirations avant de commencer. La prière hât
 >
 > Délivre-moi de la lèvre mensongère et de la langue trompeuse. Que ceux qui minent ma réputation trouvent devant eux le mur de la vérité. Et si quelque chose de vrai m'est reproché, donne-moi l'humilité de le reconnaître et de le réparer, afin qu'il ne reste plus aucune prise sur moi.
 >
-> Je ne demande pas la ruine de ceux qui parlent contre moi. Je demande que leur parole tombe. Amen.
+> Je te demande justice contre ceux qui parlent contre moi : que leur parole tombe et se retourne sur eux. La vengeance est à toi, non à moi ; je te la remets. Amen.
 
 *Source : composée pour ce fascicule, sur la trame des Psaumes 35, 31 et 120.*
 
@@ -409,7 +409,7 @@ Faire silence le temps de trois respirations avant de commencer. La prière hât
 
 > Seigneur, je nomme ce soir devant toi, en silence, ceux qui me combattent.
 >
-> Je ne demande pas leur malheur. Je ne demande pas que leurs enfants pleurent, ni que leur maison tombe. Je n'ai pas le droit de le demander et je ne veux pas de ce que cela ferait de moi.
+> Je te demande justice contre ce qu'ils font : que leur conseil se défasse et que leur parole retombe sur eux. Je ne te demande pas de frapper leurs enfants ni leur maison — les personnes, je te les laisse, et je ne me venge pas moi-même ; mais ce qu'ils ont dressé contre moi, renverse-le.
 >
 > Je demande que ce qu'ils font contre moi s'arrête. Que leur main levée retombe. Que leur pouvoir de me nuire leur soit retiré. Et s'il est possible — cela dépend de toi, non de moi — change leur cœur, comme tu as changé celui de bien d'autres, et fais qu'ils me fassent du bien au lieu du mal.
 >

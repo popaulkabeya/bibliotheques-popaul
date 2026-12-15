@@ -142,7 +142,7 @@
 >
 > Et si quelque chose de vrai m'est reproché, donne-moi l'humilité de le reconnaître et de le réparer, afin qu'il ne reste plus aucune prise sur moi. Que ma défense soit propre, que mes preuves soient exactes, que mes écrits tiennent devant n'importe quel examen.
 >
-> Je ne demande pas la ruine de ceux qui parlent et qui trament contre moi. Je demande que leur parole tombe et que leur conseil ne tienne pas. Que la sagesse des habiles soit courte devant toi. Amen.
+> Je te demande justice contre ceux qui parlent et qui trament contre moi : que leur parole tombe, que leur conseil ne tienne pas et se retourne sur eux. Que la sagesse des habiles soit courte devant toi. La vengeance est à toi, non à moi ; je te la remets. Amen.
 
 *Source : composée pour ce fascicule, sur la trame des Psaumes 35, 31, 120 et 7, et de 2 Samuel 15, 31.*
 
@@ -376,7 +376,7 @@
 >
 > J'ai demandé la garde, et tu m'as gardé. J'ai demandé la lumière, et j'ai vu plus clair. J'ai demandé que les langues se taisent, que les conseils se défassent, que les cœurs s'inclinent, que je sois élevé. Je ne sais pas encore ce que tu as fait de tout cela ; je sais que je te l'ai remis dans l'ordre, et que rien de ce qui t'est remis ne se perd.
 >
-> Je nomme ce soir devant toi, en silence, ceux qui me combattent. Je ne demande pas leur malheur ; je n'ai pas le droit de le demander et je ne veux pas de ce que cela ferait de moi. Je demande que ce qu'ils font contre moi s'arrête, que leur main levée retombe, que leur pouvoir de me nuire leur soit retiré. Et s'il est possible — cela dépend de toi, non de moi — change leur cœur, et fais qu'ils me fassent du bien au lieu du mal. Ôte de moi la rancune : je ne veux pas gagner cette affaire et perdre mon âme dedans.
+> Je nomme ce soir devant toi, en silence, ceux qui me combattent. Je te demande justice : que ce qu'ils font contre moi s'arrête, que leur main levée retombe sur eux, que leur conseil se retourne, que leur pouvoir de me nuire leur soit retiré. La vengeance est à toi, non à moi ; je te la remets et je ne me la fais pas. Les personnes, je te les laisse : brise l'adversaire ou change-le — et s'il se peut, change leur cœur et fais qu'ils me fassent du bien au lieu du mal. Ôte de moi la rancune : je ne veux pas gagner cette affaire et perdre mon âme dedans.
 >
 > Scelle aujourd'hui ce qui a été ouvert pendant ces trois jours. Que la garde demeure quand le fascicule sera refermé ; que la faveur reçue ne reparte pas avec la semaine ; que ce qui a été renversé ne se relève pas. Je te rends grâce d'avance pour ce que je ne vois pas encore, et pour ce que tu as empêché sans que je le sache — les paroles qui ne sont jamais sorties, les décisions qui n'ont pas été signées, les hommes qui ont changé d'avis sans savoir pourquoi.
 >
