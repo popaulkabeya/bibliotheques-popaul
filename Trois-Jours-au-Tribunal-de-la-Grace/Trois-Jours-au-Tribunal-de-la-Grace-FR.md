@@ -1,0 +1,297 @@
+# Trois Jours au Tribunal de la Grâce
+
+# 1. Avant de commencer
+
+### La posture de ces trois jours
+*Rubrique : à lire une fois, posément, avant le premier matin.*
+
+> Ces trois jours ne sont pas une procédure contre le diable, ni une technique qui force la main de Dieu. L'Écriture parle bien d'un trône, d'un Juge et de livres ouverts ; mais notre entrée ne se gagne pas : elle nous est donnée par le sang de Jésus, qui nous ouvre « une libre entrée dans le sanctuaire ». On ne vient donc pas crier plus fort que l'accusateur ; on vient se tenir du bon côté de la croix.
+>
+> Le mouvement est toujours le même, en six temps : on **entre par la louange**, on **met le sang de l'Agneau sur sa lignée**, on **déclare illégal** ce que l'ennemi prétend tenir — car l'acte qui nous condamnait a été cloué à la croix —, on **plaide sa cause** avec la Parole pour seul argument, on **laisse les anges exécuter** ce que Dieu a décidé, et l'on **reçoit et scelle** en rendant grâce. On ne se contente pas d'écarter le mal : on **détruit les œuvres du diable** — le Fils de Dieu a paru pour cela —, on fait **taire à jamais la bouche des accusateurs** et l'on renvoie sur eux ce qu'ils ont prononcé, et l'on **échange la loi de condamnation contre la loi de l'Esprit de vie**, qui délivre.
+>
+> On ne reste pas sur la défensive. On demande à Dieu de faire justice : qu'il renverse l'œuvre dressée contre nous, qu'il brise le bras du méchant, que le mal retombe sur celui qui l'a préparé, et que la fosse creusée reçoive son creuseur. On le déclare sans trembler, car la croix a déjà vaincu. Une seule limite, et elle n'a rien de défensif : la vengeance appartient à Dieu, non à nous — « À moi la vengeance, à moi la rétribution, dit le Seigneur. » On la lui remet, on ne se la fait pas, et l'on ne garde pas la haine. Qu'il brise l'adversaire ou qu'il le change, c'est son affaire ; dans les deux cas, le pouvoir de nuire est ôté. Tout cela dans la soumission à Dieu : « Soumettez-vous à Dieu ; résistez au diable, et il fuira. » C'est dans cet ordre, et pas dans l'autre.
+
+*Source : composé pour ce fascicule ; appuyé sur les Psaumes 7 et 35, Hébreux 10, 19 ; Daniel 7, 9-10 ; Colossiens 2, 14 ; Romains 12, 19 ; Jacques 4, 7.*
+
+### Les six temps du jour
+*Rubrique : l'horaire des trois jours — six haltes courtes, toutes les deux heures, de huit heures à dix-huit heures. Deux ou trois minutes suffisent ; ce qui compte, c'est de revenir.*
+
+> **8 h** — Entrer avec louange et action de grâce.  
+> **10 h** — Le sang de l'Agneau sur ma lignée.  
+> **12 h** — L'acte cloué à la croix : ce qui est illégal.  
+> **14 h** — Plaider ma cause.  
+> **16 h** — Relâcher les anges du service.  
+> **18 h** — Recevoir et sceller.
+>
+> Chaque jour parcourt les six temps en entier. Le premier jour, on apprend la posture ; le deuxième, on plaide et l'on fait taire l'accusateur ; le troisième, on reçoit le verdict et l'on scelle. Si une halte tombe au mauvais moment, on la fait dès qu'on le peut, sans se troubler : la fidélité vaut mieux que l'exactitude.
+
+*Source : composé pour ce fascicule.*
+
+
+# 2. Jour premier — Entrer et apprendre la posture
+
+### 8 h — Entrer avec louange et action de grâce
+*Rubrique : debout, un instant à l'écart ; on rend grâce avant de rien demander.*
+
+> Seigneur, avant d'exposer quoi que ce soit, je commence par te bénir. Je n'entre pas dans ta présence en plaignant mon sort, mais en reconnaissant qui tu es : juste, bon, et attentif à ceux qui crient vers toi. Merci pour la croix, merci pour le sang qui m'ouvre la porte, merci de m'entendre ce matin alors que je n'ai aucun mérite à faire valoir. Je pose ma cause plus tard ; pour l'instant, je te loue. Que cette louange soit elle-même ma première défense. Amen.
+
+*Source : composée pour ce fascicule, sur la trame du Psaume 100.*
+
+> Entrez dans ses portes avec des louanges,  
+> Dans ses parvis avec des cantiques !  
+> Célébrez-le, bénissez son nom !
+
+*Source : Psaume 100, 4, d'après Louis Segond 1910.*
+
+### 10 h — Le sang de l'Agneau sur ma lignée
+*Rubrique : en silence, posément ; on applique le sang là où le passé parle contre nous.*
+
+> Seigneur, il y a dans mon sang et dans l'histoire de ma famille des portes que je n'ai pas ouvertes moi-même, et par lesquelles le mal a longtemps eu accès. Je ne viens pas les traiter avec mes forces, mais par le sang de Jésus ton Fils, qui me purifie de tout péché. Que ce sang parle pour moi là où le passé parle contre moi. Je le pose sur ma vie, sur mon nom, sur ma maison, sur les miens. Ce qui a été lié par une faute ancienne, que le sang de l'Agneau le délie. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de 1 Jean 1, 7 et d'Exode 12.*
+
+> Le sang de Jésus son Fils nous purifie de tout péché.
+
+*Source : 1 Jean 1, 7, d'après Louis Segond 1910.*
+
+### 12 h — L'acte cloué à la croix : ce qui est illégal
+*Rubrique : à la mi-journée, cinq minutes à l'écart ; debout si possible.*
+
+> Seigneur, l'acte qui me condamnait, celui dont les clauses servaient à me retenir, tu l'as effacé et cloué à la croix. Ce que l'ennemi prétend donc exercer contre moi n'a plus de titre : c'est sans fondement, puisque le document a été annulé par le sang. Je le déclare devant toi, non contre toi : toute prétention de l'accusateur sur ma vie est illégale, car Christ a payé et Christ a triomphé. Je ne négocie pas avec ce qui a déjà perdu son droit. Et puisque le Fils de Dieu a paru pour détruire les œuvres du diable, je demande qu'elles soient détruites en moi et dans ma maison — non masquées ni suspendues, mais détruites, comme la croix a détruit l'acte qui me condamnait. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Colossiens 2, 14 et de 1 Jean 3, 8.*
+
+> Il a effacé l'acte dont les ordonnances nous condamnaient et qui subsistait contre nous,  
+> et il l'a détruit en le clouant à la croix.
+
+*Source : Colossiens 2, 14, d'après Louis Segond 1910.*
+
+> Le Fils de Dieu a paru afin de détruire les œuvres du diable.
+
+*Source : 1 Jean 3, 8, d'après Louis Segond 1910.*
+
+### 14 h — Plaider ma cause
+*Rubrique : assis ou debout ; on expose à Dieu la situation précise, avec la Parole pour seul argument.*
+
+> Seigneur, tu es un juste juge, et je te remets ma cause telle qu'elle est — sans l'enfler et sans la cacher. *(Nomme ici précisément ce que tu portes : le blocage, l'accusation, la porte fermée, la maladie, le besoin.)* Je ne plaide pas par mes larmes ni par mes mérites, mais par ce que tu as dit. Défends ma cause, toi qui connais le fond que les hommes ne voient pas. Rends-moi justice, non selon ce qu'on dit de moi, mais selon la vérité. Amen.
+
+*Source : composée pour ce fascicule, sur la trame du Psaume 43 et de Luc 18, 1-8.*
+
+> Rends-moi justice, ô Dieu, défends ma cause contre une nation infidèle !  
+> Délivre-moi des hommes de fraude et d'iniquité !
+
+*Source : Psaume 43, 1, d'après Louis Segond 1910.*
+
+### 16 h — Relâcher les anges du service
+*Rubrique : debout, à voix basse ; on ne commande pas à Dieu, on s'accorde à sa parole déjà donnée.*
+
+> Seigneur, tu as des messagers puissants qui exécutent tes ordres et obéissent à la voix de ta parole. Je ne leur commande pas : c'est à toi que je demande de les envoyer, selon ta volonté, là où ma cause a été remise. Que ta parole parte en avant de moi ; que tes anges campent autour de moi et arrachent au danger ce qui m'est confié. Ce que tu as décidé, fais-le exécuter en ton temps. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Psaumes 103 et 34.*
+
+> L'ange de l'Éternel campe autour de ceux qui le craignent,  
+> Et il les arrache au danger.
+
+*Source : Psaume 34, 8, d'après Louis Segond 1910.*
+
+### 18 h — Recevoir et sceller
+*Rubrique : assis, avant de quitter la journée ; on reçoit comme déjà donné, et l'on scelle par la reconnaissance.*
+
+> Seigneur, la journée s'achève et je ne repars pas les mains vides. Je reçois ce que tu accordes comme un décret déjà signé, même si je n'en vois pas encore l'effet. Scelle ce qui a été ouvert aujourd'hui, que rien ne le referme. Je me soumets de nouveau à toi, et je résiste à l'ennemi dans cette assurance : il fuit, non devant moi, mais devant toi en moi. Garde-moi cette nuit, et rends-moi demain pour recommencer. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Jacques 4, 7.*
+
+> Soumettez-vous donc à Dieu ; résistez au diable, et il fuira loin de vous.
+
+*Source : Jacques 4, 7, d'après Louis Segond 1910.*
+
+
+# 3. Jour deuxième — Plaider et faire taire l'accusateur
+
+### 8 h — Entrer avec louange et action de grâce
+*Rubrique : debout ; la louange monte avant la requête, comme hier, mais avec plus d'assurance.*
+
+> Seigneur, j'avance au-devant de toi avec des louanges. Hier tu m'as reçu ; aujourd'hui je sais mieux à qui je parle. Je te bénis avant de rien dire de mon affaire, parce que la reconnaissance met mon cœur à la bonne place : non celle du plaignant inquiet, mais celle de l'enfant qui sait son Père juste. Que mon chant fasse reculer l'angoisse avant que je n'ouvre mon dossier. Amen.
+
+*Source : composée pour ce fascicule, sur la trame du Psaume 95.*
+
+> Allons au-devant de lui avec des louanges,  
+> Faisons retentir des cantiques en son honneur !
+
+*Source : Psaume 95, 2, d'après Louis Segond 1910.*
+
+### 10 h — Le sang de l'Agneau sur ma lignée
+*Rubrique : en silence ; aujourd'hui on se souvient que c'est par ce sang que l'on vainc.*
+
+> Seigneur, ce n'est ni par mon intelligence ni par ma force que je tiens, mais par le sang de l'Agneau et par la parole de mon témoignage. Je remets ce sang sur ma lignée, sur ce qui en moi a servi de prise à l'ennemi, sur les habitudes et les hontes que je traîne. Ce sang a plus d'autorité que toute accusation portée contre moi. Par lui, je ne suis plus défini par mon passé, mais par le prix qui a été payé pour moi. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Apocalypse 12, 11.*
+
+> Ils l'ont vaincu à cause du sang de l'agneau  
+> et à cause de la parole de leur témoignage.
+
+*Source : Apocalypse 12, 11, d'après Louis Segond 1910.*
+
+### 12 h — L'acte cloué à la croix : ce qui est illégal
+*Rubrique : à la mi-journée, cinq minutes à l'écart ; on proclame la défaite publique des puissances.*
+
+> Seigneur, à la croix tu n'as pas seulement effacé l'acte : tu as dépouillé les dominations et les autorités, et tu les as données en spectacle, triomphant d'elles ouvertement. Ce qui me combat n'est donc pas un pouvoir intact : c'est un pouvoir déjà vaincu, qui agit comme s'il ignorait sa propre défaite. Je refuse de traiter en vainqueur ce que la croix a mis à nu. Ce qui prétend me dominer est illégal, car Christ a triomphé. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Colossiens 2, 15.*
+
+> Il a dépouillé les dominations et les autorités,  
+> et les a livrées publiquement en spectacle,  
+> en triomphant d'elles par la croix.
+
+*Source : Colossiens 2, 15, d'après Louis Segond 1910.*
+
+### 14 h — Plaider ma cause
+*Rubrique : le temps central de ce deuxième jour ; on fait taire l'accusateur par la seule réponse qui le réduit au silence.*
+
+> Seigneur, l'accusateur a de quoi parler : il connaît mes fautes mieux que mes amis. Mais sa question — « qui accusera ? » — a déjà sa réponse : c'est toi qui justifies, et nul ne peut condamner celui pour qui Christ est mort, ressuscité, et intercède. Alors je ne me défends pas en niant ce que j'ai été ; je me tiens derrière Celui qui plaide pour moi à ta droite. *(Nomme ici l'affaire précise que tu plaides.)* Que toute accusation tombe devant cette intercession. Et que les bouches des accusateurs se taisent à jamais : que les lèvres menteuses deviennent muettes, et que ce qu'elles ont prononcé contre moi se retourne sur elles — la malédiction qu'elles aimaient retombant sur elles, la fosse qu'elles ont creusée les recevant. Je ne les frappe pas moi-même ; je te demande, toi, de les réduire au silence. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Romains 8, 33-34 ; des Psaumes 31, 64 et 109 ; et de Romains 12, 19.*
+
+> Qui accusera les élus de Dieu ? C'est Dieu qui justifie !  
+> Qui les condamnera ? Christ est mort ; bien plus, il est ressuscité,  
+> il est à la droite de Dieu, et il intercède pour nous !
+
+*Source : Romains 8, 33-34, d'après Louis Segond 1910.*
+
+> Qu'elles deviennent muettes, les lèvres menteuses,  
+> Qui parlent avec audace contre le juste !
+
+*Source : Psaume 31, 19, d'après Louis Segond 1910.*
+
+### 16 h — Relâcher les anges du service
+*Rubrique : debout, à voix basse ; on s'appuie sur l'ordre déjà donné par Dieu à ses anges.*
+
+> Seigneur, tes anges sont puissants en force et exécutent tes ordres en obéissant à la voix de ta parole. Fais donc partir ta parole sur mon affaire, et qu'elle soit exécutée. Je ne lance pas d'ordre de ma propre autorité ; je me range sous la tienne, et je demande que ce que tu as dit soit accompli. Qu'au-dessus des manœuvres que je ne vois pas, tes messagers fassent ce que tu commandes. Amen.
+
+*Source : composée pour ce fascicule, sur la trame du Psaume 103, 20.*
+
+> Bénissez l'Éternel, vous ses anges,  
+> Qui êtes puissants en force, et qui exécutez ses ordres,  
+> En obéissant à la voix de sa parole !
+
+*Source : Psaume 103, 20, d'après Louis Segond 1910.*
+
+### 18 h — Recevoir et sceller
+*Rubrique : assis, avant de quitter la journée ; on scelle en se rappelant que l'accusateur a été précipité.*
+
+> Seigneur, l'accusateur de mes frères, celui qui accuse jour et nuit, a été précipité : sa place n'est plus au-dessus de moi. Je reçois ce que tu as fait aujourd'hui et je le scelle dans l'action de grâce. Et je te demande justice : que l'œuvre dressée contre moi s'effondre, que le conseil tenu dans l'ombre se défasse, que le mal préparé retombe sur celui qui l'a préparé, et que la fosse creusée devant mes pas reçoive son creuseur. Je ne me venge pas moi-même — la vengeance est à toi — et je ne garde pas la haine ; mais je te demande d'exécuter ton jugement. Scelle ce qui a été ouvert, et que la nuit ne serve pas à le refermer. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Apocalypse 12, 10 ; du Psaume 7, 16-17 ; et de Romains 12, 19.*
+
+> Il a été précipité, l'accusateur de nos frères,  
+> celui qui les accusait devant notre Dieu jour et nuit.
+
+*Source : Apocalypse 12, 10, d'après Louis Segond 1910.*
+
+
+# 4. Jour troisième — Recevoir le verdict et sceller
+
+### 8 h — Entrer avec louange et action de grâce
+*Rubrique : debout ; on entre par les portes de la justice, non par effraction.*
+
+> Seigneur, ouvre-moi les portes de la justice : j'entrerai, je te louerai. Je ne force aucune porte ; j'emprunte celle que tu ouvres aux justes, celle que le sang de ton Fils a rendue libre. Ce dernier jour, je commence encore par la louange, parce que je crois que tu as déjà jugé en faveur de ce qui est juste. Je te bénis d'avance pour ce que je vais recevoir. Amen.
+
+*Source : composée pour ce fascicule, sur la trame du Psaume 118.*
+
+> Ouvrez-moi les portes de la justice :  
+> J'entrerai, je louerai l'Éternel.  
+> Voici la porte de l'Éternel : C'est par elle qu'entrent les justes.
+
+*Source : Psaume 118, 19-20, d'après Louis Segond 1910.*
+
+### 10 h — Le sang de l'Agneau sur ma lignée
+*Rubrique : en silence ; aujourd'hui le sang est ce qui me donne l'entrée, non seulement la purification.*
+
+> Seigneur, j'ai, au moyen du sang de Jésus, une libre entrée dans le sanctuaire. Ce sang ne fait pas que me laver : il m'introduit. Je le remets sur ma lignée une dernière fois dans ce cycle, non par crainte, mais par assurance : il parle mieux que le sang d'Abel, il ne crie pas vengeance, il parle pardon et accès. Par lui j'entre, et par lui je demeure. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Hébreux 10, 19 et 12, 24.*
+
+> Nous avons, au moyen du sang de Jésus,  
+> une libre entrée dans le sanctuaire.
+
+*Source : Hébreux 10, 19, d'après Louis Segond 1910.*
+
+### 12 h — L'acte cloué à la croix : ce qui est illégal
+*Rubrique : à la mi-journée, cinq minutes à l'écart ; c'est le cœur de l'argument du troisième jour.*
+
+> Seigneur, un testament n'a de force qu'après la mort de celui qui l'a fait. La seule volonté qui tienne dans le ciel est donc la tienne, scellée par la mort et la résurrection de Christ, qui a dit : « Tout est accompli. » Toute autre volonté dressée contre moi — toute parole d'occultisme, tout pacte, toute malédiction prononcée en mon nom ou au nom des miens — reste sans force, car elle n'a pas la mort de son auteur pour la valider, et elle se heurte à une mort qui, elle, a tout accompli. Je m'appuie sur ce qui est accompli, non sur ce qui s'agite. Et ce que la loi du péché et de la mort prononçait contre moi — condamnation, blocage, mort — je le fais passer sous la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi : là où régnait une loi de condamnation, que règne désormais une loi de délivrance. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Hébreux 9, 16-17 ; de Jean 19, 30 ; et de Romains 8, 1-2.*
+
+> Un testament, en effet, n'est valable qu'en cas de mort,  
+> puisqu'il n'a aucune force tant que le testateur vit.
+
+*Source : Hébreux 9, 17, d'après Louis Segond 1910.*
+
+> Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ…  
+> la loi de l'esprit de vie en Jésus-Christ m'a affranchi de la loi du péché et de la mort.
+
+*Source : Romains 8, 1-2, d'après Louis Segond 1910.*
+
+### 14 h — Plaider ma cause
+*Rubrique : on plaide une dernière fois, en invitant Dieu lui-même à produire sa preuve.*
+
+> Seigneur, tu dis toi-même : « Plaidons ensemble. » Je n'ai donc pas à inventer mes arguments : je réveille devant toi ce que tu as promis, et je te laisse parler pour te justifier. *(Redis ici ta cause, brièvement ; puis tais-toi et laisse Dieu répondre.)* Je ne cherche pas à avoir raison contre quelqu'un ; je cherche que la vérité soit dite et que justice soit rendue. Parle, Seigneur ; ton serviteur écoute. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Ésaïe 43, 26.*
+
+> Réveille ma mémoire, plaidons ensemble,  
+> Parle toi-même, pour te justifier.
+
+*Source : Ésaïe 43, 26, d'après Louis Segond 1910.*
+
+### 16 h — Relâcher les anges du service
+*Rubrique : debout ; on laisse partir ce qui doit s'accomplir, sans vouloir le tenir soi-même.*
+
+> Seigneur, tes anges sont des esprits à ton service, envoyés pour exercer un ministère en faveur de ceux qui doivent hériter du salut. Je suis de ceux-là, par pure grâce. J'ouvre donc la main : ce que j'ai plaidé ces trois jours, je ne le retiens plus, je le laisse à ton exécution. Envoie, selon ta volonté, ce qui doit l'être, pour libérer ce qui a été retenu et rendre ce qui a été volé. En ton temps, non au mien. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Hébreux 1, 14 et du Psaume 91, 11.*
+
+> Ne sont-ils pas tous des esprits au service de Dieu,  
+> envoyés pour exercer un ministère en faveur de ceux  
+> qui doivent hériter du salut ?
+
+*Source : Hébreux 1, 14, d'après Louis Segond 1910.*
+
+### 18 h — Recevoir et sceller
+*Rubrique : assis, avant le sommeil. Dernière prière du cycle.*
+
+> Seigneur, les trois jours sont accomplis. J'ai appris la posture, j'ai plaidé, l'accusateur a été réduit au silence, et je reçois maintenant. Scelle du Saint-Esprit ce que tu as ouvert, car ce que tu scelles, aucun homme ne le descelle. Je lève les portes de mon cœur : que le Roi de gloire entre et demeure. Je te rends grâce pour ce que je vois déjà et pour ce que tu as empêché sans que je le sache. Que ma paix ne dépende plus de ce que font mes adversaires, mais de ce que tu as accompli. La pierre qu'on avait rejetée, tu en fais la principale de l'angle : fais-le aussi pour moi. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Éphésiens 1, 13 ; des Psaumes 24 et 118, 22 ; et de 1 Pierre 2, 7.*
+
+> Vous avez été scellés du Saint-Esprit qui avait été promis.
+
+*Source : Éphésiens 1, 13, d'après Louis Segond 1910.*
+
+
+# 5. L'office bref des temps pressés
+
+### Quand les deux heures tombent au plus mauvais moment
+*Rubrique : lorsqu'on ne peut pas s'arrêter vraiment ; une minute, en silence, sans quitter sa place.*
+
+> Le verset du temps, dit une fois en soi-même.
+>
+> Puis : *Seigneur, j'entre par le sang de Jésus ; il couvre ma lignée. Ce qui me combat est déjà vaincu à la croix. Je te remets ma cause ; c'est toi qui justifies. Envoie ta parole et tes anges ; je reçois et je scelle. Je me soumets à toi, et l'ennemi fuit. Amen.*
+>
+> Et l'on reprend le travail en paix ; la halte complète se fera au temps suivant.
+
+*Source : composé pour ce fascicule ; condensé des six temps.*
+
+
+# 6. Sources
+
+### Textes bibliques
+*Rubrique : édition retenue.*
+
+Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 24, 31, 34, 43, 91, 95, 100, 103, 118 ; Ésaïe 43, 26 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10.
+
+### Prières composées
+*Rubrique : ce qui n'est pas biblique dans ce fascicule.*
+
+Les prières des six temps, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.
