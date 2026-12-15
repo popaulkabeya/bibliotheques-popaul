@@ -1,4 +1,4 @@
-# Trois Jours au Tribunal de la Grâce
+# Trois Jours au Tribunal Céleste
 
 # 1. Avant de commencer
 
@@ -7,7 +7,7 @@
 
 > Ces trois jours ne sont pas une procédure contre le diable, ni une technique qui force la main de Dieu. L'Écriture parle bien d'un trône, d'un Juge et de livres ouverts ; mais notre entrée ne se gagne pas : elle nous est donnée par le sang de Jésus, qui nous ouvre « une libre entrée dans le sanctuaire ». On ne vient donc pas crier plus fort que l'accusateur ; on vient se tenir du bon côté de la croix.
 >
-> Le mouvement est toujours le même, en six temps : on **entre par la louange**, on **met le sang de l'Agneau sur sa lignée**, on **déclare illégal** ce que l'ennemi prétend tenir — car l'acte qui nous condamnait a été cloué à la croix —, on **plaide sa cause** avec la Parole pour seul argument, on **laisse les anges exécuter** ce que Dieu a décidé, et l'on **reçoit et scelle** en rendant grâce. On ne se contente pas d'écarter le mal : on **détruit les œuvres du diable** — le Fils de Dieu a paru pour cela —, on fait **taire à jamais la bouche des accusateurs** et l'on renvoie sur eux ce qu'ils ont prononcé, et l'on **échange la loi de condamnation contre la loi de l'Esprit de vie**, qui délivre.
+> Le mouvement est toujours le même, en six temps : on **entre par la louange**, on **met le sang de l'Agneau sur sa lignée**, on **déclare illégal** ce que l'ennemi prétend tenir — car l'acte qui nous condamnait a été cloué à la croix —, on **plaide sa cause** avec la Parole pour seul argument, on **laisse les anges exécuter** ce que Dieu a décidé, et l'on **reçoit et scelle** en rendant grâce. On ne se contente pas d'écarter le mal : on **détruit les œuvres du diable** — le Fils de Dieu a paru pour cela —, on fait **taire à jamais la bouche des accusateurs** et l'on renvoie sur eux ce qu'ils ont prononcé, on **retourne l'accusation contre l'accusateur et ses complices** — eux qui accusaient deviennent les accusés devant le Juge —, et l'on **échange la loi de condamnation contre la loi de l'Esprit de vie**, qui délivre.
 >
 > On ne reste pas sur la défensive. On demande à Dieu de faire justice : qu'il renverse l'œuvre dressée contre nous, qu'il brise le bras du méchant, que le mal retombe sur celui qui l'a préparé, et que la fosse creusée reçoive son creuseur. On le déclare sans trembler, car la croix a déjà vaincu. Une seule limite, et elle n'a rien de défensif : la vengeance appartient à Dieu, non à nous — « À moi la vengeance, à moi la rétribution, dit le Seigneur. » On la lui remet, on ne se la fait pas, et l'on ne garde pas la haine. Qu'il brise l'adversaire ou qu'il le change, c'est son affaire ; dans les deux cas, le pouvoir de nuire est ôté. Tout cela dans la soumission à Dieu : « Soumettez-vous à Dieu ; résistez au diable, et il fuira. » C'est dans cet ordre, et pas dans l'autre.
 
@@ -148,9 +148,9 @@
 ### 14 h — Plaider ma cause
 *Rubrique : le temps central de ce deuxième jour ; on fait taire l'accusateur par la seule réponse qui le réduit au silence.*
 
-> Seigneur, l'accusateur a de quoi parler : il connaît mes fautes mieux que mes amis. Mais sa question — « qui accusera ? » — a déjà sa réponse : c'est toi qui justifies, et nul ne peut condamner celui pour qui Christ est mort, ressuscité, et intercède. Alors je ne me défends pas en niant ce que j'ai été ; je me tiens derrière Celui qui plaide pour moi à ta droite. *(Nomme ici l'affaire précise que tu plaides.)* Que toute accusation tombe devant cette intercession. Et que les bouches des accusateurs se taisent à jamais : que les lèvres menteuses deviennent muettes, et que ce qu'elles ont prononcé contre moi se retourne sur elles — la malédiction qu'elles aimaient retombant sur elles, la fosse qu'elles ont creusée les recevant. Je ne les frappe pas moi-même ; je te demande, toi, de les réduire au silence. Amen.
+> Seigneur, l'accusateur a de quoi parler : il connaît mes fautes mieux que mes amis. Mais sa question — « qui accusera ? » — a déjà sa réponse : c'est toi qui justifies, et nul ne peut condamner celui pour qui Christ est mort, ressuscité, et intercède. Alors je ne me défends pas en niant ce que j'ai été ; je me tiens derrière Celui qui plaide pour moi à ta droite. *(Nomme ici l'affaire précise que tu plaides.)* Que toute accusation tombe devant cette intercession. Et que les bouches des accusateurs se taisent à jamais : que les lèvres menteuses deviennent muettes, et que ce qu'elles ont prononcé contre moi se retourne sur elles — la malédiction qu'elles aimaient retombant sur elles, la fosse qu'elles ont creusée les recevant. Je ne les frappe pas moi-même ; je te demande, toi, de les réduire au silence. Et je retourne l'accusation : devant toi, Juge juste, j'accuse à mon tour l'accusateur et ses complices — tous ceux qui se sont ligués pour me perdre. Qu'un accusateur se tienne à leur droite ; que ce dont ils me chargeaient retombe sur leur tête ; et que ta sentence, non la mienne, les atteigne. Amen.
 
-*Source : composée pour ce fascicule, sur la trame de Romains 8, 33-34 ; des Psaumes 31, 64 et 109 ; et de Romains 12, 19.*
+*Source : composée pour ce fascicule, sur la trame de Romains 8, 33-34 ; des Psaumes 31, 64 et 109 ; d'Apocalypse 12, 10 ; et de Romains 12, 19.*
 
 > Qui accusera les élus de Dieu ? C'est Dieu qui justifie !  
 > Qui les condamnera ? Christ est mort ; bien plus, il est ressuscité,  
@@ -162,6 +162,11 @@
 > Qui parlent avec audace contre le juste !
 
 *Source : Psaume 31, 19, d'après Louis Segond 1910.*
+
+> Place-le sous l'autorité d'un méchant,  
+> Et qu'un accusateur se tienne à sa droite !
+
+*Source : Psaume 109, 6, d'après Louis Segond 1910.*
 
 ### 16 h — Relâcher les anges du service
 *Rubrique : debout, à voix basse ; on s'appuie sur l'ordre déjà donné par Dieu à ses anges.*
@@ -289,9 +294,9 @@
 ### Textes bibliques
 *Rubrique : édition retenue.*
 
-Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 24, 31, 34, 43, 91, 95, 100, 103, 118 ; Ésaïe 43, 26 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10.
+Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 24, 31, 34, 43, 91, 95, 100, 103, 109, 118 ; Ésaïe 43, 26 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2.
 
 ### Prières composées
 *Rubrique : ce qui n'est pas biblique dans ce fascicule.*
 
-Les prières des six temps, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.
+Les prières des six temps, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). Il retourne enfin l'accusation : devant le Juge, l'accusateur et ses complices, de plaignants, deviennent les accusés (Psaume 109, 6 ; Zacharie 3, 2 ; Apocalypse 12, 10). L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.

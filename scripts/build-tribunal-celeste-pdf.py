@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Construit le fascicule PDF « Trois Jours au Tribunal de la Grâce »
+"""Construit le fascicule PDF « Trois Jours au Tribunal Céleste »
 à partir du markdown, mis en page façon maison (A5, papier crème, cadre doré),
 avec couverture pleine page, sommaire paginé et numéros de page en pied.
 
@@ -8,7 +8,7 @@ des sections pour remplir le sommaire, la seconde produit le PDF final) ; les
 numéros de page sont ensuite estampés par PyMuPDF. Repli ReportLab si Chrome
 abandonne (sans sommaire paginé).
 
-Usage : python3 scripts/build-tribunal-grace-pdf.py [--out=chemin.pdf]
+Usage : python3 scripts/build-tribunal-celeste-pdf.py [--out=chemin.pdf]
 """
 import argparse
 import html
@@ -18,12 +18,12 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BOOK = ROOT / "Trois-Jours-au-Tribunal-de-la-Grace"
-STEM = "Trois-Jours-au-Tribunal-de-la-Grace"
+BOOK = ROOT / "Trois-Jours-au-Tribunal-Celeste"
+STEM = "Trois-Jours-au-Tribunal-Celeste"
 SRC = BOOK / f"{STEM}-FR.md"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
-TITLE = "Trois Jours au Tribunal de la Grâce"
+TITLE = "Trois Jours au Tribunal Céleste"
 SUB1 = "Office de trois jours — une halte toutes les deux heures"
 SUB2 = "Du côté de la grâce, sous l'intercession de Christ"
 
