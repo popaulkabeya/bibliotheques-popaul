@@ -13,20 +13,22 @@
 
 *Source : composé pour ce fascicule ; appuyé sur les Psaumes 7 et 35, Hébreux 10, 19 ; Daniel 7, 9-10 ; Colossiens 2, 14 ; Romains 12, 19 ; Jacques 4, 7.*
 
-### Les six temps du jour
-*Rubrique : l'horaire des trois jours — six haltes courtes, toutes les deux heures, de huit heures à dix-huit heures. Deux ou trois minutes suffisent ; ce qui compte, c'est de revenir.*
+### Les huit temps du jour
+*Rubrique : l'horaire des trois jours — une prière au lever, six haltes courtes toutes les deux heures de huit heures à dix-huit heures, et une prière au coucher. Deux ou trois minutes suffisent ; ce qui compte, c'est de revenir.*
 
+> **6 h** — Prière du matin : se présenter à l'aube.  
 > **8 h** — Entrer avec louange et action de grâce.  
 > **10 h** — Le sang de l'Agneau sur ma lignée.  
 > **12 h** — L'acte cloué à la croix : ce qui est illégal.  
 > **14 h** — Plaider ma cause.  
 > **16 h** — Relâcher les anges du service.  
-> **18 h** — Recevoir et sceller.
+> **18 h** — Recevoir et sceller.  
+> **22 h** — Prière de la nuit : sceller le jour et garder la veille.
 >
-> Chaque jour parcourt les six temps en entier. Le premier jour, on apprend la posture ; le deuxième, on plaide et l'on fait taire l'accusateur ; le troisième, on reçoit le verdict et l'on scelle. Si une halte tombe au mauvais moment, on la fait dès qu'on le peut, sans se troubler : la fidélité vaut mieux que l'exactitude.
+> Chaque jour s'ouvre au lever et se scelle au coucher ; entre les deux, on parcourt les six haltes en entier. Le premier jour, on apprend la posture ; le deuxième, on plaide et l'on fait taire l'accusateur ; le troisième, on reçoit le verdict et l'on scelle. Si une halte tombe au mauvais moment, on la fait dès qu'on le peut, sans se troubler : la fidélité vaut mieux que l'exactitude.
 
 ### Le décret de contre-accusation
-*Rubrique : à prononcer à chaque halte, les six fois du jour, après la prière du temps. C'est le fil qui tient les trois jours : à chaque passage, on retourne l'accusation.*
+*Rubrique : à prononcer à chaque halte de la journée, les six fois de huit heures à dix-huit heures, après la prière du temps. La prière du matin ouvre le jour, celle de la nuit le scelle. C'est le fil qui tient les trois jours : à chaque passage, on retourne l'accusation.*
 
 > Au nom de Jésus-Christ, et sur le fondement de la croix où les puissances ont été dépouillées et données en spectacle, je me tiens devant le tribunal céleste et je retourne l'accusation. J'accuse l'accusateur et tous ses complices, visibles et cachés. Qu'un accusateur se tienne à leur droite ; que ce dont ils me chargeaient retombe sur leur tête — comme le décret d'Haman retomba sur la sienne, et comme il fut pendu au bois qu'il avait dressé pour un autre ; que leurs bouches se taisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-même : je remets la sentence au Juge, dont le verdict est déjà prononcé en Christ. Il est accompli. Amen.
 
@@ -44,6 +46,20 @@
 
 
 # 2. Jour premier — Entrer et apprendre la posture
+
+### 6 h — Prière du matin : se présenter à l'aube
+*Rubrique : au lever, avant toute chose ; on se présente devant le Juge pour la journée, et l'on met le jour sous le sang.*
+
+> Seigneur, avant que le jour ne commence, je me lève et je me présente devant toi. Je ne cours pas d'abord à mes affaires : je viens me tenir dans ta cour, car c'est de toi que vient ma journée. Mets ce jour sous le sang de Jésus — mes pas, mes paroles, mon travail, les miens. Apprends-moi aujourd'hui à me tenir devant toi comme devant un Juge juste : sans me plaindre, sans trembler, dans la confiance. Que tes compassions, nouvelles ce matin, me précèdent partout où j'irai. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Lamentations 3, 22-23.*
+
+> Les bontés de l'Éternel ne sont pas épuisées,
+> Ses compassions ne sont pas à leur terme ;
+> Elles se renouvellent chaque matin.
+> Oh ! que ta fidélité est grande !
+
+*Source : Lamentations 3, 22-23, d'après Louis Segond 1910.*
 
 ### 8 h — Entrer avec louange et action de grâce
 *Rubrique : debout, un instant à l'écart ; on rend grâce avant de rien demander.*
@@ -120,8 +136,32 @@
 
 *Source : Jacques 4, 7, d'après Louis Segond 1910.*
 
+### 22 h — Prière de la nuit : sceller le jour et garder la veille
+*Rubrique : au coucher, lumière éteinte ; on scelle le jour écoulé et l'on confie la nuit à Celui qui ne dort pas.*
+
+> Seigneur, le premier jour s'achève. Ce qui a été ouvert aujourd'hui, scelle-le pour la nuit ; que l'obscurité ne serve pas à le refermer. Je remets ma veille à toi : garde ma maison, garde mon sommeil, garde ceux que j'aime. Que l'accusateur n'ait aucune audience pendant que je dors, car la cause est déjà devant toi. Je me couche en paix, parce que tu veilles — toi qui ne sommeilles ni ne dors. Rends-moi demain pour reprendre la posture. Amen.
+
+*Source : composée pour ce fascicule, sur la trame du Psaume 121.*
+
+> Voici, il ne sommeille ni ne dort,
+> Celui qui garde Israël.
+
+*Source : Psaume 121, 4, d'après Louis Segond 1910.*
+
 
 # 3. Jour deuxième — Plaider et faire taire l'accusateur
+
+### 6 h — Prière du matin : se lever pour plaider
+*Rubrique : au lever ; on se relève pour plaider, les compassions renouvelées.*
+
+> Seigneur, me voici de nouveau à l'aube, debout avant mon affaire. Hier j'ai appris à me tenir devant toi ; aujourd'hui je me lève pour plaider. Rassasie-moi dès ce matin de ta bonté, afin que ma journée tout entière parle de toi. Mets le sang de Jésus sur ce jour et sur ma lignée, et prépare ma bouche à exposer ma cause sans crainte. Que l'assurance d'être entendu vienne avant la première halte. Amen.
+
+*Source : composée pour ce fascicule, sur la trame du Psaume 90, 14.*
+
+> Rassasie-nous chaque matin de ta bonté,
+> Et nous serons toute notre vie dans la joie et l'allégresse !
+
+*Source : Psaume 90, 14, d'après Louis Segond 1910.*
 
 ### 8 h — Entrer avec louange et action de grâce
 *Rubrique : debout ; la louange monte avant la requête, comme hier, mais avec plus d'assurance.*
@@ -208,8 +248,32 @@
 
 *Source : Apocalypse 12, 10, d'après Louis Segond 1910.*
 
+### 22 h — Prière de la nuit : garder la nuit après le plaidoyer
+*Rubrique : au coucher ; après avoir plaidé et fait taire l'accusateur, on garde la nuit contre tout retour.*
+
+> Seigneur, j'ai plaidé aujourd'hui, et l'accusateur a été réduit au silence devant toi. Que la nuit ne lui rende pas la parole. Scelle ce que tu as fait, et garde-moi des terreurs de la nuit, de la flèche qui vole dans l'obscurité, de tout songe et de tout trouble envoyés pour défaire le jour. Je ne veille pas par mes forces : je me repose sous ton aile. Toi, veille à ma place, et que je me réveille demain pour recevoir. Amen.
+
+*Source : composée pour ce fascicule, sur la trame du Psaume 91.*
+
+> Tu ne craindras ni les terreurs de la nuit,
+> Ni la flèche qui vole de jour.
+
+*Source : Psaume 91, 5, d'après Louis Segond 1910.*
+
 
 # 4. Jour troisième — Recevoir le verdict et sceller
+
+### 6 h — Prière du matin : se lever pour recevoir
+*Rubrique : au lever du dernier jour ; on se lève pour recevoir le verdict, l'âme tournée vers Dieu dès l'aube.*
+
+> Seigneur, c'est le matin du troisième jour. Fais-moi dès l'aube entendre ta bonté, car je me confie en toi. Je ne me lève pas pour arracher quelque chose, mais pour recevoir ce que tu as déjà prononcé. Fais-moi connaître le chemin où je dois marcher, car j'élève vers toi mon âme. Mets ce dernier jour sous le sang, et conduis-moi jusqu'au scellement du soir. Amen.
+
+*Source : composée pour ce fascicule, sur la trame du Psaume 143, 8.*
+
+> Fais-moi dès le matin entendre ta bonté ! Car je me confie en toi.
+> Fais-moi connaître le chemin où je dois marcher ! Car j'élève à toi mon âme.
+
+*Source : Psaume 143, 8, d'après Louis Segond 1910.*
 
 ### 8 h — Entrer avec louange et action de grâce
 *Rubrique : debout ; on entre par les portes de la justice, non par effraction.*
@@ -289,6 +353,18 @@
 
 *Source : Éphésiens 1, 13, d'après Louis Segond 1910.*
 
+### 22 h — Prière de la nuit : le repos du verdict reçu
+*Rubrique : au coucher, tout à la fin du cycle ; on se couche dans la paix du verdict reçu.*
+
+> Seigneur, les trois jours sont accomplis et la cause est jugée. Je me couche sans crainte, car mon sommeil ne dépend plus de ce que font mes adversaires, mais de ce que tu as accompli. Ce que tu as scellé, aucun homme ne le descelle ; je le confie à la nuit sans inquiétude. Donne à ton bien-aimé le repos pendant son sommeil, et que je me réveille dans la paix de celui dont le procès est gagné d'avance en Christ. Il est accompli. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Proverbes 3, 24.*
+
+> Si tu te couches, tu seras sans crainte ;
+> Et quand tu seras couché, ton sommeil sera doux.
+
+*Source : Proverbes 3, 24, d'après Louis Segond 1910.*
+
 
 # 5. L'office bref des temps pressés
 
@@ -309,9 +385,9 @@
 ### Textes bibliques
 *Rubrique : édition retenue.*
 
-Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 24, 31, 34, 43, 91, 95, 100, 103, 109, 118 ; Ésaïe 43, 26 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25.
+Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 24, 31, 34, 43, 90, 91, 95, 100, 103, 109, 118, 121, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25.
 
 ### Prières composées
 *Rubrique : ce qui n'est pas biblique dans ce fascicule.*
 
-Les prières des six temps, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). Il retourne enfin l'accusation : devant le Juge, l'accusateur et ses complices, de plaignants, deviennent les accusés (Psaume 109, 6 ; Zacharie 3, 2 ; Apocalypse 12, 10 ; l'archétype en est le décret d'Haman retourné sur sa tête, Esther 7, 10 ; 9, 25) — repris en un bref décret de contre-accusation prononcé à chaque halte. L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.
+Les prières des temps du jour — du lever au coucher —, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). Il retourne enfin l'accusation : devant le Juge, l'accusateur et ses complices, de plaignants, deviennent les accusés (Psaume 109, 6 ; Zacharie 3, 2 ; Apocalypse 12, 10 ; l'archétype en est le décret d'Haman retourné sur sa tête, Esther 7, 10 ; 9, 25) — repris en un bref décret de contre-accusation prononcé à chaque halte. L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.
