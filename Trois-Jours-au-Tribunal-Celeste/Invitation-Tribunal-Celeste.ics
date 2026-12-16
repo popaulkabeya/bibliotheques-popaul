@@ -15,6 +15,39 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:tribunal-celeste-01@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261216T060000
+DTEND;TZID=Africa/Maputo:20261216T061500
+SUMMARY:🙏 Tribunal Céleste · 6 h — Prière du matin (Jour 1)
+DESCRIPTION:Première prière du jour. Le cycle : 6 h (matin) · 8–18 h
+  (les six haltes) · 22 h (nuit).\n\n6 h — Prière du matin : se prés
+ enter à l'aube. Au lever\, avant toute chose \; on se présente devant 
+ le Juge pour la journée\, et l'on met le jour sous le sang.\n\n« Seign
+ eur\, avant que le jour ne commence\, je me lève et je me présente dev
+ ant toi. Je ne cours pas d'abord à mes affaires : je viens me tenir dan
+ s ta cour\, car c'est de toi que vient ma journée. Mets ce jour sous le
+  sang de Jésus — mes pas\, mes paroles\, mon travail\, les miens. App
+ rends-moi aujourd'hui à me tenir devant toi comme devant un Juge juste 
+ : sans me plaindre\, sans trembler\, dans la confiance. Que tes compassi
+ ons\, nouvelles ce matin\, me précèdent partout où j'irai. Amen. »\n
+ \nParole — Lamentations 3\, 22-23 (LSG) : « Les bontés de l'Éternel
+  ne sont pas épuisées\, ses compassions ne sont pas à leur terme \; e
+ lles se renouvellent chaque matin. Oh ! que ta fidélité est grande ! 
+ »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 6 h — Prière du matin (Jour 1)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 6 h — Prière du matin (Jour 1)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-02@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261216T080000
 DTEND;TZID=Africa/Maputo:20261216T081500
 SUMMARY:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour 1)
@@ -58,7 +91,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-02@bibliotheque-spirituelle
+UID:tribunal-celeste-03@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261216T100000
 DTEND;TZID=Africa/Maputo:20261216T101500
@@ -100,7 +133,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-03@bibliotheque-spirituelle
+UID:tribunal-celeste-04@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261216T120000
 DTEND;TZID=Africa/Maputo:20261216T121500
@@ -148,7 +181,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-04@bibliotheque-spirituelle
+UID:tribunal-celeste-05@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261216T140000
 DTEND;TZID=Africa/Maputo:20261216T141500
@@ -188,7 +221,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-05@bibliotheque-spirituelle
+UID:tribunal-celeste-06@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261216T160000
 DTEND;TZID=Africa/Maputo:20261216T161500
@@ -227,7 +260,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-06@bibliotheque-spirituelle
+UID:tribunal-celeste-07@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261216T180000
 DTEND;TZID=Africa/Maputo:20261216T181500
@@ -266,7 +299,64 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-07@bibliotheque-spirituelle
+UID:tribunal-celeste-08@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261216T220000
+DTEND;TZID=Africa/Maputo:20261216T221500
+SUMMARY:🙏 Tribunal Céleste · 22 h — Prière de la nuit (Jour 1)
+DESCRIPTION:22 h — Prière de la nuit : sceller le jour et garder la ve
+ ille. Au coucher\, lumière éteinte \; on scelle le jour écoulé et l'
+ on confie la nuit à Celui qui ne dort pas.\n\n« Seigneur\, le premier 
+ jour s'achève. Ce qui a été ouvert aujourd'hui\, scelle-le pour la nu
+ it \; que l'obscurité ne serve pas à le refermer. Je remets ma veille 
+ à toi : garde ma maison\, garde mon sommeil\, garde ceux que j'aime. Qu
+ e l'accusateur n'ait aucune audience pendant que je dors\, car la cause 
+ est déjà devant toi. Je me couche en paix\, parce que tu veilles — t
+ oi qui ne sommeilles ni ne dors. Rends-moi demain pour reprendre la post
+ ure. Amen. »\n\nParole — Psaume 121\, 4 (LSG) : « Voici\, il ne somm
+ eille ni ne dort\, celui qui garde Israël. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 22 h — Prière de la nuit (Jour 1)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 22 h — Prière de la nuit (Jour 1)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-09@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261217T060000
+DTEND;TZID=Africa/Maputo:20261217T061500
+SUMMARY:🙏 Tribunal Céleste · 6 h — Prière du matin (Jour 2)
+DESCRIPTION:6 h — Prière du matin : se lever pour plaider. Au lever \;
+  on se relève pour plaider\, les compassions renouvelées.\n\n« Seigne
+ ur\, me voici de nouveau à l'aube\, debout avant mon affaire. Hier j'ai
+  appris à me tenir devant toi \; aujourd'hui je me lève pour plaider. 
+ Rassasie-moi dès ce matin de ta bonté\, afin que ma journée tout enti
+ ère parle de toi. Mets le sang de Jésus sur ce jour et sur ma lignée\
+ , et prépare ma bouche à exposer ma cause sans crainte. Que l'assuranc
+ e d'être entendu vienne avant la première halte. Amen. »\n\nParole 
+ — Psaume 90\, 14 (LSG) : « Rassasie-nous chaque matin de ta bonté\, 
+ et nous serons toute notre vie dans la joie et l'allégresse ! »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 6 h — Prière du matin (Jour 2)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 6 h — Prière du matin (Jour 2)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-10@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261217T080000
 DTEND;TZID=Africa/Maputo:20261217T081500
@@ -310,7 +400,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-08@bibliotheque-spirituelle
+UID:tribunal-celeste-11@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261217T100000
 DTEND;TZID=Africa/Maputo:20261217T101500
@@ -352,7 +442,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-09@bibliotheque-spirituelle
+UID:tribunal-celeste-12@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261217T120000
 DTEND;TZID=Africa/Maputo:20261217T121500
@@ -395,7 +485,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-10@bibliotheque-spirituelle
+UID:tribunal-celeste-13@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261217T140000
 DTEND;TZID=Africa/Maputo:20261217T142000
@@ -453,7 +543,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-11@bibliotheque-spirituelle
+UID:tribunal-celeste-14@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261217T160000
 DTEND;TZID=Africa/Maputo:20261217T161500
@@ -492,7 +582,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-12@bibliotheque-spirituelle
+UID:tribunal-celeste-15@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261217T180000
 DTEND;TZID=Africa/Maputo:20261217T181500
@@ -535,7 +625,65 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-13@bibliotheque-spirituelle
+UID:tribunal-celeste-16@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261217T220000
+DTEND;TZID=Africa/Maputo:20261217T221500
+SUMMARY:🙏 Tribunal Céleste · 22 h — Prière de la nuit (Jour 2)
+DESCRIPTION:22 h — Prière de la nuit : garder la nuit après le plaido
+ yer. Au coucher \; après avoir plaidé et fait taire l'accusateur\, on 
+ garde la nuit contre tout retour.\n\n« Seigneur\, j'ai plaidé aujourd'
+ hui\, et l'accusateur a été réduit au silence devant toi. Que la nuit
+  ne lui rende pas la parole. Scelle ce que tu as fait\, et garde-moi des
+  terreurs de la nuit\, de la flèche qui vole dans l'obscurité\, de tou
+ t songe et de tout trouble envoyés pour défaire le jour. Je ne veille 
+ pas par mes forces : je me repose sous ton aile. Toi\, veille à ma plac
+ e\, et que je me réveille demain pour recevoir. Amen. »\n\nParole — 
+ Psaume 91\, 5 (LSG) : « Tu ne craindras ni les terreurs de la nuit\, ni
+  la flèche qui vole de jour. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 22 h — Prière de la nuit (Jour 2)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 22 h — Prière de la nuit (Jour 2)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-17@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261218T060000
+DTEND;TZID=Africa/Maputo:20261218T061500
+SUMMARY:🙏 Tribunal Céleste · 6 h — Prière du matin (Jour 3)
+DESCRIPTION:6 h — Prière du matin : se lever pour recevoir. Au lever d
+ u dernier jour \; on se lève pour recevoir le verdict\, l'âme tournée
+  vers Dieu dès l'aube.\n\n« Seigneur\, c'est le matin du troisième jo
+ ur. Fais-moi dès l'aube entendre ta bonté\, car je me confie en toi. J
+ e ne me lève pas pour arracher quelque chose\, mais pour recevoir ce qu
+ e tu as déjà prononcé. Fais-moi connaître le chemin où je dois marc
+ her\, car j'élève vers toi mon âme. Mets ce dernier jour sous le sang
+ \, et conduis-moi jusqu'au scellement du soir. Amen. »\n\nParole — Ps
+ aume 143\, 8 (LSG) : « Fais-moi dès le matin entendre ta bonté ! Car 
+ je me confie en toi. Fais-moi connaître le chemin où je dois marcher !
+  Car j'élève à toi mon âme. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 6 h — Prière du matin (Jour 3)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 6 h — Prière du matin (Jour 3)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-18@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261218T080000
 DTEND;TZID=Africa/Maputo:20261218T081500
@@ -580,7 +728,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-14@bibliotheque-spirituelle
+UID:tribunal-celeste-19@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261218T100000
 DTEND;TZID=Africa/Maputo:20261218T101500
@@ -621,7 +769,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-15@bibliotheque-spirituelle
+UID:tribunal-celeste-20@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261218T120000
 DTEND;TZID=Africa/Maputo:20261218T121500
@@ -672,7 +820,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-16@bibliotheque-spirituelle
+UID:tribunal-celeste-21@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261218T140000
 DTEND;TZID=Africa/Maputo:20261218T141500
@@ -710,7 +858,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-17@bibliotheque-spirituelle
+UID:tribunal-celeste-22@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261218T160000
 DTEND;TZID=Africa/Maputo:20261218T161500
@@ -750,7 +898,7 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tribunal-celeste-18@bibliotheque-spirituelle
+UID:tribunal-celeste-23@bibliotheque-spirituelle
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Africa/Maputo:20261218T180000
 DTEND;TZID=Africa/Maputo:20261218T181500
@@ -789,6 +937,38 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 
  3 · fin du cycle)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-24@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261218T220000
+DTEND;TZID=Africa/Maputo:20261218T221500
+SUMMARY:🙏 Tribunal Céleste · 22 h — Prière de la nuit (Jour 3 · 
+ fin du cycle)
+DESCRIPTION:22 h — Prière de la nuit : le repos du verdict reçu. Au c
+ oucher\, tout à la fin du cycle \; on se couche dans la paix du verdict
+  reçu.\n\n« Seigneur\, les trois jours sont accomplis et la cause est 
+ jugée. Je me couche sans crainte\, car mon sommeil ne dépend plus de c
+ e que font mes adversaires\, mais de ce que tu as accompli. Ce que tu as
+  scellé\, aucun homme ne le descelle \; je le confie à la nuit sans in
+ quiétude. Donne à ton bien-aimé le repos pendant son sommeil\, et que
+  je me réveille dans la paix de celui dont le procès est gagné d'avan
+ ce en Christ. Il est accompli. Amen. »\n\nParole — Proverbes 3\, 24 (
+ LSG) : « Si tu te couches\, tu seras sans crainte \; et quand tu seras 
+ couché\, ton sommeil sera doux. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 22 h — Prière de la nuit (Jour 3
+  · fin du cycle)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 22 h — Prière de la nuit (Jour 3
+  · fin du cycle)
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
