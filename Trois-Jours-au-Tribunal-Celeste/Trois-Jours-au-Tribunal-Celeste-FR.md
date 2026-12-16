@@ -25,10 +25,10 @@
 > **18 h** — Recevoir et sceller.  
 > **22 h** — Prière de la nuit : sceller le jour et garder la veille.
 >
-> Chaque jour s'ouvre au lever et se scelle au coucher ; entre les deux, on parcourt les six haltes en entier. Le premier jour, on apprend la posture ; le deuxième, on plaide et l'on fait taire l'accusateur ; le troisième, on reçoit le verdict et l'on scelle. Si une halte tombe au mauvais moment, on la fait dès qu'on le peut, sans se troubler : la fidélité vaut mieux que l'exactitude.
+> Chaque jour s'ouvre au lever et se scelle au coucher ; entre les deux, on parcourt les six haltes en entier. À chaque halte de jour, après la prière, on prononce le décret, l'invocation de la justice de Dieu et la déclaration de la loi contraire à la condamnation. Le premier jour, on apprend la posture ; le deuxième, on plaide et l'on fait taire l'accusateur ; le troisième, on reçoit le verdict et l'on scelle. Si une halte tombe au mauvais moment, on la fait dès qu'on le peut, sans se troubler : la fidélité vaut mieux que l'exactitude.
 
 ### Le décret de contre-accusation
-*Rubrique : à prononcer à chaque halte de la journée, les six fois de huit heures à dix-huit heures, après la prière du temps. La prière du matin ouvre le jour, celle de la nuit le scelle. C'est le fil qui tient les trois jours : à chaque passage, on retourne l'accusation.*
+*Rubrique : à prononcer à chaque halte de la journée, les six fois de huit heures à dix-huit heures, après la prière du temps ; on enchaîne aussitôt l'invocation de la justice et la déclaration de la loi (ci-après). La prière du matin ouvre le jour, celle de la nuit le scelle. C'est le fil qui tient les trois jours : à chaque passage, on retourne l'accusation.*
 
 > Au nom de Jésus-Christ, et sur le fondement de la croix où les puissances ont été dépouillées et données en spectacle, je me tiens devant le tribunal céleste et je retourne l'accusation. J'accuse l'accusateur et tous ses complices, visibles et cachés. Qu'un accusateur se tienne à leur droite ; que ce dont ils me chargeaient retombe sur leur tête — comme le décret d'Haman retomba sur la sienne, et comme il fut pendu au bois qu'il avait dressé pour un autre ; que leurs bouches se taisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-même : je remets la sentence au Juge, dont le verdict est déjà prononcé en Christ. Il est accompli. Amen.
 
@@ -43,6 +43,32 @@
 *Source : Esther 9, 25, d'après Louis Segond 1910.*
 
 *Source : composé pour ce fascicule.*
+
+### L'invocation de la justice de Dieu
+*Rubrique : à prononcer à chaque halte de jour, aussitôt après le décret. On ne réclame pas vengeance : on fait appel au Juge juste pour qu'il tranche.*
+
+> Dieu juste Juge, toi qui sondes les cœurs et qui fais droit à l'affligé, je fais appel à ta justice. Lève-toi, juge ma cause et tranche en faveur de ce qui est droit. Fais paraître ma justice comme la lumière, et mon droit comme le soleil à son midi. Ne tarde pas à faire justice à ton élu qui crie vers toi jour et nuit ; que ta sentence, et non celle des hommes ni de l'accusateur, prévale sur moi et sur les miens. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Psaumes 7, 12 ; 37, 6 ; et de Luc 18, 7-8.*
+
+> Dieu est un juste juge, Dieu s'irrite en tout temps.
+
+*Source : Psaume 7, 12, d'après Louis Segond 1910.*
+
+> Il fera paraître ta justice comme la lumière, et ton droit comme le soleil à son midi.
+
+*Source : Psaume 37, 6, d'après Louis Segond 1910.*
+
+### La déclaration de la loi contraire à la condamnation
+*Rubrique : à prononcer aussitôt après l'invocation de la justice. On proclame la loi qui annule la condamnation.*
+
+> Et je déclare sur ma vie la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi de la loi du péché et de la mort. Là où une loi de condamnation me retenait — malédiction, blocage, sentence portée contre moi —, je proclame qu'il n'y a maintenant aucune condamnation pour ceux qui sont en Jésus-Christ. Ce que la condamnation prononçait, la loi de la vie l'annule ; la délivrance l'emporte sur la mort. Il est accompli. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Romains 8, 1-2.*
+
+> Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ… En effet, la loi de l'esprit de vie en Jésus-Christ m'a affranchi de la loi du péché et de la mort.
+
+*Source : Romains 8, 1-2, d'après Louis Segond 1910.*
 
 
 # 2. Jour premier — Entrer et apprendre la posture
@@ -385,9 +411,9 @@
 ### Textes bibliques
 *Rubrique : édition retenue.*
 
-Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 24, 31, 34, 43, 90, 91, 95, 100, 103, 109, 118, 121, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25.
+Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 24, 31, 34, 37, 43, 90, 91, 95, 100, 103, 109, 118, 121, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25.
 
 ### Prières composées
 *Rubrique : ce qui n'est pas biblique dans ce fascicule.*
 
-Les prières des temps du jour — du lever au coucher —, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). Il retourne enfin l'accusation : devant le Juge, l'accusateur et ses complices, de plaignants, deviennent les accusés (Psaume 109, 6 ; Zacharie 3, 2 ; Apocalypse 12, 10 ; l'archétype en est le décret d'Haman retourné sur sa tête, Esther 7, 10 ; 9, 25) — repris en un bref décret de contre-accusation prononcé à chaque halte. L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.
+Les prières des temps du jour — du lever au coucher —, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). Il retourne enfin l'accusation : devant le Juge, l'accusateur et ses complices, de plaignants, deviennent les accusés (Psaume 109, 6 ; Zacharie 3, 2 ; Apocalypse 12, 10 ; l'archétype en est le décret d'Haman retourné sur sa tête, Esther 7, 10 ; 9, 25) — repris en un bref décret de contre-accusation prononcé à chaque halte, suivi d'une invocation de la justice de Dieu (Psaumes 7 et 37 ; Luc 18, 7-8) et d'une déclaration de la loi de l'Esprit de vie contre la loi de condamnation (Romains 8, 1-2). L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.
