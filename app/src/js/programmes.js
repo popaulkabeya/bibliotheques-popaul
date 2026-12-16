@@ -102,6 +102,8 @@ const RE_A_DIRE = /^(Pri[èe]re|Décret|Déclaration|Verset)\b/i;
 /** Une prière brève répétée à heures fixes : elle devient plusieurs séances dans la journée. */
 const RE_DEUX_HEURES = /deux\s+heures/i;
 const HEURES_DEUX = ['08:00', '10:00', '14:00', '16:00', '18:00', '20:00'];
+/** Un intitulé qui commence par une heure explicite (« 8 h — … », « 14 h 30 … ») fixe lui-même sa séance. */
+const RE_HEURE = /^(\d{1,2})\s*h(?:\s*(\d{2}))?\b/i;
 /** Sections « jour » factices (formes ou variantes) à écarter du calendrier des jours. */
 const RE_PAS_UN_JOUR = /intensit/i;
 
@@ -135,7 +137,7 @@ export function modeleDepuisLivret(bookId, debut) {
     const passage = entrees.filter((e) => !RE_A_DIRE.test(e.title)).slice(0, 2)
       .map((e) => e.title).join(' · ');
     const prises = new Set();
-    for (const e of entrees.filter((e) => RE_PRIERE.test(e.title) || RE_DEUX_HEURES.test(e.title))) {
+    for (const e of entrees.filter((e) => RE_PRIERE.test(e.title) || RE_DEUX_HEURES.test(e.title) || RE_HEURE.test(e.title))) {
       // Prière brève répétée toutes les deux heures : une séance par créneau.
       if (RE_DEUX_HEURES.test(e.title)) {
         for (const h of HEURES_DEUX) {
@@ -149,7 +151,8 @@ export function modeleDepuisLivret(bookId, debut) {
         }
         continue;
       }
-      let h = heureDe(e.title, nuit ? '21:00' : '06:00');
+      const mh = e.title.match(RE_HEURE);
+      let h = mh ? `${pad(+mh[1])}:${mh[2] || '00'}` : heureDe(e.title, nuit ? '21:00' : '06:00');
       while (prises.has(h)) {   // même heure déjà prise : on décale d'un quart d'heure
         const [hh, mm] = h.split(':').map(Number);
         h = `${pad(hh + (mm >= 45 ? 1 : 0))}:${pad((mm + 15) % 60)}`;

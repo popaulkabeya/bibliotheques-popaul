@@ -1,0 +1,795 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bibliotheque Spirituelle//Tribunal Celeste//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Africa/Maputo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0200
+TZNAME:CAT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:tribunal-celeste-01@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261216T080000
+DTEND;TZID=Africa/Maputo:20261216T081500
+SUMMARY:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour 1)
+DESCRIPTION:Jour 1 — Tribunal Céleste. Les six haltes d'aujourd'hui : 
+ 8 h louange · 10 h le sang de l'Agneau sur ma lignée · 12 h l'acte cl
+ oué à la croix · 14 h plaider ma cause · 16 h relâcher les anges ·
+  18 h recevoir et sceller.\n\n8 h — Entrer avec louange et action de g
+ râce. Debout\, un instant à l'écart \; on rend grâce avant de rien d
+ emander.\n\n« Seigneur\, avant d'exposer quoi que ce soit\, je commence
+  par te bénir. Je n'entre pas dans ta présence en plaignant mon sort\,
+  mais en reconnaissant qui tu es : juste\, bon\, et attentif à ceux qui
+  crient vers toi. Merci pour la croix\, merci pour le sang qui m'ouvre l
+ a porte\, merci de m'entendre ce matin alors que je n'ai aucun mérite 
+ à faire valoir. Je pose ma cause plus tard \; pour l'instant\, je te lo
+ ue. Que cette louange soit elle-même ma première défense. Amen. »\n\
+ nParole — Psaume 100\, 4 (LSG) : « Entrez dans ses portes avec des lo
+ uanges\, dans ses parvis avec des cantiques ! Célébrez-le\, bénissez 
+ son nom ! »\n\nDécret de contre-accusation (à prononcer après la pri
+ ère) : « Au nom de Jésus-Christ\, et sur le fondement de la croix où
+  les puissances ont été dépouillées et données en spectacle\, je me
+  tiens devant le tribunal céleste et je retourne l'accusation. J'accuse
+  l'accusateur et tous ses complices\, visibles et cachés. Qu'un accusat
+ eur se tienne à leur droite \; que ce dont ils me chargeaient retombe s
+ ur leur tête — comme le décret d'Haman retomba sur la sienne\, et co
+ mme il fut pendu au bois qu'il avait dressé pour un autre \; que leurs 
+ bouches se taisent et que leurs œuvres s'effondrent. Je ne me venge pas
+  moi-même : je remets la sentence au Juge\, dont le verdict est déjà 
+ prononcé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour
+  1)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour
+  1)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-02@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261216T100000
+DTEND;TZID=Africa/Maputo:20261216T101500
+SUMMARY:🙏 Tribunal Céleste · 10 h — Le sang de l'Agneau sur ma lig
+ née (Jour 1)
+DESCRIPTION:10 h — Le sang de l'Agneau sur ma lignée. En silence\, pos
+ ément \; on applique le sang là où le passé parle contre nous.\n\n«
+  Seigneur\, il y a dans mon sang et dans l'histoire de ma famille des po
+ rtes que je n'ai pas ouvertes moi-même\, et par lesquelles le mal a lon
+ gtemps eu accès. Je ne viens pas les traiter avec mes forces\, mais par
+  le sang de Jésus ton Fils\, qui me purifie de tout péché. Que ce san
+ g parle pour moi là où le passé parle contre moi. Je le pose sur ma v
+ ie\, sur mon nom\, sur ma maison\, sur les miens. Ce qui a été lié pa
+ r une faute ancienne\, que le sang de l'Agneau le délie. Amen. »\n\nPa
+ role — 1 Jean 1\, 7 (LSG) : « Le sang de Jésus son Fils nous purifie
+  de tout péché. »\n\nDécret de contre-accusation (à prononcer aprè
+ s la prière) : « Au nom de Jésus-Christ\, et sur le fondement de la c
+ roix où les puissances ont été dépouillées et données en spectacle
+ \, je me tiens devant le tribunal céleste et je retourne l'accusation. 
+ J'accuse l'accusateur et tous ses complices\, visibles et cachés. Qu'un
+  accusateur se tienne à leur droite \; que ce dont ils me chargeaient r
+ etombe sur leur tête — comme le décret d'Haman retomba sur la sienne
+ \, et comme il fut pendu au bois qu'il avait dressé pour un autre \; qu
+ e leurs bouches se taisent et que leurs œuvres s'effondrent. Je ne me v
+ enge pas moi-même : je remets la sentence au Juge\, dont le verdict est
+  déjà prononcé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 10 h — Le sang de l'Agneau sur ma
+  lignée (Jour 1)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 10 h — Le sang de l'Agneau sur ma
+  lignée (Jour 1)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-03@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261216T120000
+DTEND;TZID=Africa/Maputo:20261216T121500
+SUMMARY:🙏 Tribunal Céleste · 12 h — L'acte cloué à la croix (Jou
+ r 1)
+DESCRIPTION:12 h — L'acte cloué à la croix : ce qui est illégal. À 
+ la mi-journée\, cinq minutes à l'écart \; debout si possible.\n\n« S
+ eigneur\, l'acte qui me condamnait\, celui dont les clauses servaient à
+  me retenir\, tu l'as effacé et cloué à la croix. Ce que l'ennemi pr
+ étend donc exercer contre moi n'a plus de titre : c'est sans fondement\
+ , puisque le document a été annulé par le sang. Je le déclare devant
+  toi\, non contre toi : toute prétention de l'accusateur sur ma vie est
+  illégale\, car Christ a payé et Christ a triomphé. Je ne négocie pa
+ s avec ce qui a déjà perdu son droit. Et puisque le Fils de Dieu a par
+ u pour détruire les œuvres du diable\, je demande qu'elles soient dét
+ ruites en moi et dans ma maison — non masquées ni suspendues\, mais d
+ étruites\, comme la croix a détruit l'acte qui me condamnait. Amen. »
+ \n\nParole — Colossiens 2\, 14 (LSG) : « Il a effacé l'acte dont les
+  ordonnances nous condamnaient et qui subsistait contre nous\, et il l'a
+  détruit en le clouant à la croix. »\n\nParole — 1 Jean 3\, 8 (LSG)
+  : « Le Fils de Dieu a paru afin de détruire les œuvres du diable. »
+ \n\nDécret de contre-accusation (à prononcer après la prière) : « A
+ u nom de Jésus-Christ\, et sur le fondement de la croix où les puissan
+ ces ont été dépouillées et données en spectacle\, je me tiens devan
+ t le tribunal céleste et je retourne l'accusation. J'accuse l'accusateu
+ r et tous ses complices\, visibles et cachés. Qu'un accusateur se tienn
+ e à leur droite \; que ce dont ils me chargeaient retombe sur leur têt
+ e — comme le décret d'Haman retomba sur la sienne\, et comme il fut p
+ endu au bois qu'il avait dressé pour un autre \; que leurs bouches se t
+ aisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-même :
+  je remets la sentence au Juge\, dont le verdict est déjà prononcé en
+  Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 12 h — L'acte cloué à la croix 
+ (Jour 1)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 12 h — L'acte cloué à la croix 
+ (Jour 1)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-04@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261216T140000
+DTEND;TZID=Africa/Maputo:20261216T141500
+SUMMARY:🙏 Tribunal Céleste · 14 h — Plaider ma cause (Jour 1)
+DESCRIPTION:14 h — Plaider ma cause. Assis ou debout \; on expose à Di
+ eu la situation précise\, avec la Parole pour seul argument.\n\n« Seig
+ neur\, tu es un juste juge\, et je te remets ma cause telle qu'elle est 
+ — sans l'enfler et sans la cacher. (Nomme ici précisément ce que tu 
+ portes : le blocage\, l'accusation\, la porte fermée\, la maladie\, le 
+ besoin.) Je ne plaide pas par mes larmes ni par mes mérites\, mais par 
+ ce que tu as dit. Défends ma cause\, toi qui connais le fond que les ho
+ mmes ne voient pas. Rends-moi justice\, non selon ce qu'on dit de moi\, 
+ mais selon la vérité. Amen. »\n\nParole — Psaume 43\, 1 (LSG) : « 
+ Rends-moi justice\, ô Dieu\, défends ma cause contre une nation infid
+ èle ! Délivre-moi des hommes de fraude et d'iniquité ! »\n\nDécret 
+ de contre-accusation (à prononcer après la prière) : « Au nom de Jé
+ sus-Christ\, et sur le fondement de la croix où les puissances ont ét
+ é dépouillées et données en spectacle\, je me tiens devant le tribun
+ al céleste et je retourne l'accusation. J'accuse l'accusateur et tous s
+ es complices\, visibles et cachés. Qu'un accusateur se tienne à leur d
+ roite \; que ce dont ils me chargeaient retombe sur leur tête — comme
+  le décret d'Haman retomba sur la sienne\, et comme il fut pendu au boi
+ s qu'il avait dressé pour un autre \; que leurs bouches se taisent et q
+ ue leurs œuvres s'effondrent. Je ne me venge pas moi-même : je remets 
+ la sentence au Juge\, dont le verdict est déjà prononcé en Christ. Il
+  est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 14 h — Plaider ma cause (Jour 1)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 14 h — Plaider ma cause (Jour 1)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-05@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261216T160000
+DTEND;TZID=Africa/Maputo:20261216T161500
+SUMMARY:🙏 Tribunal Céleste · 16 h — Relâcher les anges (Jour 1)
+DESCRIPTION:16 h — Relâcher les anges du service. Debout\, à voix bas
+ se \; on ne commande pas à Dieu\, on s'accorde à sa parole déjà donn
+ ée.\n\n« Seigneur\, tu as des messagers puissants qui exécutent tes o
+ rdres et obéissent à la voix de ta parole. Je ne leur commande pas : c
+ 'est à toi que je demande de les envoyer\, selon ta volonté\, là où 
+ ma cause a été remise. Que ta parole parte en avant de moi \; que tes 
+ anges campent autour de moi et arrachent au danger ce qui m'est confié.
+  Ce que tu as décidé\, fais-le exécuter en ton temps. Amen. »\n\nPar
+ ole — Psaume 34\, 8 (LSG) : « L'ange de l'Éternel campe autour de ce
+ ux qui le craignent\, et il les arrache au danger. »\n\nDécret de cont
+ re-accusation (à prononcer après la prière) : « Au nom de Jésus-Chr
+ ist\, et sur le fondement de la croix où les puissances ont été dépo
+ uillées et données en spectacle\, je me tiens devant le tribunal céle
+ ste et je retourne l'accusation. J'accuse l'accusateur et tous ses compl
+ ices\, visibles et cachés. Qu'un accusateur se tienne à leur droite \;
+  que ce dont ils me chargeaient retombe sur leur tête — comme le déc
+ ret d'Haman retomba sur la sienne\, et comme il fut pendu au bois qu'il 
+ avait dressé pour un autre \; que leurs bouches se taisent et que leurs
+  œuvres s'effondrent. Je ne me venge pas moi-même : je remets la sente
+ nce au Juge\, dont le verdict est déjà prononcé en Christ. Il est acc
+ ompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 16 h — Relâcher les anges (Jour 1)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 16 h — Relâcher les anges (Jour 1)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-06@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261216T180000
+DTEND;TZID=Africa/Maputo:20261216T181500
+SUMMARY:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 1)
+DESCRIPTION:18 h — Recevoir et sceller. Assis\, avant de quitter la jou
+ rnée \; on reçoit comme déjà donné\, et l'on scelle par la reconnai
+ ssance.\n\n« Seigneur\, la journée s'achève et je ne repars pas les m
+ ains vides. Je reçois ce que tu accordes comme un décret déjà signé
+ \, même si je n'en vois pas encore l'effet. Scelle ce qui a été ouver
+ t aujourd'hui\, que rien ne le referme. Je me soumets de nouveau à toi\
+ , et je résiste à l'ennemi dans cette assurance : il fuit\, non devant
+  moi\, mais devant toi en moi. Garde-moi cette nuit\, et rends-moi demai
+ n pour recommencer. Amen. »\n\nParole — Jacques 4\, 7 (LSG) : « Soum
+ ettez-vous donc à Dieu \; résistez au diable\, et il fuira loin de vou
+ s. »\n\nDécret de contre-accusation (à prononcer après la prière) :
+  « Au nom de Jésus-Christ\, et sur le fondement de la croix où les pu
+ issances ont été dépouillées et données en spectacle\, je me tiens 
+ devant le tribunal céleste et je retourne l'accusation. J'accuse l'accu
+ sateur et tous ses complices\, visibles et cachés. Qu'un accusateur se 
+ tienne à leur droite \; que ce dont ils me chargeaient retombe sur leur
+  tête — comme le décret d'Haman retomba sur la sienne\, et comme il 
+ fut pendu au bois qu'il avait dressé pour un autre \; que leurs bouches
+  se taisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-m
+ ême : je remets la sentence au Juge\, dont le verdict est déjà pronon
+ cé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 1)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 1)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-07@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261217T080000
+DTEND;TZID=Africa/Maputo:20261217T081500
+SUMMARY:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour 2)
+DESCRIPTION:Jour 2 — plaider et faire taire l'accusateur. Les six halte
+ s d'aujourd'hui : 8 h louange · 10 h le sang de l'Agneau sur ma lignée
+  · 12 h l'acte cloué à la croix · 14 h plaider ma cause (temps centr
+ al) · 16 h relâcher les anges · 18 h recevoir et sceller.\n\n8 h — 
+ Entrer avec louange et action de grâce. Debout \; la louange monte avan
+ t la requête\, avec plus d'assurance qu'hier.\n\n« Seigneur\, j'avance
+  au-devant de toi avec des louanges. Hier tu m'as reçu \; aujourd'hui j
+ e sais mieux à qui je parle. Je te bénis avant de rien dire de mon aff
+ aire\, parce que la reconnaissance met mon cœur à la bonne place : non
+  celle du plaignant inquiet\, mais celle de l'enfant qui sait son Père 
+ juste. Que mon chant fasse reculer l'angoisse avant que je n'ouvre mon d
+ ossier. Amen. »\n\nParole — Psaume 95\, 2 (LSG) : « Allons au-devant
+  de lui avec des louanges\, faisons retentir des cantiques en son honneu
+ r ! »\n\nDécret de contre-accusation (à prononcer après la prière) 
+ : « Au nom de Jésus-Christ\, et sur le fondement de la croix où les p
+ uissances ont été dépouillées et données en spectacle\, je me tiens
+  devant le tribunal céleste et je retourne l'accusation. J'accuse l'acc
+ usateur et tous ses complices\, visibles et cachés. Qu'un accusateur se
+  tienne à leur droite \; que ce dont ils me chargeaient retombe sur leu
+ r tête — comme le décret d'Haman retomba sur la sienne\, et comme il
+  fut pendu au bois qu'il avait dressé pour un autre \; que leurs bouche
+ s se taisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-m
+ ême : je remets la sentence au Juge\, dont le verdict est déjà pronon
+ cé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour
+  2)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour
+  2)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-08@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261217T100000
+DTEND;TZID=Africa/Maputo:20261217T101500
+SUMMARY:🙏 Tribunal Céleste · 10 h — Le sang de l'Agneau sur ma lig
+ née (Jour 2)
+DESCRIPTION:10 h — Le sang de l'Agneau sur ma lignée. En silence \; au
+ jourd'hui on se souvient que c'est par ce sang que l'on vainc.\n\n« Sei
+ gneur\, ce n'est ni par mon intelligence ni par ma force que je tiens\, 
+ mais par le sang de l'Agneau et par la parole de mon témoignage. Je rem
+ ets ce sang sur ma lignée\, sur ce qui en moi a servi de prise à l'enn
+ emi\, sur les habitudes et les hontes que je traîne. Ce sang a plus d'a
+ utorité que toute accusation portée contre moi. Par lui\, je ne suis p
+ lus défini par mon passé\, mais par le prix qui a été payé pour moi
+ . Amen. »\n\nParole — Apocalypse 12\, 11 (LSG) : « Ils l'ont vaincu 
+ à cause du sang de l'agneau et à cause de la parole de leur témoignag
+ e. »\n\nDécret de contre-accusation (à prononcer après la prière) :
+  « Au nom de Jésus-Christ\, et sur le fondement de la croix où les pu
+ issances ont été dépouillées et données en spectacle\, je me tiens 
+ devant le tribunal céleste et je retourne l'accusation. J'accuse l'accu
+ sateur et tous ses complices\, visibles et cachés. Qu'un accusateur se 
+ tienne à leur droite \; que ce dont ils me chargeaient retombe sur leur
+  tête — comme le décret d'Haman retomba sur la sienne\, et comme il 
+ fut pendu au bois qu'il avait dressé pour un autre \; que leurs bouches
+  se taisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-m
+ ême : je remets la sentence au Juge\, dont le verdict est déjà pronon
+ cé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 10 h — Le sang de l'Agneau sur ma
+  lignée (Jour 2)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 10 h — Le sang de l'Agneau sur ma
+  lignée (Jour 2)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-09@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261217T120000
+DTEND;TZID=Africa/Maputo:20261217T121500
+SUMMARY:🙏 Tribunal Céleste · 12 h — L'acte cloué à la croix (Jou
+ r 2)
+DESCRIPTION:12 h — L'acte cloué à la croix : la défaite publique des
+  puissances. À la mi-journée\, cinq minutes à l'écart.\n\n« Seigneu
+ r\, à la croix tu n'as pas seulement effacé l'acte : tu as dépouillé
+  les dominations et les autorités\, et tu les as données en spectacle\
+ , triomphant d'elles ouvertement. Ce qui me combat n'est donc pas un pou
+ voir intact : c'est un pouvoir déjà vaincu\, qui agit comme s'il ignor
+ ait sa propre défaite. Je refuse de traiter en vainqueur ce que la croi
+ x a mis à nu. Ce qui prétend me dominer est illégal\, car Christ a tr
+ iomphé. Amen. »\n\nParole — Colossiens 2\, 15 (LSG) : « Il a dépou
+ illé les dominations et les autorités\, et les a livrées publiquement
+  en spectacle\, en triomphant d'elles par la croix. »\n\nDécret de con
+ tre-accusation (à prononcer après la prière) : « Au nom de Jésus-Ch
+ rist\, et sur le fondement de la croix où les puissances ont été dép
+ ouillées et données en spectacle\, je me tiens devant le tribunal cél
+ este et je retourne l'accusation. J'accuse l'accusateur et tous ses comp
+ lices\, visibles et cachés. Qu'un accusateur se tienne à leur droite \
+ ; que ce dont ils me chargeaient retombe sur leur tête — comme le dé
+ cret d'Haman retomba sur la sienne\, et comme il fut pendu au bois qu'il
+  avait dressé pour un autre \; que leurs bouches se taisent et que leur
+ s œuvres s'effondrent. Je ne me venge pas moi-même : je remets la sent
+ ence au Juge\, dont le verdict est déjà prononcé en Christ. Il est ac
+ compli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 12 h — L'acte cloué à la croix 
+ (Jour 2)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 12 h — L'acte cloué à la croix 
+ (Jour 2)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-10@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261217T140000
+DTEND;TZID=Africa/Maputo:20261217T142000
+SUMMARY:🙏 Tribunal Céleste · 14 h — Plaider et accuser l'accusateu
+ r (Jour 2)
+DESCRIPTION:14 h — Plaider ma cause (temps central). On fait taire l'ac
+ cusateur par la seule réponse qui le réduit au silence\, et l'on retou
+ rne l'accusation.\n\n« Seigneur\, l'accusateur a de quoi parler : il co
+ nnaît mes fautes mieux que mes amis. Mais sa question — « qui accuse
+ ra ? » — a déjà sa réponse : c'est toi qui justifies\, et nul ne p
+ eut condamner celui pour qui Christ est mort\, ressuscité\, et intercè
+ de. Alors je ne me défends pas en niant ce que j'ai été \; je me tien
+ s derrière Celui qui plaide pour moi à ta droite. (Nomme ici l'affaire
+  précise que tu plaides.) Que toute accusation tombe devant cette inter
+ cession. Et que les bouches des accusateurs se taisent à jamais : que l
+ es lèvres menteuses deviennent muettes\, et que ce qu'elles ont prononc
+ é contre moi se retourne sur elles — la malédiction qu'elles aimaien
+ t retombant sur elles\, la fosse qu'elles ont creusée les recevant. Je 
+ ne les frappe pas moi-même \; je te demande\, toi\, de les réduire au 
+ silence. Et je retourne l'accusation : devant toi\, Juge juste\, j'accus
+ e à mon tour l'accusateur et ses complices — tous ceux qui se sont li
+ gués pour me perdre. Qu'un accusateur se tienne à leur droite \; que c
+ e dont ils me chargeaient retombe sur leur tête \; et que ta sentence\,
+  non la mienne\, les atteigne. Amen. »\n\nParole — Romains 8\, 33-34 
+ (LSG) : « Qui accusera les élus de Dieu ? C'est Dieu qui justifie ! Qu
+ i les condamnera ? Christ est mort \; bien plus\, il est ressuscité\, i
+ l est à la droite de Dieu\, et il intercède pour nous ! »\n\nParole 
+ — Psaume 31\, 19 (LSG) : « Qu'elles deviennent muettes\, les lèvres 
+ menteuses\, qui parlent avec audace contre le juste ! »\n\nParole — P
+ saume 109\, 6 (LSG) : « Place-le sous l'autorité d'un méchant\, et qu
+ 'un accusateur se tienne à sa droite ! »\n\nDécret de contre-accusati
+ on (à prononcer après la prière) : « Au nom de Jésus-Christ\, et su
+ r le fondement de la croix où les puissances ont été dépouillées et
+  données en spectacle\, je me tiens devant le tribunal céleste et je r
+ etourne l'accusation. J'accuse l'accusateur et tous ses complices\, visi
+ bles et cachés. Qu'un accusateur se tienne à leur droite \; que ce don
+ t ils me chargeaient retombe sur leur tête — comme le décret d'Haman
+  retomba sur la sienne\, et comme il fut pendu au bois qu'il avait dress
+ é pour un autre \; que leurs bouches se taisent et que leurs œuvres s'
+ effondrent. Je ne me venge pas moi-même : je remets la sentence au Juge
+ \, dont le verdict est déjà prononcé en Christ. Il est accompli. Amen
+ . »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 14 h — Plaider et accuser l'accus
+ ateur (Jour 2)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 14 h — Plaider et accuser l'accus
+ ateur (Jour 2)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-11@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261217T160000
+DTEND;TZID=Africa/Maputo:20261217T161500
+SUMMARY:🙏 Tribunal Céleste · 16 h — Relâcher les anges (Jour 2)
+DESCRIPTION:16 h — Relâcher les anges du service. Debout\, à voix bas
+ se \; on s'appuie sur l'ordre déjà donné par Dieu à ses anges.\n\n«
+  Seigneur\, tes anges sont puissants en force et exécutent tes ordres e
+ n obéissant à la voix de ta parole. Fais donc partir ta parole sur mon
+  affaire\, et qu'elle soit exécutée. Je ne lance pas d'ordre de ma pro
+ pre autorité \; je me range sous la tienne\, et je demande que ce que t
+ u as dit soit accompli. Qu'au-dessus des manœuvres que je ne vois pas\,
+  tes messagers fassent ce que tu commandes. Amen. »\n\nParole — Psaum
+ e 103\, 20 (LSG) : « Bénissez l'Éternel\, vous ses anges\, qui êtes 
+ puissants en force\, et qui exécutez ses ordres\, en obéissant à la v
+ oix de sa parole ! »\n\nDécret de contre-accusation (à prononcer apr
+ ès la prière) : « Au nom de Jésus-Christ\, et sur le fondement de la
+  croix où les puissances ont été dépouillées et données en spectac
+ le\, je me tiens devant le tribunal céleste et je retourne l'accusation
+ . J'accuse l'accusateur et tous ses complices\, visibles et cachés. Qu'
+ un accusateur se tienne à leur droite \; que ce dont ils me chargeaient
+  retombe sur leur tête — comme le décret d'Haman retomba sur la sien
+ ne\, et comme il fut pendu au bois qu'il avait dressé pour un autre \; 
+ que leurs bouches se taisent et que leurs œuvres s'effondrent. Je ne me
+  venge pas moi-même : je remets la sentence au Juge\, dont le verdict e
+ st déjà prononcé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 16 h — Relâcher les anges (Jour 2)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 16 h — Relâcher les anges (Jour 2)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-12@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261217T180000
+DTEND;TZID=Africa/Maputo:20261217T181500
+SUMMARY:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 2)
+DESCRIPTION:18 h — Recevoir et sceller. Assis\, avant de quitter la jou
+ rnée \; on scelle en se rappelant que l'accusateur a été précipité.
+ \n\n« Seigneur\, l'accusateur de mes frères\, celui qui accuse jour et
+  nuit\, a été précipité : sa place n'est plus au-dessus de moi. Je r
+ eçois ce que tu as fait aujourd'hui et je le scelle dans l'action de gr
+ âce. Et je te demande justice : que l'œuvre dressée contre moi s'effo
+ ndre\, que le conseil tenu dans l'ombre se défasse\, que le mal prépar
+ é retombe sur celui qui l'a préparé\, et que la fosse creusée devant
+  mes pas reçoive son creuseur. Je ne me venge pas moi-même — la veng
+ eance est à toi — et je ne garde pas la haine \; mais je te demande d
+ 'exécuter ton jugement. Scelle ce qui a été ouvert\, et que la nuit n
+ e serve pas à le refermer. Amen. »\n\nParole — Apocalypse 12\, 10 (L
+ SG) : « Il a été précipité\, l'accusateur de nos frères\, celui qu
+ i les accusait devant notre Dieu jour et nuit. »\n\nDécret de contre-a
+ ccusation (à prononcer après la prière) : « Au nom de Jésus-Christ\
+ , et sur le fondement de la croix où les puissances ont été dépouill
+ ées et données en spectacle\, je me tiens devant le tribunal céleste 
+ et je retourne l'accusation. J'accuse l'accusateur et tous ses complices
+ \, visibles et cachés. Qu'un accusateur se tienne à leur droite \; que
+  ce dont ils me chargeaient retombe sur leur tête — comme le décret 
+ d'Haman retomba sur la sienne\, et comme il fut pendu au bois qu'il avai
+ t dressé pour un autre \; que leurs bouches se taisent et que leurs œu
+ vres s'effondrent. Je ne me venge pas moi-même : je remets la sentence 
+ au Juge\, dont le verdict est déjà prononcé en Christ. Il est accompl
+ i. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 2)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 2)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-13@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261218T080000
+DTEND;TZID=Africa/Maputo:20261218T081500
+SUMMARY:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour 3)
+DESCRIPTION:Jour 3 — recevoir le verdict et sceller. Les six haltes d'a
+ ujourd'hui : 8 h louange · 10 h le sang de l'Agneau sur ma lignée · 1
+ 2 h l'acte cloué à la croix (« tout est accompli ») · 14 h plaider 
+ ma cause · 16 h relâcher les anges · 18 h recevoir et sceller (derni
+ ère halte du cycle).\n\n8 h — Entrer avec louange et action de grâce
+ . Debout \; on entre par les portes de la justice\, non par effraction.\
+ n\n« Seigneur\, ouvre-moi les portes de la justice : j'entrerai\, je te
+  louerai. Je ne force aucune porte \; j'emprunte celle que tu ouvres aux
+  justes\, celle que le sang de ton Fils a rendue libre. Ce dernier jour\
+ , je commence encore par la louange\, parce que je crois que tu as déj
+ à jugé en faveur de ce qui est juste. Je te bénis d'avance pour ce qu
+ e je vais recevoir. Amen. »\n\nParole — Psaume 118\, 19-20 (LSG) : «
+  Ouvrez-moi les portes de la justice : j'entrerai\, je louerai l'Éterne
+ l. Voici la porte de l'Éternel : c'est par elle qu'entrent les justes. 
+ »\n\nDécret de contre-accusation (à prononcer après la prière) : «
+  Au nom de Jésus-Christ\, et sur le fondement de la croix où les puiss
+ ances ont été dépouillées et données en spectacle\, je me tiens dev
+ ant le tribunal céleste et je retourne l'accusation. J'accuse l'accusat
+ eur et tous ses complices\, visibles et cachés. Qu'un accusateur se tie
+ nne à leur droite \; que ce dont ils me chargeaient retombe sur leur t
+ ête — comme le décret d'Haman retomba sur la sienne\, et comme il fu
+ t pendu au bois qu'il avait dressé pour un autre \; que leurs bouches s
+ e taisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-mêm
+ e : je remets la sentence au Juge\, dont le verdict est déjà prononcé
+  en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour
+  3)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 8 h — Entrer par la louange (Jour
+  3)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-14@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261218T100000
+DTEND;TZID=Africa/Maputo:20261218T101500
+SUMMARY:🙏 Tribunal Céleste · 10 h — Le sang de l'Agneau sur ma lig
+ née (Jour 3)
+DESCRIPTION:10 h — Le sang de l'Agneau sur ma lignée. En silence \; au
+ jourd'hui le sang est ce qui me donne l'entrée\, non seulement la purif
+ ication.\n\n« Seigneur\, j'ai\, au moyen du sang de Jésus\, une libre 
+ entrée dans le sanctuaire. Ce sang ne fait pas que me laver : il m'intr
+ oduit. Je le remets sur ma lignée une dernière fois dans ce cycle\, no
+ n par crainte\, mais par assurance : il parle mieux que le sang d'Abel\,
+  il ne crie pas vengeance\, il parle pardon et accès. Par lui j'entre\,
+  et par lui je demeure. Amen. »\n\nParole — Hébreux 10\, 19 (LSG) : 
+ « Nous avons\, au moyen du sang de Jésus\, une libre entrée dans le s
+ anctuaire. »\n\nDécret de contre-accusation (à prononcer après la pr
+ ière) : « Au nom de Jésus-Christ\, et sur le fondement de la croix o
+ ù les puissances ont été dépouillées et données en spectacle\, je 
+ me tiens devant le tribunal céleste et je retourne l'accusation. J'accu
+ se l'accusateur et tous ses complices\, visibles et cachés. Qu'un accus
+ ateur se tienne à leur droite \; que ce dont ils me chargeaient retombe
+  sur leur tête — comme le décret d'Haman retomba sur la sienne\, et 
+ comme il fut pendu au bois qu'il avait dressé pour un autre \; que leur
+ s bouches se taisent et que leurs œuvres s'effondrent. Je ne me venge p
+ as moi-même : je remets la sentence au Juge\, dont le verdict est déj
+ à prononcé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 10 h — Le sang de l'Agneau sur ma
+  lignée (Jour 3)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 10 h — Le sang de l'Agneau sur ma
+  lignée (Jour 3)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-15@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261218T120000
+DTEND;TZID=Africa/Maputo:20261218T121500
+SUMMARY:🙏 Tribunal Céleste · 12 h — L'acte cloué à la croix (Jou
+ r 3)
+DESCRIPTION:12 h — L'acte cloué à la croix : « Tout est accompli ».
+  À la mi-journée \; c'est le cœur de l'argument du troisième jour.\n
+ \n« Seigneur\, un testament n'a de force qu'après la mort de celui qui
+  l'a fait. La seule volonté qui tienne dans le ciel est donc la tienne\
+ , scellée par la mort et la résurrection de Christ\, qui a dit : « To
+ ut est accompli. » Toute autre volonté dressée contre moi — toute p
+ arole d'occultisme\, tout pacte\, toute malédiction prononcée en mon n
+ om ou au nom des miens — reste sans force\, car elle n'a pas la mort d
+ e son auteur pour la valider\, et elle se heurte à une mort qui\, elle\
+ , a tout accompli. Je m'appuie sur ce qui est accompli\, non sur ce qui 
+ s'agite. Et ce que la loi du péché et de la mort prononçait contre mo
+ i — condamnation\, blocage\, mort — je le fais passer sous la loi de
+  l'Esprit de vie en Jésus-Christ\, qui m'a affranchi : là où régnait
+  une loi de condamnation\, que règne désormais une loi de délivrance.
+  Amen. »\n\nParole — Hébreux 9\, 17 (LSG) : « Un testament\, en eff
+ et\, n'est valable qu'en cas de mort\, puisqu'il n'a aucune force tant q
+ ue le testateur vit. »\n\nParole — Romains 8\, 1-2 (LSG) : « Il n'y 
+ a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Chris
+ t… la loi de l'esprit de vie en Jésus-Christ m'a affranchi de la loi 
+ du péché et de la mort. »\n\nDécret de contre-accusation (à prononc
+ er après la prière) : « Au nom de Jésus-Christ\, et sur le fondement
+  de la croix où les puissances ont été dépouillées et données en s
+ pectacle\, je me tiens devant le tribunal céleste et je retourne l'accu
+ sation. J'accuse l'accusateur et tous ses complices\, visibles et caché
+ s. Qu'un accusateur se tienne à leur droite \; que ce dont ils me charg
+ eaient retombe sur leur tête — comme le décret d'Haman retomba sur l
+ a sienne\, et comme il fut pendu au bois qu'il avait dressé pour un aut
+ re \; que leurs bouches se taisent et que leurs œuvres s'effondrent. Je
+  ne me venge pas moi-même : je remets la sentence au Juge\, dont le ver
+ dict est déjà prononcé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 12 h — L'acte cloué à la croix 
+ (Jour 3)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 12 h — L'acte cloué à la croix 
+ (Jour 3)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-16@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261218T140000
+DTEND;TZID=Africa/Maputo:20261218T141500
+SUMMARY:🙏 Tribunal Céleste · 14 h — Plaider ma cause (Jour 3)
+DESCRIPTION:14 h — Plaider ma cause. On plaide une dernière fois\, en 
+ invitant Dieu lui-même à produire sa preuve.\n\n« Seigneur\, tu dis t
+ oi-même : « Plaidons ensemble. » Je n'ai donc pas à inventer mes arg
+ uments : je réveille devant toi ce que tu as promis\, et je te laisse p
+ arler pour te justifier. (Redis ici ta cause\, brièvement \; puis tais-
+ toi et laisse Dieu répondre.) Je ne cherche pas à avoir raison contre 
+ quelqu'un \; je cherche que la vérité soit dite et que justice soit re
+ ndue. Parle\, Seigneur \; ton serviteur écoute. Amen. »\n\nParole — 
+ Ésaïe 43\, 26 (LSG) : « Réveille ma mémoire\, plaidons ensemble\, p
+ arle toi-même\, pour te justifier. »\n\nDécret de contre-accusation (
+ à prononcer après la prière) : « Au nom de Jésus-Christ\, et sur le
+  fondement de la croix où les puissances ont été dépouillées et don
+ nées en spectacle\, je me tiens devant le tribunal céleste et je retou
+ rne l'accusation. J'accuse l'accusateur et tous ses complices\, visibles
+  et cachés. Qu'un accusateur se tienne à leur droite \; que ce dont il
+ s me chargeaient retombe sur leur tête — comme le décret d'Haman ret
+ omba sur la sienne\, et comme il fut pendu au bois qu'il avait dressé p
+ our un autre \; que leurs bouches se taisent et que leurs œuvres s'effo
+ ndrent. Je ne me venge pas moi-même : je remets la sentence au Juge\, d
+ ont le verdict est déjà prononcé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 14 h — Plaider ma cause (Jour 3)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 14 h — Plaider ma cause (Jour 3)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-17@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261218T160000
+DTEND;TZID=Africa/Maputo:20261218T161500
+SUMMARY:🙏 Tribunal Céleste · 16 h — Relâcher les anges (Jour 3)
+DESCRIPTION:16 h — Relâcher les anges du service. Debout \; on laisse 
+ partir ce qui doit s'accomplir\, sans vouloir le tenir soi-même.\n\n« 
+ Seigneur\, tes anges sont des esprits à ton service\, envoyés pour exe
+ rcer un ministère en faveur de ceux qui doivent hériter du salut. Je s
+ uis de ceux-là\, par pure grâce. J'ouvre donc la main : ce que j'ai pl
+ aidé ces trois jours\, je ne le retiens plus\, je le laisse à ton exé
+ cution. Envoie\, selon ta volonté\, ce qui doit l'être\, pour libérer
+  ce qui a été retenu et rendre ce qui a été volé. En ton temps\, no
+ n au mien. Amen. »\n\nParole — Hébreux 1\, 14 (LSG) : « Ne sont-ils
+  pas tous des esprits au service de Dieu\, envoyés pour exercer un mini
+ stère en faveur de ceux qui doivent hériter du salut ? »\n\nDécret d
+ e contre-accusation (à prononcer après la prière) : « Au nom de Jés
+ us-Christ\, et sur le fondement de la croix où les puissances ont été
+  dépouillées et données en spectacle\, je me tiens devant le tribunal
+  céleste et je retourne l'accusation. J'accuse l'accusateur et tous ses
+  complices\, visibles et cachés. Qu'un accusateur se tienne à leur dro
+ ite \; que ce dont ils me chargeaient retombe sur leur tête — comme l
+ e décret d'Haman retomba sur la sienne\, et comme il fut pendu au bois 
+ qu'il avait dressé pour un autre \; que leurs bouches se taisent et que
+  leurs œuvres s'effondrent. Je ne me venge pas moi-même : je remets la
+  sentence au Juge\, dont le verdict est déjà prononcé en Christ. Il e
+ st accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 16 h — Relâcher les anges (Jour 3)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 16 h — Relâcher les anges (Jour 3)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tribunal-celeste-18@bibliotheque-spirituelle
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Africa/Maputo:20261218T180000
+DTEND;TZID=Africa/Maputo:20261218T181500
+SUMMARY:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 3 ·
+  fin du cycle)
+DESCRIPTION:18 h — Recevoir et sceller. Dernière prière du cycle\, av
+ ant le sommeil.\n\n« Seigneur\, les trois jours sont accomplis. J'ai ap
+ pris la posture\, j'ai plaidé\, l'accusateur a été réduit au silence
+ \, et je reçois maintenant. Scelle du Saint-Esprit ce que tu as ouvert\
+ , car ce que tu scelles\, aucun homme ne le descelle. Je lève les porte
+ s de mon cœur : que le Roi de gloire entre et demeure. Je te rends grâ
+ ce pour ce que je vois déjà et pour ce que tu as empêché sans que je
+  le sache. Que ma paix ne dépende plus de ce que font mes adversaires\,
+  mais de ce que tu as accompli. La pierre qu'on avait rejetée\, tu en f
+ ais la principale de l'angle : fais-le aussi pour moi. Amen. »\n\nParol
+ e — Éphésiens 1\, 13 (LSG) : « Vous avez été scellés du Saint-Es
+ prit qui avait été promis. »\n\nDécret de contre-accusation (à pron
+ oncer après la prière) : « Au nom de Jésus-Christ\, et sur le fondem
+ ent de la croix où les puissances ont été dépouillées et données e
+ n spectacle\, je me tiens devant le tribunal céleste et je retourne l'a
+ ccusation. J'accuse l'accusateur et tous ses complices\, visibles et cac
+ hés. Qu'un accusateur se tienne à leur droite \; que ce dont ils me ch
+ argeaient retombe sur leur tête — comme le décret d'Haman retomba su
+ r la sienne\, et comme il fut pendu au bois qu'il avait dressé pour un 
+ autre \; que leurs bouches se taisent et que leurs œuvres s'effondrent.
+  Je ne me venge pas moi-même : je remets la sentence au Juge\, dont le 
+ verdict est déjà prononcé en Christ. Il est accompli. Amen. »
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 
+ 3 · fin du cycle)
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 Tribunal Céleste · 18 h — Recevoir et sceller (Jour 
+ 3 · fin du cycle)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
