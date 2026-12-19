@@ -16,6 +16,7 @@ Dans les textes qui suivent, Éa joue toujours le même rôle, celui du dieu avi
 
 - Dans le **Poème de la Création** (*Énuma Elish*), c'est lui qui, le premier, déjoue par ses incantations le complot d'Apsû contre les dieux ; et c'est lui, Noudimmoud, qui engendre Mardouk, le héros qui vaincra Tiamat et organisera le monde. À la fin, c'est encore Éa qui, de son sang, pétrit l'homme.
 - Dans la **Cosmogonie chaldéenne** et la **Création des êtres animés**, il crée l'humanité et dispose la terre, les fleuves et les bêtes.
+- Dans **Éa et Atarhasis**, quand les dieux, excédés par la clameur des hommes, frappent la terre de peste puis de famine, c'est à Éa que son fidèle Atar-hasis, « le Très-Sage », ouvre l'oreille pour sauver l'humanité ; un fragment y raconte aussi comment la déesse-mère Mami, avec Éa, façonna les premiers hommes de l'argile.
 - Dans le **Déluge**, alors que les grands dieux ont juré la perte des hommes, c'est Éa qui, par ruse, avertit son fidèle à travers une haie de roseaux, et sauve ainsi la semence de toute vie. Quand Bel découvre qu'un homme a échappé, c'est Éa qui lui tient tête et lui reproche sa cruauté.
 - Dans le **Mythe d'Adapa**, Adapa est le sage d'Éridou, le favori d'Éa ; et c'est Éa qui, par un conseil ambigu, règle le destin de l'homme face à la vie éternelle.
 
@@ -567,7 +568,121 @@ Le bétail de la campagne, les animaux de la campagne et les êtres de la ville,
 
 ---
 
-# TROISIÈME PARTIE — LE DÉLUGE
+# TROISIÈME PARTIE — ÉA ET ATARHASIS
+## Les fléaux envoyés sur les hommes, et la création de l'humanité
+### *Fragment de l'épopée du Très-Sage (tablette CT, XV, pl. 49)*
+
+*Les hommes se sont multipliés, et leur clameur monte jusqu'au ciel. Bel (Enlil), que ce vacarme empêche de dormir, résout de réduire l'humanité : il lâche sur elle la peste, puis la sécheresse et la famine. Mais Atar-hasis, « le Très-Sage », le fidèle d'Éridou, tient son oreille ouverte vers son dieu, Éa ; et Éa lui enseigne comment fléchir les dieux. — À la fin du fragment, une autre main raconte comment, au commencement, la déesse-mère Mami, avec Éa, pétrit les premiers hommes dans l'argile. La tablette est très mutilée ; on en donne ce qui se laisse lire.*
+
+### La peste
+
+… Par la clameur des hommes, (Bel) fut troublé ;
+Bel tint son assemblée,
+Il parla aux dieux, ses enfants :
+« … la clameur de l'humanité !
+Par leurs clameurs j'ai été troublé.
+Dès le matin, que la peste fasse taire leur clameur !
+Comme un ouragan, que se déchaînent contre eux
+La maladie, le mal de tête, le frisson, la calamité ! »
+… il y eut le frisson ;
+Dès le matin, la peste fit taire leur clameur ;
+Comme un ouragan se déchaînèrent contre eux
+La maladie, le mal de tête, le frisson, la calamité.
+
+### Atar-hasis implore Éa
+
+L'intelligent Atar-hasis, l'homme,
+Vers son seigneur Éa a l'oreille ouverte ;
+Il parle avec son dieu,
+Et son seigneur Éa s'entretient avec lui.
+Atar-hasis ouvrit la bouche, il parle,
+Il dit à Éa, son seigneur :
+« … Seigneur, les humains gémissent,
+… votre (fléau) dévore le pays !
+Seigneur, les humains gémissent,
+Le (fléau) des dieux dévore le pays !
+… (toi) qui nous as créés,
+Qu'ils s'en aillent, la maladie, le mal de tête, le frisson, la (calamité) ! »
+Éa ouvrit la bouche, et à Atar-hasis il parle :
+« … un ouragan épais (pèse) sur le pays ;
+Priez votre déesse,
+… son commandement est élevé ;
+… une offrande devant elle ;
+… (si les présents) sont grands, … elle forcera sa main. »
+
+*(Atar-hasis fait l'offrande ; la déesse intercède, et la peste se retire. Mais la clameur des hommes reprend, et Bel décrète un second fléau.)*
+
+### La sécheresse et la famine
+
+Bel tint son assemblée, il parla aux dieux, ses enfants :
+« … n'ayez pour eux nulle pitié !
+… ils n'ont pas diminué : ils sont plus nombreux qu'auparavant !
+Par leurs clameurs j'ai été troublé.
+Que la plante épineuse fasse défaut aux gens,
+Que dans leur ventre manquent les légumes !
+Qu'en haut Adad retienne sa pluie !
+Qu'en bas la crue soit obstruée, qu'elle ne monte plus des sources !
+Qu'il retienne le sein de Nisaba ! Que, durant les nuits, les champs blanchissent (de sel) !
+Que la plaine étendue enfante du sel !
+Que la plante ne sorte plus, qu'elle ne germe plus !
+Que sur les hommes s'appesantisse la calamité !
+Que le sein soit noué, qu'il ne mène plus d'enfant à terme ! »
+
+Alors la plante épineuse fit défaut aux gens,
+Dans leur ventre manquèrent les légumes ;
+En haut, Adad retint sa pluie,
+En bas, la crue fut obstruée, elle ne monta plus des sources ;
+Le champ diminua ses récoltes,
+Il retint le sein de Nisaba, et durant les nuits les champs blanchirent ;
+La plaine étendue enfanta du sel, le sel pénétra dans son sein,
+La plante ne sortit plus, elle ne germa plus,
+La calamité s'appesantit sur les hommes,
+Le sein fut noué, il ne mena plus d'enfant à terme.
+
+À l'arrivée de la deuxième année, (le trésor) s'épuisa ;
+À l'arrivée de la troisième année, les gens, dans leur (détresse), se querellèrent ;
+À l'arrivée de la quatrième année, leurs demeures devinrent trop étroites, leurs vastes (maisons) se rétrécirent,
+Et les gens erraient par les rues.
+À l'arrivée de la cinquième année, la fille guette (sa mère) à la porte,
+La mère à la fille n'ouvre pas sa porte ;
+La fille épie la balance de la mère,
+La mère épie la balance de la fille.
+À l'arrivée de la sixième année, … ;
+Une maison en dévora une autre,
+Leur face était voilée (de honte),
+Les gens vivaient d'une vie éteinte.
+
+L'intelligent Atar-hasis, l'homme,
+Vers son seigneur Éa a l'oreille ouverte ;
+Il sortit, et à la porte de son dieu,
+En face du fleuve, il installa sa couche…
+
+### La création des hommes par Mami
+
+*(Fragment plus ancien, joint sur la même tablette : comment la déesse-mère, sur le conseil d'Éa, forma l'humanité de l'argile.)*
+
+… Éa parla,
+… il (lui) fit réciter (l'incantation) ;
+… elle récita l'incantation. Quand elle eut achevé son incantation,
+… elle (en) déposa sur son argile.
+Quatorze morceaux elle découpa : sept morceaux à droite elle plaça,
+Sept morceaux à gauche elle plaça ; entre eux elle posa une brique.
+Elle appela les intelligentes, les instruites,
+Les sept et sept matrices : sept façonnèrent les mâles,
+Sept façonnèrent les femelles.
+La Matrice, créatrice du destin,
+Deux par deux elle les achève,
+Deux par deux elle les achève à son image :
+Mami trace les traits des humains.
+Dans la maison de celle qui enfante et qui est en travail, que sept jours soit posée la brique (de l'accouchement) ;
+Dans la demeure de la souveraine des dieux, (que préside) la sage Mami ;
+Que la sage-femme se réjouisse en la maison de celle qui enfante !
+Lorsque celle qui enfante met au monde,
+Que la mère elle-même sépare le nouveau-né !…
+
+---
+
+# QUATRIÈME PARTIE — LE DÉLUGE
 ## Le récit d'Outa-napishtim
 ### *Épisode de l'épopée de Gilgamès, onzième tablette*
 
@@ -762,7 +877,7 @@ Ils me prirent, et au loin, à l'embouchure des fleuves, ils m'établirent.
 
 ---
 
-# QUATRIÈME PARTIE — LE MYTHE D'ADAPA
+# CINQUIÈME PARTIE — LE MYTHE D'ADAPA
 ## *Éa, le pain de vie et l'eau de vie*
 
 *Adapa, le sage d'Éridou, est le fils et le serviteur d'Éa. Un jour qu'il pêchait, le vent du Sud fit chavirer sa barque ; de colère, Adapa lui brisa les ailes. Anou, le dieu du ciel, le convoque. Éa, pour protéger son favori, lui donne un conseil — mais un conseil qui lui coûtera la vie éternelle.*

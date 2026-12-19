@@ -2805,24 +2805,24 @@
         "dhorme",
         "1907"
       ],
-      "summary": "Les grands textes de l'ancienne Mésopotamie où paraît Enki — le dieu sumérien des eaux douces et de la sagesse, l'Éa des Babyloniens : le Poème de la Création (Énuma Elish, sept tablettes), la Cosmogonie chaldéenne, la Création des êtres animés, le récit du Déluge d'Outa-napishtim (Gilgamès, tablette XI) et le Mythe d'Adapa. Dans la traduction française d'Édouard Dhorme (1907), établie sur le cunéiforme ; les lacunes des tablettes sont celles des originaux.",
+      "summary": "Les grands textes de l'ancienne Mésopotamie où paraît Enki — le dieu sumérien des eaux douces et de la sagesse, l'Éa des Babyloniens : le Poème de la Création (Énuma Elish, sept tablettes), la Cosmogonie chaldéenne, la Création des êtres animés, « Éa et Atarhasis » (les fléaux envoyés sur les hommes et la création de l'humanité par la déesse Mami), le récit du Déluge d'Outa-napishtim (Gilgamès, tablette XI) et le Mythe d'Adapa. Dans la traduction française d'Édouard Dhorme (1907), établie sur le cunéiforme ; les lacunes des tablettes sont celles des originaux.",
       "volumes": [
         {
           "label": "Texte intégral",
           "type": "md",
           "path": "Enki-Ea-Livre-des-Origines-Dhorme-FR.md",
-          "bytes": 42702
+          "bytes": 48464
         },
         {
-          "label": "Version PDF — 38 pages",
+          "label": "Version PDF — 43 pages",
           "type": "pdf",
           "path": "Enki-Ea-Livre-des-Origines-Dhorme-FR.pdf",
-          "bytes": 628207
+          "bytes": 673678
         }
       ],
       "order": 7,
       "addedAt": "2026-12-19",
-      "bytes": 670909
+      "bytes": 722142
     },
     {
       "id": "imitation",
@@ -3851,6 +3851,6 @@
       "addedAt": "2026-11-28"
     }
   ],
-  "totalBytes": 4515343416,
+  "totalBytes": 4515394649,
   "generatedAt": "2026-12-19"
 }
