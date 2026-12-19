@@ -2358,13 +2358,13 @@
           "label": "Texte intégral",
           "type": "md",
           "path": "Sept-Jours-Resistance-Professionnelle/Sept-Jours-Resistance-Professionnelle-FR.md",
-          "bytes": 34491
+          "bytes": 34904
         },
         {
           "label": "Fascicule PDF — 37 pages",
           "type": "pdf",
           "path": "Sept-Jours-Resistance-Professionnelle/Sept-Jours-Resistance-Professionnelle-FR.pdf",
-          "bytes": 141763
+          "bytes": 520768
         },
         {
           "label": "Livre audio — 11 pistes",
@@ -2398,7 +2398,7 @@
           ]
         }
       ],
-      "bytes": 12591928,
+      "bytes": 12971346,
       "addedAt": "2026-09-03"
     },
     {
@@ -2428,17 +2428,17 @@
           "label": "Texte intégral",
           "type": "md",
           "path": "Trois-Jours-contre-les-Attaques-au-Travail/Trois-Jours-contre-les-Attaques-au-Travail-FR.md",
-          "bytes": 24968
+          "bytes": 25071
         },
         {
           "label": "Fascicule PDF — 17 pages",
           "type": "pdf",
           "path": "Trois-Jours-contre-les-Attaques-au-Travail/Trois-Jours-contre-les-Attaques-au-Travail-FR.pdf",
-          "bytes": 386821
+          "bytes": 386985
         }
       ],
       "addedAt": "2026-11-26",
-      "bytes": 411789
+      "bytes": 412056
     },
     {
       "id": "tribunal-celeste",
@@ -2783,6 +2783,46 @@
       "order": 6,
       "bytes": 3648043,
       "addedAt": "2026-09-04"
+    },
+    {
+      "id": "enki-ea",
+      "category": "ecritures",
+      "title": "Enki-Éa — Le Livre babylonien des Origines",
+      "subtitle": "Création, Déluge et Mythe d'Adapa — trad. Édouard Dhorme, 1907",
+      "author": "trad. Édouard Dhorme",
+      "era": "IIᵉ–Iᵉʳ millénaire av. J.-C. — trad. 1907",
+      "lang": "fr",
+      "glyph": "𒀭",
+      "tags": [
+        "enki",
+        "éa",
+        "mésopotamie",
+        "babylone",
+        "énuma elish",
+        "création",
+        "déluge",
+        "adapa",
+        "dhorme",
+        "1907"
+      ],
+      "summary": "Les grands textes de l'ancienne Mésopotamie où paraît Enki — le dieu sumérien des eaux douces et de la sagesse, l'Éa des Babyloniens : le Poème de la Création (Énuma Elish, sept tablettes), la Cosmogonie chaldéenne, la Création des êtres animés, le récit du Déluge d'Outa-napishtim (Gilgamès, tablette XI) et le Mythe d'Adapa. Dans la traduction française d'Édouard Dhorme (1907), établie sur le cunéiforme ; les lacunes des tablettes sont celles des originaux.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Enki-Ea-Livre-des-Origines-Dhorme-FR.md",
+          "bytes": 42702
+        },
+        {
+          "label": "Version PDF — 38 pages",
+          "type": "pdf",
+          "path": "Enki-Ea-Livre-des-Origines-Dhorme-FR.pdf",
+          "bytes": 628207
+        }
+      ],
+      "order": 7,
+      "addedAt": "2026-12-19",
+      "bytes": 670909
     },
     {
       "id": "imitation",
@@ -3811,6 +3851,6 @@
       "addedAt": "2026-11-28"
     }
   ],
-  "totalBytes": 4514292822,
-  "generatedAt": "2026-12-15"
+  "totalBytes": 4515343416,
+  "generatedAt": "2026-12-19"
 }
