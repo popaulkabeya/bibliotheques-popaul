@@ -412,12 +412,45 @@
 *Source : composé pour ce fascicule ; condensé des trois soirs.*
 
 
-# 6. Sources
+# 6. Les psaumes de la percée
+
+*Rubrique : à joindre aux trois soirs. Ces psaumes sont tirés du livret compagnon « Les Codes Secrets des Psaumes ». À prier debout quand une limite cède, pour que l'élargissement tienne.*
+
+### Les psaumes de la percée
+
+> Du fond de l'abîme je t'invoque, ô Éternel ! Seigneur, écoute ma voix !
+
+*Source : Psaume 130, 1-2, d'après Louis Segond 1910. — Pour sortir du plus bas.*
+
+> Tu couronnes l'année de tes biens, et tes pas versent l'abondance.
+
+*Source : Psaume 65, 12, d'après Louis Segond 1910. — L'année élargie.*
+
+> Tu ouvres ta main, et tu rassasies à souhait tout ce qui a vie.
+
+*Source : Psaume 145, 16, d'après Louis Segond 1910. — La main ouverte sur le besoin.*
+
+> Il y a dans sa maison bien-être et richesse, et sa justice subsiste à jamais.
+
+*Source : Psaume 112, 3, d'après Louis Segond 1910. — La maison du juste élargie.*
+
+> Tu jouis du travail de tes mains, tu es heureux, tu prospères.
+
+*Source : Psaume 128, 2, d'après Louis Segond 1910. — Le fruit du travail enfin donné.*
+
+### Le décret de la percée
+*Rubrique : à prononcer debout, après les psaumes de la percée.*
+
+> Au nom de Jésus, je brise tout plafond posé sur ma vie et toute limite que l'ennemi avait fixée ; là où j'étais à l'étroit, Dieu me met au large. Ce que la main de Dieu a ouvert, nul ne le fermera ; ce qui m'était retenu m'est rendu. Je ne reste pas en bas : je monte, je prends possession, et je scelle. Amen.
+
+*Source : composé pour ce fascicule, sur la trame des Psaumes 18, 37 ; 118, 5 ; Apocalypse 3, 7-8 ; adapté du livret « Les Codes Secrets des Psaumes ».*
+
+# 7. Sources
 
 ### Textes bibliques
 *Rubrique : édition retenue.*
 
-Les psaumes et versets lus sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 18, 23, 75, 113, 118, 126, 138 ; 1 Chroniques 4, 9-10 ; Luc 13, 11-16 ; Deutéronome 1, 21 et 2, 3 ; Apocalypse 3, 7-8 ; 1 Corinthiens 16, 9 ; Joël 2, 25-26 ; Habacuc 2, 3 ; Ésaïe 54, 2-3 ; Genèse 26, 22 et 41, 14 et 39-40. Les invocations d'ouverture s'appuient en outre sur Jean 14, 26 et 16, 13 ; Romains 8, 26 ; 1 Corinthiens 2, 10 ; Daniel 8, 16 ; 9, 21-22 ; 10 et 12, 1 ; Amos 3, 7 ; Deutéronome 29, 29 ; Jude 9 ; Colossiens 2, 14-15 ; Galates 3, 13 ; Nombres 23, 23 ; Psaume 124, 7 ; Ésaïe 10, 27 et Matthieu 16, 19.
+Les psaumes et versets lus sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 18, 23, 65, 75, 112, 113, 118, 126, 128, 130, 138, 145 ; 1 Chroniques 4, 9-10 ; Luc 13, 11-16 ; Deutéronome 1, 21 et 2, 3 ; Apocalypse 3, 7-8 ; 1 Corinthiens 16, 9 ; Joël 2, 25-26 ; Habacuc 2, 3 ; Ésaïe 54, 2-3 ; Genèse 26, 22 et 41, 14 et 39-40. Les invocations d'ouverture s'appuient en outre sur Jean 14, 26 et 16, 13 ; Romains 8, 26 ; 1 Corinthiens 2, 10 ; Daniel 8, 16 ; 9, 21-22 ; 10 et 12, 1 ; Amos 3, 7 ; Deutéronome 29, 29 ; Jude 9 ; Colossiens 2, 14-15 ; Galates 3, 13 ; Nombres 23, 23 ; Psaume 124, 7 ; Ésaïe 10, 27 et Matthieu 16, 19.
 
 ### Invocations et prières composées
 *Rubrique : ce qui n'est pas cité de l'Écriture dans ce fascicule.*
@@ -429,3 +462,5 @@ Chaque soir s'ouvre par trois invocations : au Saint-Esprit, qui sonde et révè
 Ce fascicule parle le même langage que les autres offices de délivrance du fonds — mêmes archanges (Gabriel, Michaël, Raphaël, Uriel), même règle (on appelle les anges, on ne les adore pas). Il complète, sur le versant du plafond professionnel et des malédictions anciennes, ce que « Trois Jours contre les Dettes et le Blocage » traite sur le versant financier et « Trois Jours contre les Attaques au Travail » sur celui des adversaires ; il n'en reprend pas le programme horaire et reste volontairement un simple office du soir.
 
 L'ensemble reprend la structure classique de l'office de délivrance et d'élargissement francophone — invocation, entrée, lecture, exposé de la cause, demande, décret, remise — sans reproduire aucun texte protégé. Le thème directeur, « étends mes limites », est celui de la prière de Jaebets (1 Chroniques 4, 10) ; la rupture de la longue stagnation s'appuie sur la femme courbée délivrée en un instant (Luc 13), l'ouverture des portes sur la clef de David (Apocalypse 3), la restitution du temps perdu sur la promesse de Joël 2, 25, et l'élévation sur Joseph tiré de la prison en un seul jour (Genèse 41).
+
+Enrichissement : la section « Les psaumes de la percée » ajoute cinq psaumes (130, 65, 145, 112, 128) et un décret de la percée, repris du livret compagnon « Les Codes Secrets des Psaumes » composé ce jour.

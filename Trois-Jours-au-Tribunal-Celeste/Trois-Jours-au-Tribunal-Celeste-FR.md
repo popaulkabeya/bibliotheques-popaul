@@ -437,14 +437,58 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 *Source : Apocalypse 12, 11, d'après Louis Segond 1910.*
 
 
-# 7. Sources
+# 7. Les armes du plaidoyer — psaumes du tribunal
+
+*Rubrique : à joindre aux trois jours. Ces armes sont tirées des livrets compagnons « Les Codes Secrets des Psaumes » et « Scelle la Terre ». On les emploie au temps de 14 h (« Plaider ma cause »), ou chaque fois que l'accusateur élève la voix.*
+
+### Les psaumes du tribunal
+*Rubrique : psaumes à prier debout devant le Juge — non contre un homme, mais contre l'œuvre d'accusation. Récite le psaume, puis redis son verset-clé avec foi.*
+
+> Éternel, défends-moi contre mes adversaires, combats ceux qui me combattent !
+
+*Source : Psaume 35, 1, d'après Louis Segond 1910. — Le psaume du plaideur : il remet la cause au Juge.*
+
+> Mon bouclier est en Dieu, qui sauve ceux dont le cœur est droit.
+
+*Source : Psaume 7, 11, d'après Louis Segond 1910. — Pour se couvrir pendant le plaidoyer.*
+
+> Qu'elles deviennent muettes, les lèvres menteuses, qui parlent avec audace contre le juste !
+
+*Source : Psaume 31, 19, d'après Louis Segond 1910. — Pour faire taire la fausse accusation.*
+
+> Place-le sous l'autorité d'un méchant, et qu'un accusateur se tienne à sa droite !
+
+*Source : Psaume 109, 6, d'après Louis Segond 1910. — Le retournement : l'accusateur passe à son tour devant le Juge.*
+
+> Éternel, délivre-moi des hommes méchants ! Préserve-moi des hommes violents.
+
+*Source : Psaume 140, 2, d'après Louis Segond 1910. — Contre la main qui frappe.*
+
+> Ô Dieu, hâte-toi de me délivrer ! Éternel, hâte-toi de me secourir !
+
+*Source : Psaume 70, 2, d'après Louis Segond 1910. — Pour le secours pressant.*
+
+> Du fond de l'abîme je t'invoque, ô Éternel ! Seigneur, écoute ma voix !
+
+*Source : Psaume 130, 1-2, d'après Louis Segond 1910. — Quand la détresse est au plus bas.*
+
+### Le décret d'interdiction contre l'accusateur
+*Rubrique : à prononcer quand l'accusateur revient après le verdict, pour lui fermer l'accès. On ne maudit personne : on interdit à l'œuvre d'accusation de franchir la limite que Dieu a posée.*
+
+> Au nom de Jésus, et par l'autorité qu'il m'a donnée, je lie toute accusation dressée contre moi devant le tribunal du ciel, et je lui interdis l'accès : ce que je lie sur la terre est lié dans les cieux. Je pose la borne : jusqu'ici, et pas plus loin. Toute arme forgée contre moi sera sans effet, et toute langue qui s'élève pour m'accuser, je la réduis au silence. L'accusateur de mes frères est jeté dehors ; le sang de l'Agneau et la parole de mon témoignage l'ont vaincu. Amen.
+
+*Source : composé pour ce fascicule, sur la trame de Matthieu 18, 18 ; Ésaïe 54, 17 ; Job 38, 11 ; Apocalypse 12, 10-11 ; adapté du livret « Scelle la Terre ».*
+
+# 8. Sources
 
 ### Textes bibliques
 *Rubrique : édition retenue.*
 
-Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 24, 31, 34, 37, 43, 90, 91, 95, 100, 103, 109, 118, 121, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25.
+Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 24, 31, 34, 35, 37, 43, 70, 90, 91, 95, 100, 103, 109, 118, 121, 130, 140, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Ésaïe 54, 17 ; Job 38, 11 ; Matthieu 18, 18 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25.
 
 ### Prières composées
 *Rubrique : ce qui n'est pas biblique dans ce fascicule.*
 
 Les prières des temps du jour — du lever au coucher —, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). Il retourne enfin l'accusation : devant le Juge, l'accusateur et ses complices, de plaignants, deviennent les accusés (Psaume 109, 6 ; Zacharie 3, 2 ; Apocalypse 12, 10 ; l'archétype en est le décret d'Haman retourné sur sa tête, Esther 7, 10 ; 9, 25) — repris en un bref décret de contre-accusation prononcé à chaque halte, suivi d'une invocation de la justice de Dieu (Psaumes 7 et 37 ; Luc 18, 7-8) et d'une déclaration de la loi de l'Esprit de vie contre la loi de condamnation (Romains 8, 1-2). L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.
+
+Enrichissement : la section « Les armes du plaidoyer » ajoute un florilège de psaumes du tribunal (35, 7, 31, 109, 140, 70, 130) et un décret d’interdiction contre l’accusateur, repris des livrets compagnons « Les Codes Secrets des Psaumes » et « Scelle la Terre » composés ce jour.

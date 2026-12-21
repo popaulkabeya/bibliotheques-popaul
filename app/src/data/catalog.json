@@ -2468,17 +2468,17 @@
           "label": "Texte intégral",
           "type": "md",
           "path": "Trois-Jours-au-Tribunal-Celeste/Trois-Jours-au-Tribunal-Celeste-FR.md",
-          "bytes": 36806
+          "bytes": 39866
         },
         {
           "label": "Fascicule PDF — 25 pages",
           "type": "pdf",
           "path": "Trois-Jours-au-Tribunal-Celeste/Trois-Jours-au-Tribunal-Celeste-FR.pdf",
-          "bytes": 525386
+          "bytes": 550141
         }
       ],
       "addedAt": "2026-12-15",
-      "bytes": 562192
+      "bytes": 590007
     },
     {
       "id": "trois-jours-limites",
@@ -2511,17 +2511,17 @@
           "label": "Texte intégral",
           "type": "md",
           "path": "Trois-Jours-pour-Briser-les-Limites/Trois-Jours-pour-Briser-les-Limites-FR.md",
-          "bytes": 32272
+          "bytes": 34155
         },
         {
           "label": "Fascicule PDF — 19 pages",
           "type": "pdf",
           "path": "Trois-Jours-pour-Briser-les-Limites/Trois-Jours-pour-Briser-les-Limites-FR.pdf",
-          "bytes": 447603
+          "bytes": 472567
         }
       ],
       "addedAt": "2026-11-30",
-      "bytes": 479875
+      "bytes": 506722
     },
     {
       "id": "trois-jours-limites-famille",
@@ -4073,6 +4073,6 @@
       "bytes": 295082
     }
   ],
-  "totalBytes": 4517495020,
+  "totalBytes": 4517549682,
   "generatedAt": "2026-12-21"
 }
