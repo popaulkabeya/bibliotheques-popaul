@@ -2468,17 +2468,17 @@
           "label": "Texte intégral",
           "type": "md",
           "path": "Trois-Jours-au-Tribunal-Celeste/Trois-Jours-au-Tribunal-Celeste-FR.md",
-          "bytes": 35238
+          "bytes": 36806
         },
         {
           "label": "Fascicule PDF — 25 pages",
           "type": "pdf",
           "path": "Trois-Jours-au-Tribunal-Celeste/Trois-Jours-au-Tribunal-Celeste-FR.pdf",
-          "bytes": 518349
+          "bytes": 525386
         }
       ],
       "addedAt": "2026-12-15",
-      "bytes": 553587
+      "bytes": 562192
     },
     {
       "id": "trois-jours-limites",
@@ -3849,8 +3849,230 @@
       ],
       "bytes": 29598352,
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "loi-attraction",
+      "category": "doctrine",
+      "order": 8,
+      "title": "Les 29 Secrets de la Loi d'Attraction",
+      "subtitle": "Vingt-neuf clés de la Nouvelle Pensée",
+      "author": "Compilation — d'après Wattles, Atkinson et Haanel",
+      "era": "Nouvelle Pensée, 1900-1912",
+      "lang": "fr",
+      "glyph": "✦",
+      "tags": [
+        "loi d'attraction",
+        "nouvelle pensée",
+        "pensée",
+        "foi",
+        "gratitude",
+        "prospérité",
+        "wattles",
+        "atkinson",
+        "haanel"
+      ],
+      "summary": "Vingt-neuf principes de la Nouvelle Pensée, distillés des maîtres du domaine public — Mulford, Atkinson (1906), Wattles (1910) et Haanel (1912) : accorder la pensée, le sentiment et l'action pour faire naître ce qu'on désire. De « Tout commence par une pensée » à « Rends grâce par avance », chaque secret se lit en une minute et se pratique toute une vie, avec son affirmation.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-29-Secrets-de-la-Loi-d-Attraction/Les-29-Secrets-de-la-Loi-d-Attraction-FR.md",
+          "bytes": 13883
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-29-Secrets-de-la-Loi-d-Attraction/Les-29-Secrets-de-la-Loi-d-Attraction-FR.pdf",
+          "bytes": 347020
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "bytes": 360903
+    },
+    {
+      "id": "pouvoir-invisible",
+      "category": "doctrine",
+      "order": 9,
+      "title": "Le Pouvoir de l'Invisible",
+      "subtitle": "Les trois pouvoirs de l'esprit",
+      "author": "Compilation",
+      "era": "—",
+      "lang": "fr",
+      "glyph": "◈",
+      "tags": [
+        "invisible",
+        "pensée",
+        "parole",
+        "foi",
+        "imagination",
+        "esprit"
+      ],
+      "summary": "Comment l'invisible façonne le visible, et les trois pouvoirs par lesquels l'esprit y travaille : la Pensée, qui conçoit l'image ; la Parole, qui l'enfante et la scelle ; la Foi, qui la fait passer de l'invisible au visible. Une discipline de l'homme intérieur, accordée sur le bien et remise entre les mains de Dieu. Écritures Segond 1910.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Le-Pouvoir-de-l-Invisible/Le-Pouvoir-de-l-Invisible-FR.md",
+          "bytes": 7980
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Le-Pouvoir-de-l-Invisible/Le-Pouvoir-de-l-Invisible-FR.pdf",
+          "bytes": 245173
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "bytes": 253153
+    },
+    {
+      "id": "magie-anges-lunaires",
+      "category": "grimoires",
+      "order": 18,
+      "title": "La Magie des 28 Anges lunaires",
+      "subtitle": "Les demeures de la Lune et leurs anges — livret d'opération",
+      "author": "Compilation — d'après Agrippa et Barrett",
+      "era": "1533 — éd. 1801",
+      "lang": "fr",
+      "glyph": "☽",
+      "tags": [
+        "lune",
+        "anges",
+        "demeures lunaires",
+        "invocations",
+        "talismans",
+        "agrippa",
+        "barrett"
+      ],
+      "summary": "Le compagnon pratique des Vingt-Huit Anges lunaires : pour chacune des vingt-huit demeures de la Lune, l'ange qui la gouverne, le sens de la demeure, sa vertu, le sceau et le parfum que la tradition lui attachait, et une invocation tournée vers son bien. D'après la Philosophie occulte d'Agrippa et The Magus de Barrett ; les opérations destinées à nuire ne sont pas reproduites.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "La-Magie-des-28-Anges-Lunaires/La-Magie-des-28-Anges-Lunaires-FR.md",
+          "bytes": 12507
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "La-Magie-des-28-Anges-Lunaires/La-Magie-des-28-Anges-Lunaires-FR.pdf",
+          "bytes": 450383
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "bytes": 462890
+    },
+    {
+      "id": "codes-psaumes",
+      "category": "grimoires",
+      "order": 19,
+      "title": "Les Codes Secrets des Psaumes",
+      "subtitle": "L'usage secret du Psautier (Shimmush Tehillim)",
+      "author": "Compilation — d'après Selig et les Livres de Moïse",
+      "era": "Shimmush Tehillim — Selig, 1788",
+      "lang": "fr",
+      "glyph": "✡",
+      "tags": [
+        "psaumes",
+        "shimmush tehillim",
+        "noms divins",
+        "protection",
+        "faveur",
+        "guérison",
+        "selig"
+      ],
+      "summary": "L'usage secret du Psautier selon la tradition du Shimmush Tehillim (Selig, Secrets of the Psalms, 1788) et des Livres de Moïse : à chaque besoin son psaume, son verset-clé et le Nom de Dieu qu'on y invoque. Une cinquantaine de psaumes groupés par besoin — protection, faveur, guérison, ennemis, prospérité, paix du foyer, sagesse, louange. N'emploie que des Noms de Dieu bibliques. Écritures Segond 1910.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Codes-Secrets-des-Psaumes/Les-Codes-Secrets-des-Psaumes-FR.md",
+          "bytes": 10919
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Codes-Secrets-des-Psaumes/Les-Codes-Secrets-des-Psaumes-FR.pdf",
+          "bytes": 376509
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "bytes": 387428
+    },
+    {
+      "id": "libation-prophetique",
+      "category": "pratique",
+      "order": 31,
+      "title": "Libation Prophétique",
+      "subtitle": "L'offrande versée devant l'Éternel",
+      "author": "Compilation",
+      "era": "—",
+      "lang": "fr",
+      "glyph": "✵",
+      "tags": [
+        "libation",
+        "offrande",
+        "consécration",
+        "alliance",
+        "déclaration",
+        "prophétique"
+      ],
+      "summary": "L'offrande versée devant Dieu, en six mouvements — consécration (Jacob à Béthel), repentance (Mitspa), désir (David), alliance, le feu (Élie au Carmel) et la vie répandue (Paul) —, chacun avec son Écriture, son geste et sa déclaration prophétique. Un acte d'adoration adressé à l'Éternel seul, par Jésus-Christ, distinct de toute libation païenne. Écritures Segond 1910.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Libation-Prophetique/Libation-Prophetique-FR.md",
+          "bytes": 7397
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Libation-Prophetique/Libation-Prophetique-FR.pdf",
+          "bytes": 297010
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "bytes": 304407
+    },
+    {
+      "id": "scelle-la-terre",
+      "category": "pratique",
+      "order": 32,
+      "title": "Scelle la Terre",
+      "subtitle": "Prière prophétique de scellement d'un lieu",
+      "author": "Compilation",
+      "era": "—",
+      "lang": "fr",
+      "glyph": "✠",
+      "tags": [
+        "scellement",
+        "protection",
+        "terre",
+        "maison",
+        "sang de l'agneau",
+        "quatre vents",
+        "prophétique"
+      ],
+      "summary": "Une prière prophétique pour purifier et sceller un lieu, une terre, une maison, en six sceaux : purification, sang de l'Agneau sur les portes, muraille de feu (Zacharie), les quatre vents (Apocalypse 7), le sceau sur le front des habitants (Ézéchiel), l'interdiction et les bornes. Un acte de foi et d'autorité au nom de Jésus-Christ. Écritures Segond 1910.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Scelle-la-Terre/Scelle-la-Terre-FR.md",
+          "bytes": 6960
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Scelle-la-Terre/Scelle-la-Terre-FR.pdf",
+          "bytes": 288122
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "bytes": 295082
     }
   ],
-  "totalBytes": 4515409564,
-  "generatedAt": "2026-12-19"
+  "totalBytes": 4517482032,
+  "generatedAt": "2026-12-21"
 }
