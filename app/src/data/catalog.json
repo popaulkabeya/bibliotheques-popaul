@@ -3993,11 +3993,11 @@
           "label": "Version PDF",
           "type": "pdf",
           "path": "Les-Codes-Secrets-des-Psaumes/Les-Codes-Secrets-des-Psaumes-FR.pdf",
-          "bytes": 376509
+          "bytes": 389497
         }
       ],
       "addedAt": "2026-12-21",
-      "bytes": 387428
+      "bytes": 400416
     },
     {
       "id": "libation-prophetique",
@@ -4073,6 +4073,6 @@
       "bytes": 295082
     }
   ],
-  "totalBytes": 4517482032,
+  "totalBytes": 4517495020,
   "generatedAt": "2026-12-21"
 }

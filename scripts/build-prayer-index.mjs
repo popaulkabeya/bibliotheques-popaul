@@ -38,6 +38,11 @@ const SOURCES = [
   { bookId: 'prieres-invocations', file: 'Prieres-Invocations-Exercices/Prieres-Invocations-Exercices-FR.md' },
   { bookId: 'moise-6-7', file: 'Septieme-Livres-de-Moise/Sixieme-et-Septieme-Livres-de-Moise-FR.md' },
   { bookId: 'grimorium-verum', file: 'Grimorium-Verum-FR.md' },
+  { bookId: 'loi-attraction', file: 'Les-29-Secrets-de-la-Loi-d-Attraction/Les-29-Secrets-de-la-Loi-d-Attraction-FR.md' },
+  { bookId: 'magie-anges-lunaires', file: 'La-Magie-des-28-Anges-Lunaires/La-Magie-des-28-Anges-Lunaires-FR.md' },
+  { bookId: 'codes-psaumes', file: 'Les-Codes-Secrets-des-Psaumes/Les-Codes-Secrets-des-Psaumes-FR.md' },
+  { bookId: 'libation-prophetique', file: 'Libation-Prophetique/Libation-Prophetique-FR.md' },
+  { bookId: 'scelle-la-terre', file: 'Scelle-la-Terre/Scelle-la-Terre-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {
