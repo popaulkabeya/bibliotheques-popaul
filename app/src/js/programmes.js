@@ -193,6 +193,9 @@ export function modeleDepuisLivret(bookId, debut) {
 export async function migrerProgrammes() {
   let change = false;
   for (const p of await allProgrammes()) {
+    // Un programme récurrent ou composé à la main porte des séances « tous les jours »
+    // (jour null) — jamais produites par un modèle de livret. On ne le remodèle pas.
+    if ((p.seances || []).some((s) => s.jour == null)) continue;
     const bookId = (p.seances || []).find((s) => s.bookId)?.bookId;
     if (!bookId || !bookOf(bookId)) continue;        // séances manuelles, ou données pas prêtes
     const actuel = modeleDepuisLivret(bookId, p.debut);

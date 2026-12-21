@@ -406,7 +406,38 @@
 *Source : composé pour ce fascicule ; condensé des six temps.*
 
 
-# 6. Sources
+# 6. La consolidation — matin et soir
+
+Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pas un nouveau procès : elle tient ce qui a été gagné. Chaque jour, jusqu'à la fin de l'année, on reprend les trois jours en une seule prière — le matin pour porter le verdict dans la journée, le soir pour le sceller sur la nuit. On ne redemande pas, on confirme ; on ne combat pas de nouveau, on garde.
+
+### 6 h — Prière de consolidation du matin : reprendre le verdict pour le jour
+*Rubrique : au lever ; une seule prière qui ramasse les trois jours et porte le verdict dans la journée. On ne rouvre rien ; on confirme.*
+
+> Père, juste Juge, je me lève et je reprends devant toi la cause déjà gagnée : ton verdict a tenu la nuit, et il tient ce matin. J'entre par la louange et l'action de grâce. Je remets le sang de l'Agneau sur ce jour et sur ma lignée ; par lui, toute incrimination est effacée. Les œuvres du diable, le Fils de Dieu les a détruites : qu'elles demeurent détruites aujourd'hui, non masquées ni suspendues. Que les bouches des accusateurs restent muettes, et que ce qu'ils ont prononcé contre moi demeure retourné sur eux — comme le décret d'Haman retomba sur sa tête. Qu'aujourd'hui me gouverne la loi de l'Esprit de vie en Jésus-Christ, et non la loi de condamnation. Je ne me venge pas moi-même : la sentence est à toi. Rassasie-moi dès ce matin de ta bonté, et fais-moi porter ce verdict dans tout le jour. Il est accompli. Amen.
+
+*Source : composée pour ce fascicule, en consolidation des trois jours (Colossiens 2, 14-15 ; 1 Jean 3, 8 ; Romains 8, 1-2 ; Esther 7, 10 ; Psaume 90, 14 ; Romains 12, 19).*
+
+> Les compassions de l'Éternel ne sont pas épuisées,
+> ses bontés ne sont pas à leur terme ;
+> elles se renouvellent chaque matin.
+> Oh ! que ta fidélité est grande !
+
+*Source : Lamentations 3, 22-23, d'après Louis Segond 1910.*
+
+### 22 h — Prière de consolidation du soir : tenir et sceller le verdict
+*Rubrique : au coucher ; une seule prière qui ramasse les trois jours et scelle la cause jusqu'au lendemain. On ne rouvre rien ; on confirme.*
+
+> Père, juste Juge, je reviens devant ton tribunal non pour rouvrir ma cause, mais pour la tenir : elle est jugée, et ton verdict demeure. J'entre encore par la louange et l'action de grâce. Je remets le sang de l'Agneau sur ma vie et sur ma lignée ; par lui, toute incrimination est effacée. Les œuvres du diable, le Fils de Dieu les a détruites : qu'elles restent détruites cette nuit, non masquées ni suspendues. Que les bouches des accusateurs demeurent muettes, et que ce qu'ils ont prononcé contre moi reste retourné sur eux — comme le décret d'Haman retomba sur sa tête. Là où régnait une loi de condamnation, que règne la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi. Je ne me venge pas moi-même : je te laisse la sentence et je la reçois comme déjà signée. Garde ma maison et mon sommeil, garde ceux que j'aime ; que l'accusateur n'ait aucune audience pendant que je dors. Je me couche en paix : la cause est devant toi, et elle est gagnée. Il est accompli. Amen.
+
+*Source : composée pour ce fascicule, en consolidation des trois jours (Colossiens 2, 14-15 ; 1 Jean 3, 8 ; Romains 8, 1-2 ; Esther 7, 10 ; Apocalypse 12, 10-11 ; Psaume 121 ; Romains 12, 19).*
+
+> Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage,
+> et ils n'ont pas aimé leur vie jusqu'à craindre la mort.
+
+*Source : Apocalypse 12, 11, d'après Louis Segond 1910.*
+
+
+# 7. Sources
 
 ### Textes bibliques
 *Rubrique : édition retenue.*
