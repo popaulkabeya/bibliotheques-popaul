@@ -50,6 +50,7 @@ const SOURCES = [
   { bookId: 'cles-josue', file: 'Les-Cles-de-Josue-pour-la-Conquete/Les-Cles-de-Josue-pour-la-Conquete-FR.md' },
   { bookId: 'cles-elie', file: 'Les-Cles-d-Elie-pour-le-Feu-du-Ciel/Les-Cles-d-Elie-pour-le-Feu-du-Ciel-FR.md' },
   { bookId: 'cles-daniel', file: 'Les-Cles-de-Daniel-pour-la-Revelation/Les-Cles-de-Daniel-pour-la-Revelation-FR.md' },
+  { bookId: 'cles-paul', file: 'Les-Cles-de-Paul-pour-la-Grace/Les-Cles-de-Paul-pour-la-Grace-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {

@@ -4346,8 +4346,42 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 272320
+    },
+    {
+      "id": "cles-paul",
+      "category": "cles",
+      "order": 8,
+      "title": "Les Clés de Paul pour la grâce",
+      "subtitle": "La grâce qui sauve, surabonde, suffit, travaille et enseigne",
+      "author": "Compilation — d'après l'Écriture",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✠",
+      "tags": [
+        "grâce",
+        "Paul",
+        "foi",
+        "salut"
+      ],
+      "summary": "Huitième des « Clés des Élus » : six clés tirées des épîtres de Paul — la grâce qui sauve par la foi, qui surabonde sur le péché, le trône de la grâce, la grâce suffisante dans la faiblesse, la grâce qui travaille et celle qui enseigne.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Paul-pour-la-Grace/Les-Cles-de-Paul-pour-la-Grace-FR.md",
+          "bytes": 9523
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Paul-pour-la-Grace/Les-Cles-de-Paul-pour-la-Grace-FR.pdf",
+          "bytes": 275290
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 284813
     }
   ],
-  "totalBytes": 4519550797,
+  "totalBytes": 4519835610,
   "generatedAt": "2026-12-22"
 }
