@@ -49,6 +49,7 @@ const SOURCES = [
   { bookId: 'cles-moise', file: 'Les-Cles-de-Moise-pour-la-Puissance/Les-Cles-de-Moise-pour-la-Puissance-FR.md' },
   { bookId: 'cles-josue', file: 'Les-Cles-de-Josue-pour-la-Conquete/Les-Cles-de-Josue-pour-la-Conquete-FR.md' },
   { bookId: 'cles-elie', file: 'Les-Cles-d-Elie-pour-le-Feu-du-Ciel/Les-Cles-d-Elie-pour-le-Feu-du-Ciel-FR.md' },
+  { bookId: 'cles-daniel', file: 'Les-Cles-de-Daniel-pour-la-Revelation/Les-Cles-de-Daniel-pour-la-Revelation-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {

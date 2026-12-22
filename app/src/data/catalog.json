@@ -4308,8 +4308,46 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 282867
+    },
+    {
+      "id": "cles-daniel",
+      "category": "cles",
+      "order": 7,
+      "title": "Les Clés de Daniel pour la révélation",
+      "subtitle": "La consécration, le secret de la nuit, le jeûne, l'interprétation",
+      "author": "Compilation — d'après l'Écriture",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✧",
+      "tags": [
+        "daniel",
+        "révélation",
+        "songes",
+        "mystères",
+        "jeûne",
+        "interprétation",
+        "sagesse",
+        "vision"
+      ],
+      "summary": "Les clés de Daniel, à qui Dieu révéla ce qu'aucun sage ne pouvait connaître : la consécration qui ouvre l'intelligence (Daniel 1), le secret révélé dans la nuit par la prière (Daniel 2), le jeûne qui fait venir la réponse malgré la résistance (Daniel 9–10), le don d'interpréter songes et signes (Daniel 2 ; 4–5), et le livre scellé jusqu'au temps de la fin (Daniel 12). D'après le livre de Daniel (version Louis Segond 1910) ; la révélation est demandée à Dieu seul — jamais aux morts, aux astres ou aux esprits — par un cœur pur et pour son honneur.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Daniel-pour-la-Revelation/Les-Cles-de-Daniel-pour-la-Revelation-FR.md",
+          "bytes": 9852
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Daniel-pour-la-Revelation/Les-Cles-de-Daniel-pour-la-Revelation-FR.pdf",
+          "bytes": 262468
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 272320
     }
   ],
-  "totalBytes": 4519278477,
+  "totalBytes": 4519550797,
   "generatedAt": "2026-12-22"
 }
