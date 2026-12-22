@@ -44,6 +44,7 @@ const SOURCES = [
   { bookId: 'libation-prophetique', file: 'Libation-Prophetique/Libation-Prophetique-FR.md' },
   { bookId: 'scelle-la-terre', file: 'Scelle-la-Terre/Scelle-la-Terre-FR.md' },
   { bookId: 'cles-salomon', file: 'Les-Cles-de-Salomon-pour-la-Prosperite/Les-Cles-de-Salomon-pour-la-Prosperite-FR.md' },
+  { bookId: 'cles-henoch', file: 'Les-Cles-d-Henoch-pour-la-Protection/Les-Cles-d-Henoch-pour-la-Protection-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {

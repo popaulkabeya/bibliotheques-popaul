@@ -4109,8 +4109,47 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 298761
+    },
+    {
+      "id": "cles-henoch",
+      "category": "pratique",
+      "order": 33,
+      "title": "Les Clés d'Hénoch pour la protection",
+      "subtitle": "Marcher avec Dieu, les quatre archanges, le lien du destructeur",
+      "author": "Compilation — d'après le Livre d'Hénoch",
+      "era": "1 & 2 Hénoch, trad. Morfill 1896",
+      "lang": "fr",
+      "glyph": "✴",
+      "tags": [
+        "hénoch",
+        "protection",
+        "archanges",
+        "michaël",
+        "gabriel",
+        "raphaël",
+        "ouriel",
+        "sceau",
+        "délivrance"
+      ],
+      "summary": "Les clés du patriarche qui marcha avec Dieu, pour être gardé de tout mal : marcher avec Dieu (Genèse 5,24), les quatre archanges de la Face (Michaël, Gabriel, Raphaël, Ouriel — 1 Hénoch 9 ; 40) appelés en enceinte, le lien du destructeur (Raphaël liant Azazel — 1 Hénoch 10,4), le Nom et le sceau (Psaume 91), la veille d'Hénoch et la prière de protection. D'après le Livre d'Hénoch (1 & 2 Hénoch, domaine public) et l'Écriture (Segond 1910) — sans lien avec l'ouvrage moderne sous droit d'auteur du même nom.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-d-Henoch-pour-la-Protection/Les-Cles-d-Henoch-pour-la-Protection-FR.md",
+          "bytes": 9462
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-d-Henoch-pour-la-Protection/Les-Cles-d-Henoch-pour-la-Protection-FR.pdf",
+          "bytes": 308847
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 318309
     }
   ],
-  "totalBytes": 4517848443,
+  "totalBytes": 4518166752,
   "generatedAt": "2026-12-22"
 }
