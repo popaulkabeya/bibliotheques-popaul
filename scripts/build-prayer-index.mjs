@@ -52,6 +52,7 @@ const SOURCES = [
   { bookId: 'cles-daniel', file: 'Les-Cles-de-Daniel-pour-la-Revelation/Les-Cles-de-Daniel-pour-la-Revelation-FR.md' },
   { bookId: 'cles-paul', file: 'Les-Cles-de-Paul-pour-la-Grace/Les-Cles-de-Paul-pour-la-Grace-FR.md' },
   { bookId: 'ecole-priere', file: 'A-l-Ecole-de-la-Priere/A-l-Ecole-de-la-Priere-Murray-FR.md' },
+  { bookId: 'rompre-maledictions', file: 'Rompre-les-Maledictions/Rompre-les-Maledictions-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {

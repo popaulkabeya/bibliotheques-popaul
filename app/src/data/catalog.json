@@ -4419,8 +4419,46 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 1503803
+    },
+    {
+      "id": "rompre-maledictions",
+      "category": "pratique",
+      "order": 34,
+      "title": "Rompre les Malédictions",
+      "subtitle": "Six clés pour briser l'emprise des malédictions en Christ",
+      "author": "Compilation",
+      "era": "—",
+      "lang": "fr",
+      "glyph": "⛓",
+      "tags": [
+        "malédiction",
+        "délivrance",
+        "malédictions générationnelles",
+        "sang de Christ",
+        "Galates 3,13",
+        "renoncement",
+        "bénédiction",
+        "portes ouvertes"
+      ],
+      "summary": "Un livret original sur la rupture des malédictions — générationnelles, portes ouvertes, emprise de l'ennemi — brisées en Christ, en six clés : discerner la porte, la confession et la repentance, le sang qui rachète (Galates 3,13), l'acte effacé et l'ennemi désarmé (Colossiens 2,14-15), renoncer et chasser, la bénédiction substituée. Ancré sur l'Écriture Segond 1910, nourri de Murray et Penn-Lewis (sources du domaine public).",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Rompre-les-Maledictions/Rompre-les-Maledictions-FR.md",
+          "bytes": 11728
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Rompre-les-Maledictions/Rompre-les-Maledictions-FR.pdf",
+          "bytes": 309562
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 321290
     }
   ],
-  "totalBytes": 4521339413,
+  "totalBytes": 4521660703,
   "generatedAt": "2026-12-22"
 }
