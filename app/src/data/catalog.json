@@ -4270,8 +4270,46 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 285533
+    },
+    {
+      "id": "cles-elie",
+      "category": "cles",
+      "order": 6,
+      "title": "Les Clés d'Élie pour le feu du ciel",
+      "subtitle": "La parole, le feu du Carmel, la pluie, le murmure doux, le manteau",
+      "author": "Compilation — d'après l'Écriture",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✺",
+      "tags": [
+        "élie",
+        "feu du ciel",
+        "carmel",
+        "pluie",
+        "prière",
+        "réveil",
+        "double portion",
+        "manteau"
+      ],
+      "summary": "Les clés d'Élie, le prophète du feu, pour que Dieu réponde par le feu et ramène les cœurs : la parole qui ferme le ciel (1 Rois 17 ; Jacques 5), la provision au désert (1 Rois 17), le feu du Carmel sur l'autel réparé (1 Rois 18), la pluie obtenue par la prière persévérante (1 Rois 18), le murmure doux de l'Horeb (1 Rois 19), et le manteau de la double portion (2 Rois 2). D'après l'Écriture (version Louis Segond 1910) ; le feu est demandé à Dieu seul, pour sa gloire et le retour des cœurs, jamais pour la vengeance (Luc 9,55).",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-d-Elie-pour-le-Feu-du-Ciel/Les-Cles-d-Elie-pour-le-Feu-du-Ciel-FR.md",
+          "bytes": 10823
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-d-Elie-pour-le-Feu-du-Ciel/Les-Cles-d-Elie-pour-le-Feu-du-Ciel-FR.pdf",
+          "bytes": 272044
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 282867
     }
   ],
-  "totalBytes": 4518995610,
+  "totalBytes": 4519278477,
   "generatedAt": "2026-12-22"
 }
