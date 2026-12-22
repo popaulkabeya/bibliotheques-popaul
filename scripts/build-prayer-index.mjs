@@ -43,6 +43,7 @@ const SOURCES = [
   { bookId: 'codes-psaumes', file: 'Les-Codes-Secrets-des-Psaumes/Les-Codes-Secrets-des-Psaumes-FR.md' },
   { bookId: 'libation-prophetique', file: 'Libation-Prophetique/Libation-Prophetique-FR.md' },
   { bookId: 'scelle-la-terre', file: 'Scelle-la-Terre/Scelle-la-Terre-FR.md' },
+  { bookId: 'cles-salomon', file: 'Les-Cles-de-Salomon-pour-la-Prosperite/Les-Cles-de-Salomon-pour-la-Prosperite-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {
