@@ -57,6 +57,19 @@ const SOURCES = [
   { bookId: 'cles-marie', file: 'Les-Cles-de-Marie-pour-l-Intercession/Les-Cles-de-Marie-pour-l-Intercession-FR.md' },
   { bookId: 'cles-jean', file: 'Les-Cles-de-Jean-pour-l-Amour/Les-Cles-de-Jean-pour-l-Amour-FR.md' },
   { bookId: 'cles-jacques', file: 'Les-Cles-de-Jacques-pour-la-Sagesse/Les-Cles-de-Jacques-pour-la-Sagesse-FR.md' },
+  { bookId: 'cles-abraham', file: 'Les-Cles-d-Abraham-pour-la-Foi/Les-Cles-d-Abraham-pour-la-Foi-FR.md' },
+  { bookId: 'cles-noe', file: 'Les-Cles-de-Noe-pour-l-Obeissance/Les-Cles-de-Noe-pour-l-Obeissance-FR.md' },
+  { bookId: 'cles-jacob', file: 'Les-Cles-de-Jacob-pour-la-Perseverance/Les-Cles-de-Jacob-pour-la-Perseverance-FR.md' },
+  { bookId: 'cles-joseph', file: 'Les-Cles-de-Joseph-pour-le-Pardon/Les-Cles-de-Joseph-pour-le-Pardon-FR.md' },
+  { bookId: 'cles-job', file: 'Les-Cles-de-Job-pour-la-Patience/Les-Cles-de-Job-pour-la-Patience-FR.md' },
+  { bookId: 'cles-samuel', file: 'Les-Cles-de-Samuel-pour-l-Ecoute/Les-Cles-de-Samuel-pour-l-Ecoute-FR.md' },
+  { bookId: 'cles-nehemie', file: 'Les-Cles-de-Nehemie-pour-la-Reconstruction/Les-Cles-de-Nehemie-pour-la-Reconstruction-FR.md' },
+  { bookId: 'cles-esther', file: 'Les-Cles-d-Esther-pour-le-Courage/Les-Cles-d-Esther-pour-le-Courage-FR.md' },
+  { bookId: 'cles-ruth', file: 'Les-Cles-de-Ruth-pour-la-Fidelite/Les-Cles-de-Ruth-pour-la-Fidelite-FR.md' },
+  { bookId: 'cles-esaie', file: 'Les-Cles-d-Esaie-pour-la-Vocation/Les-Cles-d-Esaie-pour-la-Vocation-FR.md' },
+  { bookId: 'cles-jonas', file: 'Les-Cles-de-Jonas-pour-la-Misericorde/Les-Cles-de-Jonas-pour-la-Misericorde-FR.md' },
+  { bookId: 'cles-jean-baptiste', file: 'Les-Cles-de-Jean-Baptiste-pour-Preparer-le-Chemin/Les-Cles-de-Jean-Baptiste-pour-Preparer-le-Chemin-FR.md' },
+  { bookId: 'cles-etienne', file: 'Les-Cles-d-Etienne-pour-le-Temoignage/Les-Cles-d-Etienne-pour-le-Temoignage-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {

@@ -4083,7 +4083,7 @@
     {
       "id": "cles-salomon",
       "category": "cles",
-      "order": 5,
+      "order": 12,
       "title": "Les Clés de Salomon pour la prospérité",
       "subtitle": "La sagesse d'abord, puis les clés de Jupiter et du Soleil",
       "author": "Compilation — d'après la Clavicule de Salomon",
@@ -4160,7 +4160,7 @@
     {
       "id": "cles-david",
       "category": "cles",
-      "order": 4,
+      "order": 11,
       "title": "Les Clés de David pour la délivrance",
       "subtitle": "La clé qui ouvre et que nul ne ferme",
       "author": "Compilation — d'après l'Écriture",
@@ -4198,7 +4198,7 @@
     {
       "id": "cles-moise",
       "category": "cles",
-      "order": 2,
+      "order": 7,
       "title": "Les Clés de Moïse pour la puissance",
       "subtitle": "Le Nom, le bâton, la main étendue, les mains levées, la face",
       "author": "Compilation — d'après l'Écriture",
@@ -4236,7 +4236,7 @@
     {
       "id": "cles-josue",
       "category": "cles",
-      "order": 3,
+      "order": 8,
       "title": "Les Clés de Josué pour la conquête",
       "subtitle": "Le courage, le passage, la marche, l'interdit ôté, le soleil arrêté",
       "author": "Compilation — d'après l'Écriture",
@@ -4274,7 +4274,7 @@
     {
       "id": "cles-elie",
       "category": "cles",
-      "order": 6,
+      "order": 13,
       "title": "Les Clés d'Élie pour le feu du ciel",
       "subtitle": "La parole, le feu du Carmel, la pluie, le murmure doux, le manteau",
       "author": "Compilation — d'après l'Écriture",
@@ -4312,7 +4312,7 @@
     {
       "id": "cles-daniel",
       "category": "cles",
-      "order": 7,
+      "order": 16,
       "title": "Les Clés de Daniel pour la révélation",
       "subtitle": "La consécration, le secret de la nuit, le jeûne, l'interprétation",
       "author": "Compilation — d'après l'Écriture",
@@ -4350,7 +4350,7 @@
     {
       "id": "cles-paul",
       "category": "cles",
-      "order": 12,
+      "order": 25,
       "title": "Les Clés de Paul pour la grâce",
       "subtitle": "La grâce qui sauve, surabonde, suffit, travaille et enseigne",
       "author": "Compilation — d'après l'Écriture",
@@ -4461,7 +4461,7 @@
     {
       "id": "cles-pierre",
       "category": "cles",
-      "order": 9,
+      "order": 21,
       "title": "Les Clés de Pierre pour l'Église",
       "subtitle": "Six clés pour bâtir, ouvrir et paître l'Église de Dieu",
       "author": "Compilation",
@@ -4501,7 +4501,7 @@
     {
       "id": "cles-marie",
       "category": "cles",
-      "order": 8,
+      "order": 20,
       "title": "Les Clés de Marie pour l'intercession",
       "subtitle": "Six clés pour apprendre à intercéder, par l'unique Médiateur",
       "author": "Compilation",
@@ -4540,7 +4540,7 @@
     {
       "id": "cles-jean",
       "category": "cles",
-      "order": 10,
+      "order": 22,
       "title": "Les Clés de Jean pour l'amour",
       "subtitle": "Six clés pour recevoir, demeurer dans et répandre l'amour de Dieu",
       "author": "Compilation",
@@ -4579,7 +4579,7 @@
     {
       "id": "cles-jacques",
       "category": "cles",
-      "order": 11,
+      "order": 23,
       "title": "Les Clés de Jacques pour la sagesse",
       "subtitle": "Six clés pour recevoir et pratiquer la sagesse d'en haut",
       "author": "Compilation",
@@ -4614,8 +4614,482 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 290140
+    },
+    {
+      "id": "cles-abraham",
+      "category": "cles",
+      "order": 3,
+      "title": "Les Clés d'Abraham pour la foi",
+      "subtitle": "Six clés pour marcher par la foi",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✵",
+      "tags": [
+        "Abraham",
+        "foi",
+        "appel",
+        "promesse",
+        "alliance",
+        "Morija",
+        "intercession",
+        "amitié de Dieu"
+      ],
+      "summary": "Abraham, père des croyants : six clés tirées de la Genèse, de Romains et d'Hébreux. L'appel qui fait partir (Genèse 12 ; Hébreux 11), la promesse crue contre toute espérance (Romains 4), l'alliance scellée (Genèse 15 et 17), l'offrande de Morija — « il sera pourvu » (Genèse 22), l'intercession pour Sodome (Genèse 18) et l'amitié de Dieu (Jacques 2). La foi se fie à Dieu, part à sa parole et attend sans le devancer. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-d-Abraham-pour-la-Foi/Les-Cles-d-Abraham-pour-la-Foi-FR.md",
+          "bytes": 9784
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-d-Abraham-pour-la-Foi/Les-Cles-d-Abraham-pour-la-Foi-FR.pdf",
+          "bytes": 270502
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 280286
+    },
+    {
+      "id": "cles-noe",
+      "category": "cles",
+      "order": 2,
+      "title": "Les Clés de Noé pour l'obéissance",
+      "subtitle": "Six clés pour obéir avec persévérance",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "❂",
+      "tags": [
+        "Noé",
+        "obéissance",
+        "arche",
+        "alliance",
+        "déluge",
+        "droiture",
+        "persévérance"
+      ],
+      "summary": "Noé, l'homme qui marcha avec Dieu dans une génération corrompue : six clés tirées de la Genèse et d'Hébreux. Marcher avec Dieu (Genèse 6), bâtir le salut par la foi avant de le voir (Hébreux 11), l'obéissance exacte au plan (Genèse 6), entrer et être scellé (Genèse 7), l'autel du recommencement (Genèse 8) et l'arc de l'alliance (Genèse 9). L'obéissance naît de la foi et se garde jusque dans le repos. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Noe-pour-l-Obeissance/Les-Cles-de-Noe-pour-l-Obeissance-FR.md",
+          "bytes": 8991
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Noe-pour-l-Obeissance/Les-Cles-de-Noe-pour-l-Obeissance-FR.pdf",
+          "bytes": 264362
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 273353
+    },
+    {
+      "id": "cles-jacob",
+      "category": "cles",
+      "order": 4,
+      "title": "Les Clés de Jacob pour la persévérance",
+      "subtitle": "Six clés pour persévérer jusqu'à la bénédiction",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "❉",
+      "tags": [
+        "Jacob",
+        "Israël",
+        "persévérance",
+        "Béthel",
+        "Peniel",
+        "lutte",
+        "bénédiction"
+      ],
+      "summary": "Jacob, l'homme qui ne lâche pas : six clés tirées de la Genèse. Saisir la promesse (Genèse 25), Béthel et le vœu (Genèse 28), servir et tenir dans la durée (Genèse 29), lutter jusqu'à la bénédiction — « je ne te laisserai point que tu ne m'aies béni » (Genèse 32), le nom nouveau (Israël) et l'infirmité qui humilie (la hanche). La persévérance s'accroche à Dieu dans la prière et accepte d'être transformée. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Jacob-pour-la-Perseverance/Les-Cles-de-Jacob-pour-la-Perseverance-FR.md",
+          "bytes": 9213
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Jacob-pour-la-Perseverance/Les-Cles-de-Jacob-pour-la-Perseverance-FR.pdf",
+          "bytes": 270449
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 279662
+    },
+    {
+      "id": "cles-joseph",
+      "category": "cles",
+      "order": 5,
+      "title": "Les Clés de Joseph pour le pardon",
+      "subtitle": "Six clés pour pardonner comme Dieu",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "❖",
+      "tags": [
+        "Joseph",
+        "pardon",
+        "providence",
+        "tentation",
+        "fidélité",
+        "réconciliation"
+      ],
+      "summary": "Joseph, vendu par ses frères et devenu leur sauveur : six clés tirées de la Genèse. Garder le songe (Genèse 37), rester pur dans la tentation (Genèse 39), la fidélité dans l'ombre (Genèse 39), lire la main de Dieu sous le mal — « Dieu l'a changé en bien » (Genèse 45 et 50), pardonner et nourrir ceux qui ont fait le mal (Genèse 50). Le pardon nomme le mal, remet la vengeance à Dieu et rend le bien pour le mal. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Joseph-pour-le-Pardon/Les-Cles-de-Joseph-pour-le-Pardon-FR.md",
+          "bytes": 9377
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Joseph-pour-le-Pardon/Les-Cles-de-Joseph-pour-le-Pardon-FR.pdf",
+          "bytes": 270278
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 279655
+    },
+    {
+      "id": "cles-job",
+      "category": "cles",
+      "order": 6,
+      "title": "Les Clés de Job pour la patience",
+      "subtitle": "Six clés pour tenir dans la souffrance",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✜",
+      "tags": [
+        "Job",
+        "patience",
+        "épreuve",
+        "souffrance",
+        "Rédempteur",
+        "persévérance",
+        "intégrité"
+      ],
+      "summary": "Job, qui tout perdit sans maudire Dieu : six clés tirées du livre de Job et de Jacques. Bénir dans la perte — « l'Éternel a donné, l'Éternel a ôté » (Job 1), garder ses lèvres (Job 2), tenir son intégrité (Job 13 et 27), espérer dans le Rédempteur vivant (Job 19), voir Dieu dans l'épreuve (Job 42) et prier pour ses accusateurs (Job 42). La patience bénit dans la perte et attend le Rédempteur. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Job-pour-la-Patience/Les-Cles-de-Job-pour-la-Patience-FR.md",
+          "bytes": 9403
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Job-pour-la-Patience/Les-Cles-de-Job-pour-la-Patience-FR.pdf",
+          "bytes": 261021
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 270424
+    },
+    {
+      "id": "cles-samuel",
+      "category": "cles",
+      "order": 10,
+      "title": "Les Clés de Samuel pour l'écoute",
+      "subtitle": "Six clés pour écouter Dieu et lui obéir",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "❇",
+      "tags": [
+        "Samuel",
+        "écoute",
+        "voix de Dieu",
+        "obéissance",
+        "intercession",
+        "discernement"
+      ],
+      "summary": "Samuel, l'enfant qui apprit à dire « parle, ton serviteur écoute » : six clés tirées des livres de Samuel. L'oreille ouverte (1 Samuel 3), discerner la voix de Dieu (1 Samuel 3), obéir mieux que sacrifier (1 Samuel 15), intercéder sans cesse (1 Samuel 12), regarder au cœur (1 Samuel 16) et servir dès l'aube (1 Samuel 2). L'écoute ouvre l'oreille, discerne la voix de Dieu et obéit. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Samuel-pour-l-Ecoute/Les-Cles-de-Samuel-pour-l-Ecoute-FR.md",
+          "bytes": 8646
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Samuel-pour-l-Ecoute/Les-Cles-de-Samuel-pour-l-Ecoute-FR.pdf",
+          "bytes": 250417
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 259063
+    },
+    {
+      "id": "cles-nehemie",
+      "category": "cles",
+      "order": 18,
+      "title": "Les Clés de Néhémie pour la reconstruction",
+      "subtitle": "Six clés pour relever les ruines",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✱",
+      "tags": [
+        "Néhémie",
+        "reconstruction",
+        "murailles",
+        "prière",
+        "persévérance",
+        "opposition"
+      ],
+      "summary": "Néhémie, qui rebâtit les murailles de Jérusalem en cinquante-deux jours : six clés tirées du livre de Néhémie. Pleurer sur les ruines et prier (Néhémie 1), la flèche de prière avant d'agir (Néhémie 2), se lever et bâtir (Néhémie 2), la truelle et l'épée — bâtir sous l'opposition (Néhémie 4), ne pas descendre de l'ouvrage (Néhémie 6) et achever et célébrer (Néhémie 6 et 8). La reconstruction unit la prière et l'ouvrage. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Nehemie-pour-la-Reconstruction/Les-Cles-de-Nehemie-pour-la-Reconstruction-FR.md",
+          "bytes": 9618
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Nehemie-pour-la-Reconstruction/Les-Cles-de-Nehemie-pour-la-Reconstruction-FR.pdf",
+          "bytes": 271476
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 281094
+    },
+    {
+      "id": "cles-esther",
+      "category": "cles",
+      "order": 17,
+      "title": "Les Clés d'Esther pour le courage",
+      "subtitle": "Six clés pour oser pour les autres",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✲",
+      "tags": [
+        "Esther",
+        "courage",
+        "jeûne",
+        "intercession",
+        "providence",
+        "délivrance"
+      ],
+      "summary": "Esther, reine qui risqua sa vie pour son peuple : six clés tirées du livre d'Esther. Reconnaître l'heure — « pour un temps comme celui-ci » (Esther 4), le jeûne avant d'agir (Esther 4), « si je péris, je périrai » (Esther 4), se présenter devant le roi (Esther 5), parler au bon moment (Esther 5) et le renversement (Esther 9). Le courage discerne l'heure, ose pour les autres et attend le renversement de Dieu. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-d-Esther-pour-le-Courage/Les-Cles-d-Esther-pour-le-Courage-FR.md",
+          "bytes": 9057
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-d-Esther-pour-le-Courage/Les-Cles-d-Esther-pour-le-Courage-FR.pdf",
+          "bytes": 266126
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 275183
+    },
+    {
+      "id": "cles-ruth",
+      "category": "cles",
+      "order": 9,
+      "title": "Les Clés de Ruth pour la fidélité",
+      "subtitle": "Six clés pour s'attacher avec constance",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✽",
+      "tags": [
+        "Ruth",
+        "fidélité",
+        "dévouement",
+        "rédempteur",
+        "refuge",
+        "lignée"
+      ],
+      "summary": "Ruth la Moabite, qui s'attacha à Naomi et à son Dieu : six clés tirées du livre de Ruth. Le choix qui s'attache — « ton peuple sera mon peuple » (Ruth 1), se réfugier sous ses ailes (Ruth 2), le travail humble (Ruth 2), s'en remettre au Rédempteur (Ruth 3), la fidélité récompensée (Ruth 4) et entrer dans la lignée — de David et du Christ (Ruth 4). La fidélité s'attache par choix et se confie au Rédempteur. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Ruth-pour-la-Fidelite/Les-Cles-de-Ruth-pour-la-Fidelite-FR.md",
+          "bytes": 9296
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Ruth-pour-la-Fidelite/Les-Cles-de-Ruth-pour-la-Fidelite-FR.pdf",
+          "bytes": 267675
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 276971
+    },
+    {
+      "id": "cles-esaie",
+      "category": "cles",
+      "order": 15,
+      "title": "Les Clés d'Ésaïe pour la vocation",
+      "subtitle": "Six clés pour répondre à l'appel de Dieu",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "❋",
+      "tags": [
+        "Ésaïe",
+        "vocation",
+        "appel",
+        "sainteté",
+        "purification",
+        "mission",
+        "me voici"
+      ],
+      "summary": "Ésaïe, qui vit le trône de Dieu et répondit « me voici » : six clés tirées du livre d'Ésaïe. Voir la sainteté de Dieu, reconnaître son impureté, recevoir le charbon ardent, répondre « me voici, envoie-moi » (Ésaïe 6), renouveler sa force en attendant l'Éternel (Ésaïe 40) et annoncer la bonne nouvelle (Ésaïe 61). La vocation naît de la vision de Dieu, passe par la purification et se livre à l'envoi. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-d-Esaie-pour-la-Vocation/Les-Cles-d-Esaie-pour-la-Vocation-FR.md",
+          "bytes": 9146
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-d-Esaie-pour-la-Vocation/Les-Cles-d-Esaie-pour-la-Vocation-FR.pdf",
+          "bytes": 266573
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 275719
+    },
+    {
+      "id": "cles-jonas",
+      "category": "cles",
+      "order": 14,
+      "title": "Les Clés de Jonas pour la miséricorde",
+      "subtitle": "Six clés pour recevoir et partager la miséricorde",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "❊",
+      "tags": [
+        "Jonas",
+        "miséricorde",
+        "repentance",
+        "seconde chance",
+        "Ninive",
+        "pitié"
+      ],
+      "summary": "Jonas, repris par la miséricorde qu'il refusait aux autres : six clés tirées du livre de Jonas. Ne pas fuir l'appel (Jonas 1), crier des profondeurs (Jonas 2), recevoir la seconde parole — la seconde chance (Jonas 3), annoncer même aux ennemis (Jonas 3), la repentance qui détourne le jugement (Jonas 3) et épouser la pitié de Dieu (Jonas 4). La miséricorde se reçoit, s'annonce même aux ennemis et s'épouse quand Dieu épargne. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Jonas-pour-la-Misericorde/Les-Cles-de-Jonas-pour-la-Misericorde-FR.md",
+          "bytes": 9289
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Jonas-pour-la-Misericorde/Les-Cles-de-Jonas-pour-la-Misericorde-FR.pdf",
+          "bytes": 255572
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 264861
+    },
+    {
+      "id": "cles-jean-baptiste",
+      "category": "cles",
+      "order": 19,
+      "title": "Les Clés de Jean-Baptiste pour préparer le chemin",
+      "subtitle": "Six clés pour préparer le Seigneur et s'effacer",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✞",
+      "tags": [
+        "Jean-Baptiste",
+        "précurseur",
+        "repentance",
+        "humilité",
+        "témoignage",
+        "s'effacer"
+      ],
+      "summary": "Jean-Baptiste, le précurseur qui prépara la venue du Seigneur : six clés tirées des Évangiles. Aplanir le chemin (Luc 3), appeler à la repentance (Luc 3), montrer l'Agneau — « voici l'Agneau de Dieu » (Jean 1), diminuer pour qu'il croisse (Jean 3), être la voix et non la Parole (Jean 1) et tenir fidèle jusqu'au bout (Luc 7). Préparer le chemin, c'est ôter les obstacles, montrer le Christ et s'effacer devant lui. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Jean-Baptiste-pour-Preparer-le-Chemin/Les-Cles-de-Jean-Baptiste-pour-Preparer-le-Chemin-FR.md",
+          "bytes": 9365
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Jean-Baptiste-pour-Preparer-le-Chemin/Les-Cles-de-Jean-Baptiste-pour-Preparer-le-Chemin-FR.pdf",
+          "bytes": 272085
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 281450
+    },
+    {
+      "id": "cles-etienne",
+      "category": "cles",
+      "order": 24,
+      "title": "Les Clés d'Étienne pour le témoignage",
+      "subtitle": "Six clés pour témoigner de Christ jusqu'au bout",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✟",
+      "tags": [
+        "Étienne",
+        "témoignage",
+        "martyr",
+        "Esprit",
+        "pardon",
+        "ciel ouvert"
+      ],
+      "summary": "Étienne, premier martyr, fidèle jusqu'à la mort : six clés tirées des Actes. Être plein de foi et d'Esprit (Actes 6), la sagesse qu'on ne peut contredire (Actes 6), le visage transformé (Actes 6), voir le ciel ouvert et Jésus debout (Actes 7), remettre son esprit et pardonner à ses bourreaux (Actes 7) et le grain qui porte du fruit — d'où surgit Paul (Actes 8 ; Jean 12). Le témoignage se puise dans l'Esprit, pardonne et porte du fruit caché. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-d-Etienne-pour-le-Temoignage/Les-Cles-d-Etienne-pour-le-Temoignage-FR.md",
+          "bytes": 9671
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-d-Etienne-pour-le-Temoignage/Les-Cles-d-Etienne-pour-le-Temoignage-FR.pdf",
+          "bytes": 265159
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 274830
     }
   ],
-  "totalBytes": 4522814202,
+  "totalBytes": 4526386753,
   "generatedAt": "2026-12-22"
 }
