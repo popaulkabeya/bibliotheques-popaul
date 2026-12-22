@@ -54,6 +54,7 @@ const SOURCES = [
   { bookId: 'ecole-priere', file: 'A-l-Ecole-de-la-Priere/A-l-Ecole-de-la-Priere-Murray-FR.md' },
   { bookId: 'rompre-maledictions', file: 'Rompre-les-Maledictions/Rompre-les-Maledictions-FR.md' },
   { bookId: 'cles-pierre', file: 'Les-Cles-de-Pierre-pour-l-Eglise/Les-Cles-de-Pierre-pour-l-Eglise-FR.md' },
+  { bookId: 'cles-marie', file: 'Les-Cles-de-Marie-pour-l-Intercession/Les-Cles-de-Marie-pour-l-Intercession-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {
