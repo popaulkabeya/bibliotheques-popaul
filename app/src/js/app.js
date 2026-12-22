@@ -136,7 +136,10 @@ function route() {
     const cat = kind === 'c' ? a : '';
     lib.markNav(cat);
     lib.renderPrayerResults();
-    lib.renderShelves(cat);
+    // Une catégorie marquée « série » a sa page dédiée, sauf pendant une recherche.
+    const catObj = cat ? lib.catOf(cat) : null;
+    if (catObj?.serie && !lib.state.query.trim()) lib.renderSerie(cat);
+    else lib.renderShelves(cat);
   }
   window.scrollTo({ top: 0 });
 }
@@ -191,12 +194,13 @@ function wire() {
 
   // — ouverture d'une fiche —
   $('shelves').addEventListener('click', (e) => {
-    const card = e.target.closest('.card');
+    const card = e.target.closest('.card, .skey');
     if (card) sheet(lib.bookOf(card.dataset.book));
   });
   $('shelves').addEventListener('keydown', (e) => {
-    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('card')) {
-      e.preventDefault(); sheet(lib.bookOf(e.target.dataset.book));
+    const card = e.target.closest?.('.card, .skey');
+    if ((e.key === 'Enter' || e.key === ' ') && card) {
+      e.preventDefault(); sheet(lib.bookOf(card.dataset.book));
     }
   });
   $('pratique').addEventListener('click', (e) => {

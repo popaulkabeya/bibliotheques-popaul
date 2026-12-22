@@ -211,6 +211,71 @@ export function renderShelves(onlyCat = '') {
   $('hero').hidden = !!(state.query || onlyCat);
 }
 
+/* ═══════════════ Page « série » (Les Clés des Élus) ═══════════════ */
+
+/** « Les Clés de X pour Y » → { figure:'X', vertu:'Y' }. */
+function figureEtVertu(book) {
+  const m = book.title.match(/^Les Clés d[e']\s*(.+?)\s+pour\s+(.+)$/i);
+  if (m) return { figure: m[1], vertu: m[2].replace(/^(la|le|l'|les|l’)\s*/i, '') };
+  return { figure: book.title, vertu: '' };
+}
+
+/** Une clé = une tuile numérotée, cliquable, qui ouvre la fiche du livret. */
+function serieItemHtml(book, n) {
+  const { figure, vertu } = figureEtVertu(book);
+  const prog = state.progress.get(book.id);
+  const pct = prog?.percent || 0;
+  return `
+  <article class="skey" data-book="${book.id}" tabindex="0" role="button"
+           aria-label="${escapeHtml(book.title)}">
+    <span class="skey-n">${n}</span>
+    <span class="skey-glyph">${book.glyph}</span>
+    <span class="skey-body">
+      <b class="skey-fig">${escapeHtml(figure)}</b>
+      ${vertu ? `<span class="skey-vertu">${escapeHtml(vertu)}</span>` : ''}
+    </span>
+    ${state.cached.has(book.id) ? '<span class="skey-badge" title="Hors-ligne">⤓</span>' : ''}
+    ${pct >= 97 ? '<span class="skey-badge" title="Lu">✓</span>'
+      : pct ? `<span class="skey-badge" title="${pct} % lu">◐</span>` : ''}
+  </article>`;
+}
+
+/** Page dédiée d'une catégorie-série : en-tête narratif + clés groupées Ancien / Nouveau Testament. */
+export function renderSerie(catId) {
+  const cat = catOf(catId);
+  const books = booksIn(catId);              // déjà triés par order
+  // La première figure du Nouveau Testament ouvre la seconde partie.
+  const NT = new Set(['cles-jean-baptiste', 'cles-marie', 'cles-pierre', 'cles-jean',
+                      'cles-jacques', 'cles-etienne', 'cles-paul']);
+  const idxNT = books.findIndex((b) => NT.has(b.id));
+  const ancien = idxNT < 0 ? books : books.slice(0, idxNT);
+  const nouveau = idxNT < 0 ? [] : books.slice(idxNT);
+
+  const bloc = (titre, sous, liste, depart) => liste.length ? `
+    <div class="serie-part">
+      <div class="serie-part-head"><h3>${titre}</h3><span>${escapeHtml(sous)}</span></div>
+      <div class="serie-keys">${liste.map((b, i) => serieItemHtml(b, depart + i)).join('')}</div>
+    </div>` : '';
+
+  $('shelves').innerHTML = `
+  <section class="serie" style="--cat:${cat.accent}">
+    <header class="serie-hero">
+      <div class="serie-mark">${cat.glyph}</div>
+      <h2>${escapeHtml(cat.name)}</h2>
+      ${cat.serieBaseline ? `<p class="serie-baseline">${escapeHtml(cat.serieBaseline)}</p>` : ''}
+      <p class="serie-intro">${escapeHtml(cat.intro)}</p>
+      <div class="serie-stats">
+        <span><b>${books.length}</b> clés</span>
+        <span><b>${ancien.length}</b> Ancien Testament</span>
+        <span><b>${nouveau.length}</b> Nouveau Testament</span>
+      </div>
+    </header>
+    ${bloc('Ancien Testament', 'Des patriarches aux prophètes', ancien, 1)}
+    ${bloc('Nouveau Testament', 'Du précurseur à l’Apôtre', nouveau, ancien.length + 1)}
+    <p class="serie-foot">Chaque clé est un livret de prière tiré de l’Écriture (Louis Segond 1910) : on invoque Dieu seul, à son honneur.</p>
+  </section>`;
+}
+
 /* ═══════════════ Reprendre la lecture ═══════════════ */
 
 export function renderContinue() {

@@ -56,7 +56,9 @@
       "name": "Les Clés des Élus",
       "glyph": "⚿",
       "accent": "#b08d57",
-      "intro": "Quatre clés tirées des grandes figures de l'Écriture — Hénoch, Moïse, David et Salomon — pour la protection, la puissance, la délivrance et la prospérité."
+      "intro": "Vingt-cinq clés tirées des grandes figures de l'Écriture, d'Hénoch à l'Apôtre Paul — une porte par vie, une vertu par figure. De la Genèse à l'Église, chaque livret ouvre, par la prière, ce que cette vie enseigne : la foi, l'obéissance, la persévérance, le pardon, la patience, la puissance, la sagesse, la grâce.",
+      "serie": true,
+      "serieBaseline": "De la Genèse à l'Église"
     }
   ],
   "books": [
