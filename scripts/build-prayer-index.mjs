@@ -56,6 +56,7 @@ const SOURCES = [
   { bookId: 'cles-pierre', file: 'Les-Cles-de-Pierre-pour-l-Eglise/Les-Cles-de-Pierre-pour-l-Eglise-FR.md' },
   { bookId: 'cles-marie', file: 'Les-Cles-de-Marie-pour-l-Intercession/Les-Cles-de-Marie-pour-l-Intercession-FR.md' },
   { bookId: 'cles-jean', file: 'Les-Cles-de-Jean-pour-l-Amour/Les-Cles-de-Jean-pour-l-Amour-FR.md' },
+  { bookId: 'cles-jacques', file: 'Les-Cles-de-Jacques-pour-la-Sagesse/Les-Cles-de-Jacques-pour-la-Sagesse-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {

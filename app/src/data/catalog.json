@@ -4350,7 +4350,7 @@
     {
       "id": "cles-paul",
       "category": "cles",
-      "order": 11,
+      "order": 12,
       "title": "Les Clés de Paul pour la grâce",
       "subtitle": "La grâce qui sauve, surabonde, suffit, travaille et enseigne",
       "author": "Compilation — d'après l'Écriture",
@@ -4575,8 +4575,47 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 275612
+    },
+    {
+      "id": "cles-jacques",
+      "category": "cles",
+      "order": 11,
+      "title": "Les Clés de Jacques pour la sagesse",
+      "subtitle": "Six clés pour recevoir et pratiquer la sagesse d'en haut",
+      "author": "Compilation",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✷",
+      "tags": [
+        "Jacques",
+        "sagesse",
+        "épître de Jacques",
+        "épreuve",
+        "langue",
+        "sagesse d'en haut",
+        "humilité",
+        "prière",
+        "foi et œuvres"
+      ],
+      "summary": "Jacques, auteur de l'épître de la sagesse pratique du Nouveau Testament : six clés tirées de son épître. Demander la sagesse à Dieu (Jacques 1), la trouver dans l'épreuve (Jacques 1), faire la Parole et non l'entendre seulement (Jacques 1), brider la langue (Jacques 3), recevoir la sagesse d'en haut — pure, pacifique, miséricordieuse (Jacques 3) — et s'humilier et prier avec instance (Jacques 4–5). La sagesse vient de Dieu, se demande par la foi et se prouve par les œuvres. Écritures Segond 1910. L'une des « Clés des Élus ».",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Jacques-pour-la-Sagesse/Les-Cles-de-Jacques-pour-la-Sagesse-FR.md",
+          "bytes": 10882
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Jacques-pour-la-Sagesse/Les-Cles-de-Jacques-pour-la-Sagesse-FR.pdf",
+          "bytes": 279258
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 290140
     }
   ],
-  "totalBytes": 4522524062,
+  "totalBytes": 4522814202,
   "generatedAt": "2026-12-22"
 }
