@@ -53,6 +53,7 @@ const SOURCES = [
   { bookId: 'cles-paul', file: 'Les-Cles-de-Paul-pour-la-Grace/Les-Cles-de-Paul-pour-la-Grace-FR.md' },
   { bookId: 'ecole-priere', file: 'A-l-Ecole-de-la-Priere/A-l-Ecole-de-la-Priere-Murray-FR.md' },
   { bookId: 'rompre-maledictions', file: 'Rompre-les-Maledictions/Rompre-les-Maledictions-FR.md' },
+  { bookId: 'cles-pierre', file: 'Les-Cles-de-Pierre-pour-l-Eglise/Les-Cles-de-Pierre-pour-l-Eglise-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {
