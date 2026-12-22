@@ -47,6 +47,7 @@ const SOURCES = [
   { bookId: 'cles-henoch', file: 'Les-Cles-d-Henoch-pour-la-Protection/Les-Cles-d-Henoch-pour-la-Protection-FR.md' },
   { bookId: 'cles-david', file: 'Les-Cles-de-David-pour-la-Delivrance/Les-Cles-de-David-pour-la-Delivrance-FR.md' },
   { bookId: 'cles-moise', file: 'Les-Cles-de-Moise-pour-la-Puissance/Les-Cles-de-Moise-pour-la-Puissance-FR.md' },
+  { bookId: 'cles-josue', file: 'Les-Cles-de-Josue-pour-la-Conquete/Les-Cles-de-Josue-pour-la-Conquete-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {

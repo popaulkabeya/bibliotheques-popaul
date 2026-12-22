@@ -4083,7 +4083,7 @@
     {
       "id": "cles-salomon",
       "category": "cles",
-      "order": 4,
+      "order": 5,
       "title": "Les Clés de Salomon pour la prospérité",
       "subtitle": "La sagesse d'abord, puis les clés de Jupiter et du Soleil",
       "author": "Compilation — d'après la Clavicule de Salomon",
@@ -4160,7 +4160,7 @@
     {
       "id": "cles-david",
       "category": "cles",
-      "order": 3,
+      "order": 4,
       "title": "Les Clés de David pour la délivrance",
       "subtitle": "La clé qui ouvre et que nul ne ferme",
       "author": "Compilation — d'après l'Écriture",
@@ -4232,8 +4232,46 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 280817
+    },
+    {
+      "id": "cles-josue",
+      "category": "cles",
+      "order": 3,
+      "title": "Les Clés de Josué pour la conquête",
+      "subtitle": "Le courage, le passage, la marche, l'interdit ôté, le soleil arrêté",
+      "author": "Compilation — d'après l'Écriture",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✹",
+      "tags": [
+        "josué",
+        "conquête",
+        "jéricho",
+        "jourdain",
+        "victoire",
+        "possession",
+        "combat spirituel",
+        "courage"
+      ],
+      "summary": "Les clés de Josué, qui conduisit le peuple dans la terre promise, pour entrer, vaincre et posséder l'héritage : le courage et la Parole (Josué 1), le passage du Jourdain (Josué 3–4), la marche de Jéricho qui abat la muraille imprenable (Josué 6), l'interdit ôté du camp (Josué 7), le soleil arrêté quand Dieu combat (Josué 10), et la prise de possession tenue par la fidélité (Josué 1 ; 24,15). D'après le livre de Josué (version Louis Segond 1910) ; la conquête est demandée à Dieu seul, qui combat pour les siens, et à son honneur.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-Josue-pour-la-Conquete/Les-Cles-de-Josue-pour-la-Conquete-FR.md",
+          "bytes": 10119
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-Josue-pour-la-Conquete/Les-Cles-de-Josue-pour-la-Conquete-FR.pdf",
+          "bytes": 275414
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 285533
     }
   ],
-  "totalBytes": 4518710077,
+  "totalBytes": 4518995610,
   "generatedAt": "2026-12-22"
 }
