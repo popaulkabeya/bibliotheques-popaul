@@ -4148,8 +4148,46 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 318309
+    },
+    {
+      "id": "cles-david",
+      "category": "pratique",
+      "order": 34,
+      "title": "Les Clés de David pour la délivrance",
+      "subtitle": "La clé qui ouvre et que nul ne ferme",
+      "author": "Compilation — d'après l'Écriture",
+      "era": "Bible, Segond 1910",
+      "lang": "fr",
+      "glyph": "✤",
+      "tags": [
+        "david",
+        "délivrance",
+        "clé de david",
+        "psaumes",
+        "louange",
+        "combat spirituel",
+        "prison",
+        "oppression"
+      ],
+      "summary": "Les clés de David, le grand délivré, pour que les captifs sortent et que l'oppresseur soit chassé : la clé qui ouvre et que nul ne ferme (Ésaïe 22,22 ; Apocalypse 3,7), le cri de David (Psaume 34), la harpe qui chasse l'esprit mauvais (1 Samuel 16), la fronde qui abat le géant au Nom de Dieu (1 Samuel 17), la clé qui ferme la porte à l'ennemi, et la prière de délivrance de David. D'après l'Écriture (version Louis Segond 1910) ; la délivrance est demandée à Dieu seul, par le Christ qui tient la clef de David.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Les-Cles-de-David-pour-la-Delivrance/Les-Cles-de-David-pour-la-Delivrance-FR.md",
+          "bytes": 7798
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Les-Cles-de-David-pour-la-Delivrance/Les-Cles-de-David-pour-la-Delivrance-FR.pdf",
+          "bytes": 254710
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 262508
     }
   ],
-  "totalBytes": 4518166752,
+  "totalBytes": 4518429260,
   "generatedAt": "2026-12-22"
 }
