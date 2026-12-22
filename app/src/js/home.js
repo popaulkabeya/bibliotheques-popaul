@@ -11,6 +11,10 @@ import { resumer } from './progress.js';
 
 const $ = (id) => document.getElementById(id);
 
+const NOMBRES_FR = ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept',
+  'huit', 'neuf', 'dix', 'onze', 'douze'];
+const enLettres = (n) => NOMBRES_FR[n] || String(n);
+
 /* ─────────── L'office du moment ─────────── */
 
 const OFFICES = [
@@ -148,7 +152,7 @@ export async function renderHome() {
     </section>` : ''}
 
     <section class="home-block">
-      <h2 class="home-h">Les six corpus</h2>
+      <h2 class="home-h">Les ${enLettres(state.catalog.categories.length)} corpus</h2>
       <div class="home-corpus">${state.catalog.categories
         .slice().sort((a, b) => a.order - b.order).map(corpusTile).join('')}</div>
     </section>

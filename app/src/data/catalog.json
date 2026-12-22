@@ -49,6 +49,14 @@
       "glyph": "☩",
       "accent": "#6ea88f",
       "intro": "Le retour au quotidien : offices, oraisons et recueils destinés à être récités, pas seulement lus."
+    },
+    {
+      "id": "cles",
+      "order": 7,
+      "name": "Les Clés des Élus",
+      "glyph": "⚿",
+      "accent": "#b08d57",
+      "intro": "Quatre clés tirées des grandes figures de l'Écriture — Hénoch, Moïse, David et Salomon — pour la protection, la puissance, la délivrance et la prospérité."
     }
   ],
   "books": [
@@ -4074,8 +4082,8 @@
     },
     {
       "id": "cles-salomon",
-      "category": "grimoires",
-      "order": 20,
+      "category": "cles",
+      "order": 4,
       "title": "Les Clés de Salomon pour la prospérité",
       "subtitle": "La sagesse d'abord, puis les clés de Jupiter et du Soleil",
       "author": "Compilation — d'après la Clavicule de Salomon",
@@ -4112,8 +4120,8 @@
     },
     {
       "id": "cles-henoch",
-      "category": "pratique",
-      "order": 33,
+      "category": "cles",
+      "order": 1,
       "title": "Les Clés d'Hénoch pour la protection",
       "subtitle": "Marcher avec Dieu, les quatre archanges, le lien du destructeur",
       "author": "Compilation — d'après le Livre d'Hénoch",
@@ -4151,8 +4159,8 @@
     },
     {
       "id": "cles-david",
-      "category": "pratique",
-      "order": 34,
+      "category": "cles",
+      "order": 3,
       "title": "Les Clés de David pour la délivrance",
       "subtitle": "La clé qui ouvre et que nul ne ferme",
       "author": "Compilation — d'après l'Écriture",
@@ -4189,8 +4197,8 @@
     },
     {
       "id": "cles-moise",
-      "category": "pratique",
-      "order": 35,
+      "category": "cles",
+      "order": 2,
       "title": "Les Clés de Moïse pour la puissance",
       "subtitle": "Le Nom, le bâton, la main étendue, les mains levées, la face",
       "author": "Compilation — d'après l'Écriture",
