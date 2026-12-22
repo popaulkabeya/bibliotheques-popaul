@@ -4380,8 +4380,47 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 284813
+    },
+    {
+      "id": "ecole-priere",
+      "category": "pratique",
+      "order": 33,
+      "title": "À l'École de la Prière",
+      "subtitle": "Trente-et-une leçons sur « Seigneur, enseigne-nous à prier »",
+      "author": "Andrew Murray",
+      "era": "1885",
+      "lang": "fr",
+      "glyph": "✦",
+      "tags": [
+        "prière",
+        "intercession",
+        "Andrew Murray",
+        "Notre Père",
+        "foi",
+        "demeurer en Christ",
+        "au nom de Jésus",
+        "George Müller",
+        "classique"
+      ],
+      "summary": "Le classique d'Andrew Murray (1885) en nouvelle traduction française intégrale d'après l'original anglais du domaine public : trente-et-une leçons sur la prière, de « Seigneur, enseigne-nous à prier » à « Priez sans cesse », chacune close d'une prière. Comprend l'annexe « George Müller et le secret de sa puissance dans la prière ». Citations bibliques Segond 1910.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "A-l-Ecole-de-la-Priere/A-l-Ecole-de-la-Priere-Murray-FR.md",
+          "bytes": 307240
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "A-l-Ecole-de-la-Priere/A-l-Ecole-de-la-Priere-Murray-FR.pdf",
+          "bytes": 1196563
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "bytes": 1503803
     }
   ],
-  "totalBytes": 4519835610,
+  "totalBytes": 4521339413,
   "generatedAt": "2026-12-22"
 }

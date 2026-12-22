@@ -51,6 +51,7 @@ const SOURCES = [
   { bookId: 'cles-elie', file: 'Les-Cles-d-Elie-pour-le-Feu-du-Ciel/Les-Cles-d-Elie-pour-le-Feu-du-Ciel-FR.md' },
   { bookId: 'cles-daniel', file: 'Les-Cles-de-Daniel-pour-la-Revelation/Les-Cles-de-Daniel-pour-la-Revelation-FR.md' },
   { bookId: 'cles-paul', file: 'Les-Cles-de-Paul-pour-la-Grace/Les-Cles-de-Paul-pour-la-Grace-FR.md' },
+  { bookId: 'ecole-priere', file: 'A-l-Ecole-de-la-Priere/A-l-Ecole-de-la-Priere-Murray-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {
