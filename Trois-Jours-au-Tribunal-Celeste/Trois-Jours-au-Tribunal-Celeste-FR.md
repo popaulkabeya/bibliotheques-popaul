@@ -13,6 +13,47 @@
 
 *Source : composé pour ce fascicule ; appuyé sur les Psaumes 7 et 35, Hébreux 10, 19 ; Daniel 7, 9-10 ; Colossiens 2, 14 ; Romains 12, 19 ; Jacques 4, 7.*
 
+### Suis-je concerné ? Le discernement d'entrée
+*Rubrique : à lire avant de commencer. Toute prière lente n'est pas une prière accusée ; on vérifie d'abord sur quel terrain l'on se trouve.*
+
+> Une demande peut tarder pour deux raisons très différentes. Parfois Dieu dit « pas encore » : il prépare, comme il a fait attendre Abraham pour le fils promis et Joseph dans la prison. Ce « pas encore » vient avec une paix et une consigne — achever, mettre en ordre, laisser mûrir. Parfois, au contraire, une accusation retient la réponse : non un refus, mais une cause en instance. Celle-là ne vient pas avec une consigne, mais avec un reproche — une lourdeur, une honte, une voix qui rappelle les fautes et laisse plus accablé qu'au début.
+>
+> La question du discernement est donc simple : quand je prie sur ce sujet, qu'est-ce qui monte en moi ? Une direction paisible, ou un reproche sans issue ? Si c'est une consigne, on obéit et l'on attend sans se troubler : ces trois jours ne sont pas pour cela. Si c'est un reproche, une cause est ouverte, et c'est précisément ce que l'on vient plaider.
+
+*Source : composé pour ce fascicule ; appuyé sur Genèse 15 ; 39 à 41 ; Habacuc 2, 3 ; Psaume 139, 23-24.*
+
+> Sonde-moi, ô Dieu, et connais mon cœur !
+> Éprouve-moi, et connais mes pensées !
+> Regarde si je suis sur une mauvaise voie,
+> Et conduis-moi sur la voie de l'éternité !
+
+*Source : Psaume 139, 23-24, d'après Louis Segond 1910.*
+
+### L'examen des motifs
+*Rubrique : avant de plaider, on se sonde honnêtement — non pour se charger, mais pour savoir quelle pièce retirer de la table. Personne d'autre ne lit cet examen.*
+
+> Une accusation ne tient jamais « parce que je suis mauvais » : elle s'appuie sur un motif précis. En voici huit à passer en revue devant Dieu :
+>
+> 1. Une **parole dite contre soi-même** — « je ne réussirai jamais », « l'argent ne reste pas chez moi » (Proverbes 18, 21 ; Matthieu 12, 36-37).
+> 2. Un **vœu promis et non tenu** (Ecclésiaste 5, 3-4).
+> 3. Une **alliance ou un accord contracté hors de Dieu** (Exode 23, 32).
+> 4. Une **rancune gardée**, une plainte jamais retirée (Marc 11, 25).
+> 5. Un **tort fait à autrui** et non réparé (Matthieu 5, 23-24).
+> 6. Une **faute cachée** — ce que nul ne sait : ce qui est confessé sort du dossier, ce qui est tu y reste (1 Jean 1, 9).
+> 7. Une **affaire de la lignée** — que l'on confesse comme Daniel pour demander grâce, **sans jamais désigner un coupable** dans sa famille (Daniel 9, 4-5 ; Néhémie 9, 2).
+> 8. Un **jugement porté sur les autres**, qui revient sur soi à la même mesure (Matthieu 7, 1-2).
+>
+> Si, après un examen honnête, on ne trouve rien, on n'invente aucune faute : certaines accusations sont sans fondement, comme pour Job. On se tient alors sur une seule parole : « Qui accusera les élus de Dieu ? C'est Dieu qui justifie ! » (Romains 8, 33).
+
+*Source : composé pour ce fascicule ; appuyé sur Proverbes 18, 21 ; Matthieu 12, 36-37 ; Ecclésiaste 5, 3-4 ; Exode 23, 32 ; Marc 11, 25 ; Matthieu 5, 23-24 ; 1 Jean 1, 9 ; Daniel 9, 4-5 ; Néhémie 9, 2 ; Matthieu 7, 1-2 ; Job 1, 1 ; Romains 8, 33.*
+
+### La prière de l'examen
+*Rubrique : à prononcer une fois l'examen fait, avant d'entrer dans les trois jours.*
+
+> Seigneur, j'ai ouvert devant toi, sans me cacher, ce qui pouvait donner prise. Ce que ton Esprit a mis en lumière, je ne l'excuse pas : je le reconnais et je m'en détourne. Ce que je ne vois pas, montre-le-moi en chemin. Et là où l'accusation est sans fondement, qu'elle tombe, car c'est toi qui justifies. J'entre dans ces trois jours les mains ouvertes, m'appuyant non sur mon innocence, mais sur le sang de ton Fils. Au nom de Jésus. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de 1 Jean 1, 9 et de Romains 8, 33.*
+
 ### Les huit temps du jour
 *Rubrique : l'horaire des trois jours — une prière au lever, six haltes courtes toutes les deux heures de huit heures à dix-huit heures, et une prière au coucher. Deux ou trois minutes suffisent ; ce qui compte, c'est de revenir.*
 
@@ -447,6 +488,24 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 *Source : Apocalypse 12, 11, d'après Louis Segond 1910.*
 
 
+### Ne pas rouvrir le dossier par sa bouche
+*Rubrique : après le verdict, le piège le plus fréquent est de redéposer soi-même la vieille pièce. Une mauvaise journée, et la vieille phrase ressort. On la remplace.*
+
+> Une cause jugée ne se rejuge pas pour les mêmes faits ; mais une parole négative, redite, est une pièce neuve que l'on pose soi-même sur la table. Aussi, après le verdict, on veille sur sa bouche et l'on échange les vieilles phrases contre la chose jugée :
+>
+> — au lieu de « rien ne marche jamais pour moi » : « ma cause est jugée, j'avance » ;
+> — au lieu de « je suis maudit » : « il n'y a aucune condamnation pour moi en Jésus-Christ » ;
+> — au lieu de « ce pays ne me donnera rien » : « ce qui m'est destiné me trouvera » ;
+> — au lieu de « je suis fatigué de prier » : « mon Avocat plaide encore pour moi ».
+>
+> Si une faute nouvelle survient, c'est une affaire nouvelle : on la reconnaît le jour même, et elle ne devient jamais un dossier (1 Jean 2, 1).
+
+*Source : composé pour ce fascicule ; appuyé sur Romains 8, 1 ; Proverbes 18, 21 ; 1 Jean 2, 1.*
+
+> Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ.
+
+*Source : Romains 8, 1, d'après Louis Segond 1910.*
+
 # 7. Les armes du plaidoyer — psaumes du tribunal
 
 *Rubrique : à joindre aux trois jours. Ces armes sont tirées des livrets compagnons « Les Codes Secrets des Psaumes » et « Scelle la Terre ». On les emploie au temps de 14 h (« Plaider ma cause »), ou chaque fois que l'accusateur élève la voix.*
@@ -552,7 +611,7 @@ La réclamation et la restitution se demandent à Dieu, le juste Juge, et se re�
 ### Textes bibliques
 *Rubrique : édition retenue.*
 
-Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 10, 24, 31, 34, 35, 37, 43, 64, 70, 90, 91, 95, 100, 103, 109, 118, 121, 130, 140, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Ésaïe 54, 17 ; Job 38, 11 ; Matthieu 18, 18 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 6, 10 ; 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25 ; Psaume 9, 5 ; Exode 22, 1-7 ; Proverbes 6, 30-31 ; Proverbes 13, 22 ; 1 Samuel 30, 8.18-19 ; Job 42, 10 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Abdias 1, 17.
+Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 10, 24, 31, 34, 35, 37, 43, 64, 70, 90, 91, 95, 100, 103, 109, 118, 121, 130, 140, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Ésaïe 54, 17 ; Job 38, 11 ; Matthieu 18, 18 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 6, 10 ; 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25 ; Psaume 9, 5 ; Exode 22, 1-7 ; Proverbes 6, 30-31 ; Proverbes 13, 22 ; 1 Samuel 30, 8.18-19 ; Job 42, 10 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Abdias 1, 17. S'y ajoutent, pour le discernement d'entrée, l'examen des motifs et l'après-verdict : Psaume 139, 23-24 ; Genèse 15 ; 39 à 41 ; Habacuc 2, 3 ; Proverbes 18, 21 ; Matthieu 12, 36-37 ; Ecclésiaste 5, 3-4 ; Exode 23, 32 ; Marc 11, 25 ; Matthieu 5, 23-24 ; 7, 1-2 ; 1 Jean 1, 9 ; 2, 1 ; Daniel 9, 4-5 ; Néhémie 9, 2 ; Job 1, 1.
 
 ### Prières composées
 *Rubrique : ce qui n'est pas biblique dans ce fascicule.*
@@ -564,3 +623,5 @@ Enrichissement : la section « Les armes du plaidoyer » ajoute un florilège de
 Passerelles : deux renvois relient ce fascicule aux clés compagnonnes de la série « Les Clés des Élus » — « Les Clés de Daniel pour la révélation » pour la vision de la cour céleste (Daniel 7, 9-10), et « Les Clés d'Esther pour le courage » pour le retournement de l'accusation (le décret d'Haman retombé sur sa tête, Esther 7, 10 ; 9, 25).
 
 Enrichissement : la section « La réclamation et la restitution » ajoute, après le verdict, une plainte, un fondement légal (l'accusation illégale, l'acte annulé à la croix), la loi de restitution du voleur, un décret de réclamation et de restitution, une invocation pour la restitution, une prière de restitution et la récupération à la manière de David à Tsiklag — sur la trame d'Exode 22 ; Proverbes 6, 30-31 ; Job 42, 10 ; 1 Samuel 30 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Proverbes 13, 22 ; Abdias 1, 17. La restitution est demandée à Dieu et reçue de sa main, sans reprise de force du bien d'un homme (Romains 12, 19).
+
+Enrichissement : trois apports de discernement et de suivi — « Suis-je concerné ? » (distinguer le « pas encore » de Dieu du dossier d'accusation), « L'examen des motifs » (huit motifs à se sonder, la lignée confessée sans accuser personne) et « Ne pas rouvrir le dossier par sa bouche » (après le verdict) — composés pour ce fascicule sur la seule Écriture, sans reproduire aucun texte d'ouvrage protégé.
