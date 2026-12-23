@@ -54,6 +54,41 @@
 
 *Source : composée pour ce fascicule, sur la trame de 1 Jean 1, 9 et de Romains 8, 33.*
 
+### Le rituel de l'encens, de l'huile et de la coupe
+*Rubrique : facultatif, au seuil de chaque jour — au lever, ou à la première halte. Trois signes, et rien de plus : un peu d'encens que l'on allume, un peu d'huile dont on se marque le front, une coupe de vin — ou de jus de raisin — que l'on tient. Ils ne sont qu'un langage : l'encens dit la prière qui monte, l'huile l'onction de l'Esprit et la consécration, la coupe le sang qui plaide. Ils n'ont aucun pouvoir en eux-mêmes ; c'est Dieu seul que l'on invoque, et c'est le cœur, non la fumée, l'huile ni la coupe, qui est entendu. Qui ne peut les avoir fait les gestes en esprit : la vérité de l'office n'en dépend pas.*
+
+**L'encens — la prière qui monte devant le trône.** *On allume l'encens, et pendant qu'il monte, on prie :*
+
+> Que ma prière soit devant ta face comme l'encens, et l'élévation de mes mains comme l'offrande du soir !
+
+*Source : Psaume 141, 2, d'après Louis Segond 1910.*
+
+> Père, comme la fumée des parfums monte, avec les prières des saints, de la main de l'ange devant toi, que mon plaidoyer monte à l'autel d'or qui est devant ton trône. Reçois-le, toi qui sièges comme Juge ; que ma cause entre devant ta face. Au nom de Jésus. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Apocalypse 8, 3-4 et 5, 8.*
+
+**L'huile — l'onction de l'Esprit, la tête ointe devant les adversaires.** *On met un peu d'huile sur son front, et l'on prie :*
+
+> Tu dresses devant moi une table, en face de mes adversaires ; tu oins d'huile ma tête, et ma coupe déborde.
+
+*Source : Psaume 23, 5, d'après Louis Segond 1910.*
+
+> Père, tu nous affermis en Christ et tu nous as oints ; tu m'as marqué de ton sceau et mis dans mon cœur les arrhes de l'Esprit. Mets-moi à part pour me tenir devant ta cour ; que ton onction demeure en moi et m'enseigne, et que je paraisse devant mes adversaires non par ma force, mais par ton Esprit. Au nom de Jésus. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de 2 Corinthiens 1, 21-22 ; 1 Jean 2, 27 ; Jacques 5, 14.*
+
+**La coupe — le sang de l'Agneau qui plaide.** *On prend la coupe, on rend grâce, puis on prie avant d'en boire :*
+
+> J'élèverai la coupe des délivrances, et j'invoquerai le nom de l'Éternel.
+
+*Source : Psaume 116, 13, d'après Louis Segond 1910.*
+
+> Père, cette coupe me rappelle le sang de ton Fils — le sang de l'alliance, répandu pour la rémission des péchés, le sang de l'aspersion qui parle mieux que celui d'Abel. Qu'il parle pour moi devant ton tribunal, plus fort que toute accusation portée contre moi. Je ne me présente pas par mes mérites, mais par ce sang qui plaide. Au nom de Jésus. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Matthieu 26, 27-28 et Hébreux 12, 24.*
+
+*Garde-fou : ces gestes sont des mémoriaux, non des sacrements — ni la sainte Cène de l'Église, ni l'onction des malades que Jacques 5 confie aux anciens de l'Église ; ils ne les remplacent pas (pour la maladie, qu'on appelle les anciens). On ne prête aux éléments aucune vertu magique : si « en tout lieu on brûle de l'encens en l'honneur de mon nom » (Malachie 1, 11), c'est l'honneur rendu à Dieu, non une technique qui produit un effet. Le vin peut être du jus de raisin ; l'huile et l'encens, remplacés ou omis. Dieu seul est invoqué, et c'est lui qui agit.*
+
 ### Les huit temps du jour
 *Rubrique : l'horaire des trois jours — une prière au lever, six haltes courtes toutes les deux heures de huit heures à dix-huit heures, et une prière au coucher. Deux ou trois minutes suffisent ; ce qui compte, c'est de revenir.*
 
@@ -67,6 +102,13 @@
 > **22 h** — Prière de la nuit : sceller le jour et garder la veille.
 >
 > Chaque jour s'ouvre au lever et se scelle au coucher ; entre les deux, on parcourt les six haltes en entier. À chaque halte de jour, après la prière, on prononce le décret, l'invocation de la justice de Dieu et la déclaration de la loi contraire à la condamnation. Le premier jour, on apprend la posture ; le deuxième, on plaide et l'on fait taire l'accusateur ; le troisième, on reçoit le verdict et l'on scelle. Si une halte tombe au mauvais moment, on la fait dès qu'on le peut, sans se troubler : la fidélité vaut mieux que l'exactitude.
+
+### La veille de la nuit — de deux heures et demie à trois heures
+*Rubrique : facultatif. Si l'on s'éveille — ou si l'on veille exprès — dans la troisième veille, entre deux heures et demie et trois heures, on ne cède ni à la peur ni au trouble : on se lève pour invoquer. C'est l'heure où, « au milieu de la nuit », le juste se lève pour louer, et où l'ennemi aime rôder ; on la lui reprend par la prière.*
+
+> Père, me voici debout au milieu de la nuit pour invoquer ton nom. À cette heure où rôdent la terreur et le trouble, je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu veilles, toi qui ne sommeilles ni ne dors. Que le sang de l'Agneau couvre ma maison et les miens pendant que je prie ; que tout songe, toute oppression, tout esprit envoyé contre moi dans cette veille soit renvoyé et réduit au silence devant ton tribunal. Comme Paul et Silas, vers le milieu de la nuit, priaient et chantaient tes louanges, et que les chaînes tombèrent et les portes s'ouvrirent, fais tomber ici ce qui me lie. Je veille avec toi jusqu'à l'aube ; que le jour me trouve gardé. Au nom de Jésus. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Psaumes 91, 5-6 ; 121, 4 ; 119, 62 ; de Marc 13, 35 et d'Actes 16, 25-26.*
 
 ### Le décret de contre-accusation
 *Rubrique : à prononcer à chaque halte de la journée, les six fois de huit heures à dix-huit heures, après la prière du temps ; on enchaîne aussitôt l'invocation de la justice et la déclaration de la loi (ci-après). La prière du matin ouvre le jour, celle de la nuit le scelle. C'est le fil qui tient les trois jours : à chaque passage, on retourne l'accusation.*
@@ -658,7 +700,7 @@ La réclamation et la restitution se demandent à Dieu, le juste Juge, et se re�
 ### Textes bibliques
 *Rubrique : édition retenue.*
 
-Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 10, 24, 31, 34, 35, 37, 43, 64, 70, 90, 91, 95, 100, 103, 109, 118, 121, 130, 140, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Ésaïe 54, 17 ; Job 38, 11 ; Matthieu 18, 18 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 6, 10 ; 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25 ; Psaume 9, 5 ; Exode 22, 1-7 ; Proverbes 6, 30-31 ; Proverbes 13, 22 ; 1 Samuel 30, 8.18-19 ; Job 42, 10 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Abdias 1, 17. S'y ajoutent, pour le discernement d'entrée, l'examen des motifs et l'après-verdict : Psaume 139, 23-24 ; Genèse 15 ; 39 à 41 ; Habacuc 2, 3 ; Proverbes 18, 21 ; Matthieu 12, 36-37 ; Ecclésiaste 5, 3-4 ; Exode 23, 32 ; Marc 11, 25 ; Matthieu 5, 23-24 ; 7, 1-2 ; 1 Jean 1, 9 ; 2, 1 ; Daniel 9, 4-5 ; Néhémie 9, 2 ; Job 1, 1. S'y ajoutent, pour le plaidoyer par les hauts faits : 1 Rois 18, 36-38 ; Exode 7 à 12 ; 14, 13-14 ; 14, 21-28 ; 15, 2.11 ; 32, 13 ; Josué 6, 20 ; 10, 12-14 ; Ésaïe 59, 1 ; Hébreux 13, 8.
+Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 10, 24, 31, 34, 35, 37, 43, 64, 70, 90, 91, 95, 100, 103, 109, 118, 121, 130, 140, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Ésaïe 54, 17 ; Job 38, 11 ; Matthieu 18, 18 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 6, 10 ; 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25 ; Psaume 9, 5 ; Exode 22, 1-7 ; Proverbes 6, 30-31 ; Proverbes 13, 22 ; 1 Samuel 30, 8.18-19 ; Job 42, 10 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Abdias 1, 17. S'y ajoutent, pour le discernement d'entrée, l'examen des motifs et l'après-verdict : Psaume 139, 23-24 ; Genèse 15 ; 39 à 41 ; Habacuc 2, 3 ; Proverbes 18, 21 ; Matthieu 12, 36-37 ; Ecclésiaste 5, 3-4 ; Exode 23, 32 ; Marc 11, 25 ; Matthieu 5, 23-24 ; 7, 1-2 ; 1 Jean 1, 9 ; 2, 1 ; Daniel 9, 4-5 ; Néhémie 9, 2 ; Job 1, 1. S'y ajoutent, pour le plaidoyer par les hauts faits : 1 Rois 18, 36-38 ; Exode 7 à 12 ; 14, 13-14 ; 14, 21-28 ; 15, 2.11 ; 32, 13 ; Josué 6, 20 ; 10, 12-14 ; Ésaïe 59, 1 ; Hébreux 13, 8. Pour le rituel du vin et de l'encens : Psaume 141, 2 ; 116, 13 ; Apocalypse 5, 8 ; 8, 3-4 ; Matthieu 26, 27-28 ; Hébreux 12, 24 ; Malachie 1, 11. Pour l'huile d'onction : Psaume 23, 5 ; Jacques 5, 14 ; 1 Jean 2, 27 ; 2 Corinthiens 1, 21-22. Pour la veille de la nuit : Psaume 119, 62 ; Marc 13, 35 ; Actes 16, 25-26.
 
 ### Prières composées
 *Rubrique : ce qui n'est pas biblique dans ce fascicule.*
