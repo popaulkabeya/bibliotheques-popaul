@@ -6,9 +6,9 @@
 
 # AVANT-PROPOS
 
-Il arrive qu'un enfant de Dieu, sincère et priant, se heurte sans cesse au même mur : une pauvreté qui colle, une maladie qui revient de génération en génération, un schéma de ruine ou de deuil qui se répète dans la famille. L'Écriture appelle cela une malédiction — une parole ou un pouvoir de mal qui s'attache à une vie, à une lignée, à un lieu.
+Il arrive qu'un enfant de Dieu, sincère et priant, se heurte sans cesse au même mur : une pauvreté qui colle, une maladie qui revient de génération en génération, un schéma de ruine ou de deuil qui se répète dans la famille. L'Écriture appelle cela une malédiction — une parole ou une puissance de mal qui s'attache à une vie, à une lignée, à un lieu.
 
-La bonne nouvelle de ce livret tient en une phrase : *« Christ nous a rachetés de la malédiction de la loi, étant devenu malédiction pour nous »* (Galates 3, 13). La malédiction a été brisée à la croix. Ce qui reste, c'est de la faire appliquer : discerner la porte par où elle est entrée, la fermer, et se tenir sur ce que Christ a déjà accompli.
+La bonne nouvelle de ce livret tient en une phrase : *« Christ nous a rachetés de la malédiction de la loi, étant devenu malédiction pour nous »* (Galates 3, 13). La malédiction a été brisée à la croix. Ce qui reste, c'est de la faire appliquer : discerner la porte par où elle est entrée, la fermer, se tenir sur ce que Christ a déjà accompli, chasser ce qui tenait, et mettre la bénédiction à la place du mal.
 
 **Les sources.** Ce livret est composé à partir de l'Écriture (version Louis Segond 1910, domaine public) et nourri de deux classiques libres de droits : *La Puissance du Sang de Jésus* d'Andrew Murray (1894) — le sang qui rachète de la malédiction — et *La Guerre aux Saints* de Jessie Penn-Lewis et Evan Roberts (1912) — discerner et chasser les esprits séducteurs. Il ne reproduit aucun manuel moderne protégé : c'est un texte neuf, bâti sur ce qui est libre.
 
@@ -22,6 +22,8 @@ Une malédiction ne demeure pas sans cause : *« La malédiction sans cause n'a 
 
 > *« Sonde-moi, ô Dieu, et connais mon cœur ! Éprouve-moi, et connais mes pensées ! Regarde si je suis sur une mauvaise voie, et conduis-moi sur la voie de l'éternité ! » (Psaume 139, 23-24)*
 
+> *« Si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée. » (Jacques 1, 5)*
+
 ### La prière du discernement
 *Rubrique : à prononcer au commencement, pour que Dieu montre la cause.*
 
@@ -33,9 +35,11 @@ Une malédiction ne demeure pas sans cause : *« La malédiction sans cause n'a 
 
 Là où une porte est trouvée, on ne l'arrache pas de force : on la ferme par la confession. Daniel confessa le péché de ses pères comme le sien (Daniel 9, 5). Le sang de Jésus purifie ce qui est mis en lumière et confessé ; rien ne donne plus de prise à l'accusateur qu'un péché caché, rien ne le désarme comme un péché confessé.
 
+Mais confesser le péché de ses pères n'est pas en porter la culpabilité. En Christ, nul n'est condamné pour la faute d'un ancêtre : le fils ne porte pas l'iniquité du père (Ézéchiel 18, 20), et il n'y a aucune condamnation pour ceux qui sont en Jésus-Christ (Romains 8, 1). On confesse donc non pour reprendre un fardeau que Christ a déjà ôté, mais pour s'accorder à Dieu, désavouer le mal et fermer la porte.
+
 > *« Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité. » (1 Jean 1, 9)*
 
-> *« Nous avons péché, nous avons agi en méchants… » (Daniel 9, 5)*
+> *« Nous avons péché, nous avons commis l'iniquité, nous avons été méchants et rebelles… » (Daniel 9, 5)*
 
 ### La prière de confession
 *Rubrique : à prononcer sur ce que Dieu a montré, pour soi et pour sa lignée.*
@@ -46,7 +50,7 @@ Là où une porte est trouvée, on ne l'arrache pas de force : on la ferme par l
 
 # TROISIÈME CLÉ — LE SANG QUI RACHÈTE
 
-La croix est le lieu où la malédiction a été brisée. Christ est devenu malédiction à notre place, pendu au bois ; par son sang nous sommes rachetés. C'est là le fondement de toute délivrance : non ce que nous faisons, mais ce que lui a fait. Andrew Murray l'a dit : il n'y a aucune puissance au ciel ni sur la terre comme la puissance du sang de l'Agneau.
+La croix est le lieu où la malédiction a été brisée. Christ est devenu malédiction à notre place, pendu au bois ; par son sang nous sommes rachetés. C'est là le fondement de toute délivrance : non ce que nous faisons, mais ce que lui a accompli. Andrew Murray l'a dit : il n'y a aucune puissance au ciel ni sur la terre comme la puissance du sang de l'Agneau.
 
 > *« Christ nous a rachetés de la malédiction de la loi, étant devenu malédiction pour nous — car il est écrit : Maudit est quiconque est pendu au bois. » (Galates 3, 13)*
 
@@ -64,6 +68,8 @@ La croix est le lieu où la malédiction a été brisée. Christ est devenu mal�
 La malédiction s'appuie sur un titre juridique : un « acte » qui accuse, une dette qui donne droit. À la croix, cet acte a été effacé et cloué, et les puissances qui s'en prévalaient ont été dépouillées. Il n'y a donc plus de fondement légal contre celui qui est en Christ : l'accusateur n'a plus de titre à faire valoir.
 
 > *« Il a effacé l'acte dont les ordonnances nous condamnaient et qui subsistait contre nous, et il l'a détruit en le clouant à la croix ; il a dépouillé les dominations et les autorités, et les a livrées publiquement en spectacle, en triomphant d'elles par la croix. » (Colossiens 2, 14-15)*
+
+> *« Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ. » (Romains 8, 1)*
 
 ### La prière de l'acte effacé
 *Rubrique : à prononcer contre tout titre que l'ennemi ferait valoir.*
@@ -83,7 +89,7 @@ Ce qui a été racheté doit être réclamé, et ce qui a été chassé ne doit 
 ### La prière de renoncement
 *Rubrique : à prononcer à voix haute, avec autorité, puis à remplir la place par la louange.*
 
-> Au nom de Jésus-Christ, je renonce à tout pacte, à toute parole, à toute pratique — la mienne ou celle de mes pères — qui donnait prise au mal sur ma vie. Je retire tout terrain que l'ennemi réclamait. Esprit qui t'appuyais sur ce terrain, ton droit est tombé : je te commande de partir, car je me soumets à Dieu et je te résiste. Et cette place que tu occupais, je la remplis de la présence de Christ, de sa Parole et de sa louange, afin que tu n'y reviennes pas. Amen.
+> Au nom de Jésus-Christ, je renonce à tout pacte, à toute parole, à toute pratique — la mienne ou celle de mes pères — qui donnait prise au mal sur ma vie. Je retire tout terrain que l'ennemi réclamait. Esprit qui t'appuyais sur ce terrain, ton droit est tombé : je te commande de partir, car je me soumets à Dieu et je te résiste. Et cette place que tu occupais, je la remplis de la présence de Christ, de sa Parole et de sa louange, afin que tu n'y reviennes pas. Au nom de Jésus. Amen.
 
 ---
 
@@ -91,14 +97,14 @@ Ce qui a été racheté doit être réclamé, et ce qui a été chassé ne doit 
 
 Rompre une malédiction ne suffit pas : il faut mettre la bénédiction à sa place. Dieu lui-même change la malédiction en bénédiction pour ceux qu'il aime (Deutéronome 23, 5). Là où pesait la ruine, on proclame la promesse ; là où régnait la mort, on déclare la vie et la descendance bénie. La dernière clé n'est pas un combat, c'est une proclamation.
 
-> *« L'Éternel, ton Dieu, changea pour toi la malédiction en bénédiction, parce que l'Éternel, ton Dieu, t'aime. » (Deutéronome 23, 5)*
+> *« L'Éternel, ton Dieu, a changé pour toi la malédiction en bénédiction, parce que tu es aimé de l'Éternel, ton Dieu. » (Deutéronome 23, 5)*
 
-> *« Il n'y a point de sortilège contre Jacob, ni d'enchantement contre Israël. » (Nombres 23, 23)*
+> *« L'enchantement ne peut rien contre Jacob, Ni la divination contre Israël. » (Nombres 23, 23)*
 
 ### La proclamation de la bénédiction
 *Rubrique : à proclamer debout, sur soi et sur sa maison, pour sceller la délivrance.*
 
-> Éternel mon Dieu, parce que tu m'aimes, tu changes pour moi la malédiction en bénédiction. Je proclame donc sur ma vie, sur ma maison et sur ma descendance : il n'y a point de sortilège contre moi, ni d'enchantement contre les miens. Là où pesait la ruine, je déclare la provision ; là où régnait la mort, je déclare la vie ; là où la honte s'attachait à ma lignée, je déclare l'héritage béni des enfants de Dieu. Ce que tu as racheté, je le tiens ; ce que tu as béni, nul ne le maudira. Au nom de Jésus. Amen.
+> Éternel, mon Dieu, parce que tu m'aimes, tu changes pour moi la malédiction en bénédiction. Je proclame donc sur ma vie, sur ma maison et sur ma descendance : l'enchantement ne peut rien contre moi, ni la divination contre les miens. Là où pesait la ruine, je déclare la provision ; là où régnait la mort, je déclare la vie ; là où la honte s'attachait à ma lignée, je déclare l'héritage béni des enfants de Dieu. Ce que tu as racheté, je le tiens ; ce que tu as béni, nul ne le maudira. Au nom de Jésus. Amen.
 
 ---
 
@@ -122,4 +128,4 @@ Trois gardes-fous, pour que la délivrance soit vraie et qu'elle demeure.
 
 ---
 
-*Composé à partir de l'Écriture (version Louis Segond 1910, domaine public) et nourri de deux classiques libres de droits : Andrew Murray, « The Power of the Blood of Jesus » (1894), et Jessie Penn-Lewis & Evan Roberts, « War on the Saints » (1912). Livret de prière chrétien : la délivrance de toute malédiction est reçue de Dieu seul, par la foi en l'œuvre de la croix, jamais par l'occulte ni par la peur, et à son honneur. Aucun ouvrage moderne protégé n'a été reproduit.*
+*Composé à partir de l'Écriture (version Louis Segond 1910, domaine public) et nourri de deux classiques libres de droits : Andrew Murray, « The Power of the Blood of Jesus » (1894), et Jessie Penn-Lewis & Evan Roberts, « War on the Saints » (1912). Livret de prière chrétien : la délivrance de toute malédiction est reçue de Dieu seul, par la foi en l'œuvre de la croix, jamais par l'occulte ni par la peur, mais à son seul honneur. Aucun ouvrage moderne protégé n'a été reproduit.*
