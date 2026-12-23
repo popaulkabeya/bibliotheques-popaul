@@ -50,7 +50,7 @@
 ### La prière de l'examen
 *Rubrique : à prononcer une fois l'examen fait, avant d'entrer dans les trois jours.*
 
-> Seigneur, j'ai ouvert devant toi, sans me cacher, ce qui pouvait donner prise. Ce que ton Esprit a mis en lumière, je ne l'excuse pas : je le reconnais et je m'en détourne. Ce que je ne vois pas, montre-le-moi en chemin. Et là où l'accusation est sans fondement, qu'elle tombe, car c'est toi qui justifies. J'entre dans ces trois jours les mains ouvertes, m'appuyant non sur mon innocence, mais sur le sang de ton Fils. Au nom de Jésus. Amen.
+> Par le nom de Jésus-Christ, Seigneur, j'ai ouvert devant toi, sans me cacher, ce qui pouvait donner prise. Ce que ton Esprit a mis en lumière, je ne l'excuse pas : je le reconnais et je m'en détourne. Ce que je ne vois pas, montre-le-moi en chemin. Et là où l'accusation est sans fondement, qu'elle tombe, car c'est toi qui justifies. J'entre dans ces trois jours les mains ouvertes, m'appuyant non sur mon innocence, mais sur le sang de ton Fils. Au nom de Jésus. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de 1 Jean 1, 9 et de Romains 8, 33.*
 
@@ -63,7 +63,7 @@
 
 *Source : Psaume 141, 2, d'après Louis Segond 1910.*
 
-> Père, comme la fumée des parfums monte, avec les prières des saints, de la main de l'ange devant toi, que mon plaidoyer monte à l'autel d'or qui est devant ton trône. Reçois-le, toi qui sièges comme Juge ; que ma cause entre devant ta face. Au nom de Jésus. Amen.
+> Par le nom de Jésus-Christ, Père, comme la fumée des parfums monte, avec les prières des saints, de la main de l'ange devant toi, que mon plaidoyer monte à l'autel d'or qui est devant ton trône. Reçois-le, toi qui sièges comme Juge ; que ma cause entre devant ta face. Au nom de Jésus. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Apocalypse 8, 3-4 et 5, 8.*
 
@@ -73,7 +73,7 @@
 
 *Source : Psaume 23, 5, d'après Louis Segond 1910.*
 
-> Père, tu nous affermis en Christ et tu nous as oints ; tu m'as marqué de ton sceau et mis dans mon cœur les arrhes de l'Esprit. Mets-moi à part pour me tenir devant ta cour ; que ton onction demeure en moi et m'enseigne, et que je paraisse devant mes adversaires non par ma force, mais par ton Esprit. Au nom de Jésus. Amen.
+> Par le nom de Jésus-Christ, Père, tu nous affermis en Christ et tu nous as oints ; tu m'as marqué de ton sceau et mis dans mon cœur les arrhes de l'Esprit. Mets-moi à part pour me tenir devant ta cour ; que ton onction demeure en moi et m'enseigne, et que je paraisse devant mes adversaires non par ma force, mais par ton Esprit. Au nom de Jésus. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de 2 Corinthiens 1, 21-22 ; 1 Jean 2, 27 ; Jacques 5, 14.*
 
@@ -83,7 +83,7 @@
 
 *Source : Psaume 116, 13, d'après Louis Segond 1910.*
 
-> Père, cette coupe me rappelle le sang de ton Fils — le sang de l'alliance, répandu pour la rémission des péchés, le sang de l'aspersion qui parle mieux que celui d'Abel. Qu'il parle pour moi devant ton tribunal, plus fort que toute accusation portée contre moi. Je ne me présente pas par mes mérites, mais par ce sang qui plaide. Au nom de Jésus. Amen.
+> Par le nom de Jésus-Christ, Père, cette coupe me rappelle le sang de ton Fils — le sang de l'alliance, répandu pour la rémission des péchés, le sang de l'aspersion qui parle mieux que celui d'Abel. Qu'il parle pour moi devant ton tribunal, plus fort que toute accusation portée contre moi. Je ne me présente pas par mes mérites, mais par ce sang qui plaide. Au nom de Jésus. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de Matthieu 26, 27-28 et Hébreux 12, 24.*
 
@@ -107,26 +107,26 @@
 ### La veille de la nuit — d'une heure à trois heures
 *Rubrique : on se lève dans la veille de la nuit, entre une heure et trois heures — à une heure, à deux heures, à deux heures et demie —, non par inquiétude mais pour invoquer. C'est l'heure où, « au milieu de la nuit », le juste se lève pour louer, et où l'ennemi aime rôder ; on la lui reprend par la prière. Qui ne peut veiller toute la fenêtre prend un moment dedans ; mais on ne la saute pas.*
 
-> Père, me voici debout au milieu de la nuit pour invoquer ton nom. À cette heure où rôdent la terreur et le trouble, je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu veilles, toi qui ne sommeilles ni ne dors. Que le sang de l'Agneau couvre ma maison et les miens pendant que je prie ; que tout songe, toute oppression, tout esprit envoyé contre moi dans cette veille soit renvoyé et réduit au silence devant ton tribunal. Comme Paul et Silas, vers le milieu de la nuit, priaient et chantaient tes louanges, et que les chaînes tombèrent et les portes s'ouvrirent, fais tomber ici ce qui me lie. Je veille avec toi jusqu'à l'aube ; que le jour me trouve gardé. Au nom de Jésus. Amen.
+> Par le nom de Jésus-Christ, Père, me voici debout au milieu de la nuit pour invoquer ton nom. À cette heure où rôdent la terreur et le trouble, je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu veilles, toi qui ne sommeilles ni ne dors. Que le sang de l'Agneau couvre ma maison et les miens pendant que je prie ; que tout songe, toute oppression, tout esprit envoyé contre moi dans cette veille soit renvoyé et réduit au silence devant ton tribunal. Comme Paul et Silas, vers le milieu de la nuit, priaient et chantaient tes louanges, et que les chaînes tombèrent et les portes s'ouvrirent, fais tomber ici ce qui me lie. Je veille avec toi jusqu'à l'aube ; que le jour me trouve gardé. Au nom de Jésus. Amen.
 
 *Source : composée pour ce fascicule, sur la trame des Psaumes 91, 5-6 ; 121, 4 ; 119, 62 ; de Marc 13, 35 et d'Actes 16, 25-26.*
 
 **Le commandement, au nom de Jésus.** *On ne parle plus à Dieu, mais à l'ennemi — par l'autorité du nom de Jésus, jamais la sienne propre. On commande à l'esprit mauvais de partir ; on ne convoque aucune entité, on n'en commande aucune pour servir :*
 
-> Au nom de Jésus-Christ, et par l'autorité qu'il a donnée aux siens de fouler toute la puissance de l'ennemi, je parle à tout esprit impur et à toute œuvre des ténèbres envoyés contre moi et contre ma maison dans cette veille : va-t'en, tu n'as ici ni droit ni part. Je te renvoie et je t'interdis l'accès ; le sang de l'Agneau t'a vaincu. Je ne te crains pas : je résiste, et tu fuis — non devant moi, mais devant Christ en moi. Au nom de Jésus. Amen.
+> Par le nom de Jésus-Christ, et par l'autorité qu'il a donnée aux siens de fouler toute la puissance de l'ennemi, je parle à tout esprit impur et à toute œuvre des ténèbres envoyés contre moi et contre ma maison dans cette veille : va-t'en, tu n'as ici ni droit ni part. Je te renvoie et je t'interdis l'accès ; le sang de l'Agneau t'a vaincu. Je ne te crains pas : je résiste, et tu fuis — non devant moi, mais devant Christ en moi. Au nom de Jésus. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de Luc 10, 19 ; Marc 16, 17 ; Actes 16, 18 ; Jacques 4, 7 ; Apocalypse 12, 11.*
 
 **Briser les chaînes et les limitations.** *On demande à Dieu, et l'on déclare au nom de Jésus, la rupture de tout lien et de toute borne injuste :*
 
-> Dieu qui fis trembler la prison au milieu de la nuit, dont les chaînes tombèrent et les portes s'ouvrirent, viens briser ce qui me retient. Toute chaîne de la nuit, tout joug sur ma vie, toute limite posée sur moi par la main de l'ennemi — la pauvreté qui colle, la porte qui ne s'ouvre pas, le plafond invisible, le retard, l'esprit de blocage —, que ta main les rompe. Comme tu as brisé le joug qui pesait sur ton peuple, comme le Fils délia la femme que Satan tenait liée depuis dix-huit ans, délie-moi : si le Fils m'affranchit, je suis réellement libre. Au nom de Jésus, je ne suis plus lié ; la porte que tu ouvres, nul ne la referme. Amen.
+> Par le nom de Jésus-Christ, Dieu qui fis trembler la prison au milieu de la nuit, dont les chaînes tombèrent et les portes s'ouvrirent, viens briser ce qui me retient. Toute chaîne de la nuit, tout joug sur ma vie, toute limite posée sur moi par la main de l'ennemi — la pauvreté qui colle, la porte qui ne s'ouvre pas, le plafond invisible, le retard, l'esprit de blocage —, que ta main les rompe. Comme tu as brisé le joug qui pesait sur ton peuple, comme le Fils délia la femme que Satan tenait liée depuis dix-huit ans, délie-moi : si le Fils m'affranchit, je suis réellement libre. Au nom de Jésus, je ne suis plus lié ; la porte que tu ouvres, nul ne la referme. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Actes 16, 26 ; Psaume 107, 14 ; Nahum 1, 13 ; Luc 13, 16 ; Jean 8, 36 ; Apocalypse 3, 8.*
 
 ### Le décret de contre-accusation
 *Rubrique : à prononcer à chaque halte de la journée, les six fois de huit heures à dix-huit heures, après la prière du temps ; on enchaîne aussitôt l'invocation de la justice et la déclaration de la loi (ci-après). La prière du matin ouvre le jour, celle de la nuit le scelle. C'est le fil qui tient les trois jours : à chaque passage, on retourne l'accusation.*
 
-> Au nom de Jésus-Christ, et sur le fondement de la croix où les puissances ont été dépouillées et données en spectacle, je me tiens devant le tribunal céleste et je retourne l'accusation. J'accuse l'accusateur et tous ses complices, visibles et cachés. Qu'un accusateur se tienne à leur droite ; que ce dont ils me chargeaient retombe sur leur tête — comme le décret d'Haman retomba sur la sienne, et comme il fut pendu au bois qu'il avait dressé pour un autre ; que leurs bouches se taisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-même : je remets la sentence au Juge, dont le verdict est déjà prononcé en Christ. Il est accompli. Amen.
+> Par le nom de Jésus-Christ, et sur le fondement de la croix où les puissances ont été dépouillées et données en spectacle, je me tiens devant le tribunal céleste et je retourne l'accusation. J'accuse l'accusateur et tous ses complices, visibles et cachés. Qu'un accusateur se tienne à leur droite ; que ce dont ils me chargeaient retombe sur leur tête — comme le décret d'Haman retomba sur la sienne, et comme il fut pendu au bois qu'il avait dressé pour un autre ; que leurs bouches se taisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-même : je remets la sentence au Juge, dont le verdict est déjà prononcé en Christ. Il est accompli. Amen.
 
 *Source : composé pour ce fascicule, sur la trame de Colossiens 2, 15 ; du Psaume 109, 6 ; de Zacharie 3, 2 ; d'Apocalypse 12, 10 ; d'Esther 7, 10 et 9, 25 ; et de Romains 12, 19.*
 
@@ -143,7 +143,7 @@
 ### L'invocation de la justice de Dieu
 *Rubrique : à prononcer à chaque halte de jour, aussitôt après le décret. On ne réclame pas vengeance : on fait appel au Juge juste pour qu'il tranche.*
 
-> Dieu juste Juge, toi qui sondes les cœurs et qui fais droit à l'affligé, je fais appel à ta justice. Lève-toi, juge ma cause et tranche en faveur de ce qui est droit. Fais paraître ma justice comme la lumière, et mon droit comme le soleil à son midi. Ne tarde pas à faire justice à ton élu qui crie vers toi jour et nuit ; que ta sentence, et non celle des hommes ni de l'accusateur, prévale sur moi et sur les miens. Amen.
+> Par le nom de Jésus-Christ, Dieu juste Juge, toi qui sondes les cœurs et qui fais droit à l'affligé, je fais appel à ta justice. Lève-toi, juge ma cause et tranche en faveur de ce qui est droit. Fais paraître ma justice comme la lumière, et mon droit comme le soleil à son midi. Ne tarde pas à faire justice à ton élu qui crie vers toi jour et nuit ; que ta sentence, et non celle des hommes ni de l'accusateur, prévale sur moi et sur les miens. Amen.
 
 *Source : composée pour ce fascicule, sur la trame des Psaumes 7, 12 ; 37, 6 ; et de Luc 18, 7-8.*
 
@@ -158,7 +158,7 @@
 ### La déclaration de la loi contraire à la condamnation
 *Rubrique : à prononcer aussitôt après l'invocation de la justice. On proclame la loi qui annule la condamnation.*
 
-> Et je déclare sur ma vie la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi de la loi du péché et de la mort. Là où une loi de condamnation me retenait — malédiction, blocage, sentence portée contre moi —, je proclame qu'il n'y a maintenant aucune condamnation pour ceux qui sont en Jésus-Christ. Ce que la condamnation prononçait, la loi de la vie l'annule ; la délivrance l'emporte sur la mort. Il est accompli. Amen.
+> Par le nom de Jésus-Christ, et je déclare sur ma vie la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi de la loi du péché et de la mort. Là où une loi de condamnation me retenait — malédiction, blocage, sentence portée contre moi —, je proclame qu'il n'y a maintenant aucune condamnation pour ceux qui sont en Jésus-Christ. Ce que la condamnation prononçait, la loi de la vie l'annule ; la délivrance l'emporte sur la mort. Il est accompli. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de Romains 8, 1-2.*
 
@@ -174,7 +174,7 @@
 ### 6 h — Prière du matin : se présenter à l'aube
 *Rubrique : au lever, avant toute chose ; on se présente devant le Juge pour la journée, et l'on met le jour sous le sang.*
 
-> Seigneur, avant que le jour ne commence, je me lève et je me présente devant toi. Je ne cours pas d'abord à mes affaires : je viens me tenir dans ta cour, car c'est de toi que vient ma journée. Mets ce jour sous le sang de Jésus — mes pas, mes paroles, mon travail, les miens. Apprends-moi aujourd'hui à me tenir devant toi comme devant un Juge juste : sans me plaindre, sans trembler, dans la confiance. Que tes compassions, nouvelles ce matin, me précèdent partout où j'irai. Amen.
+> Par le nom de Jésus-Christ, Seigneur, avant que le jour ne commence, je me lève et je me présente devant toi. Je ne cours pas d'abord à mes affaires : je viens me tenir dans ta cour, car c'est de toi que vient ma journée. Mets ce jour sous le sang de Jésus — mes pas, mes paroles, mon travail, les miens. Apprends-moi aujourd'hui à me tenir devant toi comme devant un Juge juste : sans me plaindre, sans trembler, dans la confiance. Que tes compassions, nouvelles ce matin, me précèdent partout où j'irai. Amen.
 
 *Source : composée pour ce fascicule, sur la trame des Lamentations 3, 22-23.*
 
@@ -188,7 +188,7 @@
 ### 8 h — Entrer avec louange et action de grâce
 *Rubrique : debout, un instant à l'écart ; on rend grâce avant de rien demander.*
 
-> Seigneur, avant d'exposer quoi que ce soit, je commence par te bénir. Je n'entre pas dans ta présence en plaignant mon sort, mais en reconnaissant qui tu es : juste, bon, et attentif à ceux qui crient vers toi. Merci pour la croix, merci pour le sang qui m'ouvre la porte, merci de m'entendre ce matin alors que je n'ai aucun mérite à faire valoir. Je pose ma cause plus tard ; pour l'instant, je te loue. Que cette louange soit elle-même ma première défense. Amen.
+> Par le nom de Jésus-Christ, Seigneur, avant d'exposer quoi que ce soit, je commence par te bénir. Je n'entre pas dans ta présence en plaignant mon sort, mais en reconnaissant qui tu es : juste, bon, et attentif à ceux qui crient vers toi. Merci pour la croix, merci pour le sang qui m'ouvre la porte, merci de m'entendre ce matin alors que je n'ai aucun mérite à faire valoir. Je pose ma cause plus tard ; pour l'instant, je te loue. Que cette louange soit elle-même ma première défense. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 100.*
 
@@ -203,7 +203,7 @@
 ### 10 h — Le sang de l'Agneau sur ma lignée
 *Rubrique : en silence, posément ; on applique le sang là où le passé parle contre nous.*
 
-> Seigneur, il y a dans mon sang et dans l'histoire de ma famille des portes que je n'ai pas ouvertes moi-même, et par lesquelles le mal a longtemps eu accès. Je ne viens pas les traiter avec mes forces, mais par le sang de Jésus ton Fils, qui me purifie de tout péché. Que ce sang parle pour moi là où le passé parle contre moi. Je le pose sur ma vie, sur mon nom, sur ma maison, sur les miens. Ce qui a été lié par une faute ancienne, que le sang de l'Agneau le délie. Amen.
+> Par le nom de Jésus-Christ, Seigneur, il y a dans mon sang et dans l'histoire de ma famille des portes que je n'ai pas ouvertes moi-même, et par lesquelles le mal a longtemps eu accès. Je ne viens pas les traiter avec mes forces, mais par le sang de Jésus ton Fils, qui me purifie de tout péché. Que ce sang parle pour moi là où le passé parle contre moi. Je le pose sur ma vie, sur mon nom, sur ma maison, sur les miens. Ce qui a été lié par une faute ancienne, que le sang de l'Agneau le délie. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de 1 Jean 1, 7 et d'Exode 12.*
 
@@ -214,7 +214,7 @@
 ### 12 h — L'acte cloué à la croix : ce qui est illégal
 *Rubrique : à la mi-journée, cinq minutes à l'écart ; debout si possible.*
 
-> Seigneur, l'acte qui me condamnait, celui dont les clauses servaient à me retenir, tu l'as effacé et cloué à la croix. Ce que l'ennemi prétend donc exercer contre moi n'a plus de titre : c'est sans fondement, puisque le document a été annulé par le sang. Je le déclare devant toi, non contre toi : toute prétention de l'accusateur sur ma vie est illégale, car Christ a payé et Christ a triomphé. Je ne négocie pas avec ce qui a déjà perdu son droit. Et puisque le Fils de Dieu a paru pour détruire les œuvres du diable, je demande qu'elles soient détruites en moi et dans ma maison — non masquées ni suspendues, mais détruites, comme la croix a détruit l'acte qui me condamnait. Amen.
+> Par le nom de Jésus-Christ, Seigneur, l'acte qui me condamnait, celui dont les clauses servaient à me retenir, tu l'as effacé et cloué à la croix. Ce que l'ennemi prétend donc exercer contre moi n'a plus de titre : c'est sans fondement, puisque le document a été annulé par le sang. Je le déclare devant toi, non contre toi : toute prétention de l'accusateur sur ma vie est illégale, car Christ a payé et Christ a triomphé. Je ne négocie pas avec ce qui a déjà perdu son droit. Et puisque le Fils de Dieu a paru pour détruire les œuvres du diable, je demande qu'elles soient détruites en moi et dans ma maison — non masquées ni suspendues, mais détruites, comme la croix a détruit l'acte qui me condamnait. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de Colossiens 2, 14 et de 1 Jean 3, 8.*
 
@@ -230,7 +230,7 @@
 ### 14 h — Plaider ma cause
 *Rubrique : assis ou debout ; on expose à Dieu la situation précise, avec la Parole pour seul argument.*
 
-> Seigneur, tu es un juste Juge, et je te remets ma cause telle qu'elle est — sans l'enfler et sans la cacher. *(Nomme ici précisément ce que tu portes : le blocage, l'accusation, la porte fermée, la maladie, le besoin.)* Je ne plaide pas par mes larmes ni par mes mérites, mais par ce que tu as dit. Défends ma cause, toi qui connais le fond que les hommes ne voient pas. Rends-moi justice, non selon ce qu'on dit de moi, mais selon la vérité. Amen.
+> Par le nom de Jésus-Christ, Seigneur, tu es un juste Juge, et je te remets ma cause telle qu'elle est — sans l'enfler et sans la cacher. *(Nomme ici précisément ce que tu portes : le blocage, l'accusation, la porte fermée, la maladie, le besoin.)* Je ne plaide pas par mes larmes ni par mes mérites, mais par ce que tu as dit. Défends ma cause, toi qui connais le fond que les hommes ne voient pas. Rends-moi justice, non selon ce qu'on dit de moi, mais selon la vérité. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 43 et de Luc 18, 1-8.*
 
@@ -242,7 +242,7 @@
 ### 16 h — Demander à Dieu d'envoyer ses anges
 *Rubrique : debout, à voix basse ; on ne commande pas à Dieu, on s'accorde à sa parole déjà donnée.*
 
-> Seigneur, tu as des messagers puissants qui exécutent tes ordres et obéissent à la voix de ta parole. Je ne leur commande pas : c'est à toi que je demande de les envoyer, selon ta volonté, là où ma cause a été remise. Que ta parole parte en avant de moi ; que tes anges campent autour de moi et arrachent au danger ce qui m'est confié. Ce que tu as décidé, fais-le exécuter en ton temps. Amen.
+> Par le nom de Jésus-Christ, Seigneur, tu as des messagers puissants qui exécutent tes ordres et obéissent à la voix de ta parole. Je ne leur commande pas : c'est à toi que je demande de les envoyer, selon ta volonté, là où ma cause a été remise. Que ta parole parte en avant de moi ; que tes anges campent autour de moi et arrachent au danger ce qui m'est confié. Ce que tu as décidé, fais-le exécuter en ton temps. Amen.
 
 *Source : composée pour ce fascicule, sur la trame des Psaumes 103 et 34.*
 
@@ -254,7 +254,7 @@
 ### 18 h — Recevoir et sceller
 *Rubrique : assis, avant de quitter la journée ; on reçoit comme déjà donné, et l'on scelle par la reconnaissance.*
 
-> Seigneur, la journée s'achève et je ne repars pas les mains vides. Je reçois ce que tu accordes comme un décret déjà signé, même si je n'en vois pas encore l'effet. Scelle ce qui a été ouvert aujourd'hui, que rien ne le referme. Je me soumets de nouveau à toi, et je résiste à l'ennemi dans cette assurance : il fuit, non devant moi, mais devant toi en moi. Garde-moi cette nuit, et rends-moi demain pour recommencer. Amen.
+> Par le nom de Jésus-Christ, Seigneur, la journée s'achève et je ne repars pas les mains vides. Je reçois ce que tu accordes comme un décret déjà signé, même si je n'en vois pas encore l'effet. Scelle ce qui a été ouvert aujourd'hui, que rien ne le referme. Je me soumets de nouveau à toi, et je résiste à l'ennemi dans cette assurance : il fuit, non devant moi, mais devant toi en moi. Garde-moi cette nuit, et rends-moi demain pour recommencer. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de Jacques 4, 7.*
 
@@ -265,7 +265,7 @@
 ### 21 h — Prière de la nuit : sceller le jour et garder la veille
 *Rubrique : au coucher, lumière éteinte ; on scelle le jour écoulé et l'on confie la nuit à Celui qui ne dort pas.*
 
-> Seigneur, le premier jour s'achève. Ce qui a été ouvert aujourd'hui, scelle-le pour la nuit ; que l'obscurité ne serve pas à le refermer. Je remets ma veille à toi : garde ma maison, garde mon sommeil, garde ceux que j'aime. Que l'accusateur n'ait aucune audience pendant que je dors, car la cause est déjà devant toi. Je me couche en paix, parce que tu veilles — toi qui ne sommeilles ni ne dors. Rends-moi demain pour reprendre la posture. Amen.
+> Par le nom de Jésus-Christ, Seigneur, le premier jour s'achève. Ce qui a été ouvert aujourd'hui, scelle-le pour la nuit ; que l'obscurité ne serve pas à le refermer. Je remets ma veille à toi : garde ma maison, garde mon sommeil, garde ceux que j'aime. Que l'accusateur n'ait aucune audience pendant que je dors, car la cause est déjà devant toi. Je me couche en paix, parce que tu veilles — toi qui ne sommeilles ni ne dors. Rends-moi demain pour reprendre la posture. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 121.*
 
@@ -282,7 +282,7 @@
 ### 6 h — Prière du matin : se lever pour plaider
 *Rubrique : au lever ; on se relève pour plaider, les compassions renouvelées.*
 
-> Seigneur, me voici de nouveau à l'aube, debout avant mon affaire. Hier j'ai appris à me tenir devant toi ; aujourd'hui je me lève pour plaider. Rassasie-moi dès ce matin de ta bonté, afin que ma journée tout entière parle de toi. Mets le sang de Jésus sur ce jour et sur ma lignée, et prépare ma bouche à exposer ma cause sans crainte. Que l'assurance d'être entendu vienne avant la première halte. Amen.
+> Par le nom de Jésus-Christ, Seigneur, me voici de nouveau à l'aube, debout avant mon affaire. Hier j'ai appris à me tenir devant toi ; aujourd'hui je me lève pour plaider. Rassasie-moi dès ce matin de ta bonté, afin que ma journée tout entière parle de toi. Mets le sang de Jésus sur ce jour et sur ma lignée, et prépare ma bouche à exposer ma cause sans crainte. Que l'assurance d'être entendu vienne avant la première halte. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 90, 14.*
 
@@ -294,7 +294,7 @@
 ### 8 h — Entrer avec louange et action de grâce
 *Rubrique : debout ; la louange monte avant la requête, comme hier, mais avec plus d'assurance.*
 
-> Seigneur, j'avance au-devant de toi avec des louanges. Hier tu m'as reçu ; aujourd'hui je sais mieux à qui je parle. Je te bénis avant de rien dire de mon affaire, parce que la reconnaissance met mon cœur à la bonne place : non celle du plaignant inquiet, mais celle de l'enfant qui sait son Père juste. Que mon chant fasse reculer l'angoisse avant que je n'ouvre mon dossier. Amen.
+> Par le nom de Jésus-Christ, Seigneur, j'avance au-devant de toi avec des louanges. Hier tu m'as reçu ; aujourd'hui je sais mieux à qui je parle. Je te bénis avant de rien dire de mon affaire, parce que la reconnaissance met mon cœur à la bonne place : non celle du plaignant inquiet, mais celle de l'enfant qui sait son Père juste. Que mon chant fasse reculer l'angoisse avant que je n'ouvre mon dossier. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 95.*
 
@@ -306,7 +306,7 @@
 ### 10 h — Le sang de l'Agneau sur ma lignée
 *Rubrique : en silence ; aujourd'hui on se souvient que c'est par ce sang que l'on vainc.*
 
-> Seigneur, ce n'est ni par mon intelligence ni par ma force que je tiens, mais par le sang de l'Agneau et par la parole de mon témoignage. Je remets ce sang sur ma lignée, sur ce qui en moi a servi de prise à l'ennemi, sur les habitudes et les hontes que je traîne. Ce sang a plus d'autorité que toute accusation portée contre moi. Par lui, je ne suis plus défini par mon passé, mais par le prix qui a été payé pour moi. Amen.
+> Par le nom de Jésus-Christ, Seigneur, ce n'est ni par mon intelligence ni par ma force que je tiens, mais par le sang de l'Agneau et par la parole de mon témoignage. Je remets ce sang sur ma lignée, sur ce qui en moi a servi de prise à l'ennemi, sur les habitudes et les hontes que je traîne. Ce sang a plus d'autorité que toute accusation portée contre moi. Par lui, je ne suis plus défini par mon passé, mais par le prix qui a été payé pour moi. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Apocalypse 12, 11.*
 
@@ -318,7 +318,7 @@
 ### 12 h — L'acte cloué à la croix : ce qui est illégal
 *Rubrique : à la mi-journée, cinq minutes à l'écart ; on proclame la défaite publique des puissances.*
 
-> Seigneur, à la croix tu n'as pas seulement effacé l'acte : tu as dépouillé les dominations et les autorités, et tu les as données en spectacle, triomphant d'elles ouvertement. Ce qui me combat n'est donc pas un pouvoir intact : c'est un pouvoir déjà vaincu, qui agit comme s'il ignorait sa propre défaite. Je refuse de traiter en vainqueur ce que la croix a mis à nu. Ce qui prétend me dominer est illégal, car Christ a triomphé. Amen.
+> Par le nom de Jésus-Christ, Seigneur, à la croix tu n'as pas seulement effacé l'acte : tu as dépouillé les dominations et les autorités, et tu les as données en spectacle, triomphant d'elles ouvertement. Ce qui me combat n'est donc pas un pouvoir intact : c'est un pouvoir déjà vaincu, qui agit comme s'il ignorait sa propre défaite. Je refuse de traiter en vainqueur ce que la croix a mis à nu. Ce qui prétend me dominer est illégal, car Christ a triomphé. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de Colossiens 2, 15.*
 
@@ -331,7 +331,7 @@
 ### 14 h — Plaider ma cause
 *Rubrique : le temps central de ce deuxième jour ; on fait taire l'accusateur par la seule réponse qui le réduit au silence.*
 
-> Seigneur, l'accusateur a de quoi parler : il connaît mes fautes mieux que mes amis. Mais sa question — « qui accusera ? » — a déjà sa réponse : c'est toi qui justifies, et nul ne peut condamner celui pour qui Christ est mort, ressuscité, et intercède. Alors je ne me défends pas en niant ce que j'ai été ; je me tiens derrière Celui qui plaide pour moi à ta droite. *(Nomme ici l'affaire précise que tu plaides.)* Que toute accusation tombe devant cette intercession. Et que les bouches des accusateurs se taisent à jamais : que les lèvres menteuses deviennent muettes, et que ce qu'elles ont prononcé contre moi se retourne sur elles — la malédiction qu'elles aimaient retombant sur elles, la fosse qu'elles ont creusée les recevant. Je ne les frappe pas moi-même ; je te demande, toi, de les réduire au silence. Et je retourne l'accusation : devant toi, Juge juste, j'accuse à mon tour l'accusateur et ses complices — tous ceux qui se sont ligués pour me perdre. Qu'un accusateur se tienne à leur droite ; que ce dont ils me chargeaient retombe sur leur tête ; et que ta sentence, non la mienne, les atteigne. Amen.
+> Par le nom de Jésus-Christ, Seigneur, l'accusateur a de quoi parler : il connaît mes fautes mieux que mes amis. Mais sa question — « qui accusera ? » — a déjà sa réponse : c'est toi qui justifies, et nul ne peut condamner celui pour qui Christ est mort, ressuscité, et intercède. Alors je ne me défends pas en niant ce que j'ai été ; je me tiens derrière Celui qui plaide pour moi à ta droite. *(Nomme ici l'affaire précise que tu plaides.)* Que toute accusation tombe devant cette intercession. Et que les bouches des accusateurs se taisent à jamais : que les lèvres menteuses deviennent muettes, et que ce qu'elles ont prononcé contre moi se retourne sur elles — la malédiction qu'elles aimaient retombant sur elles, la fosse qu'elles ont creusée les recevant. Je ne les frappe pas moi-même ; je te demande, toi, de les réduire au silence. Et je retourne l'accusation : devant toi, Juge juste, j'accuse à mon tour l'accusateur et ses complices — tous ceux qui se sont ligués pour me perdre. Qu'un accusateur se tienne à leur droite ; que ce dont ils me chargeaient retombe sur leur tête ; et que ta sentence, non la mienne, les atteigne. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de Romains 8, 33-34 ; des Psaumes 31, 64 et 109 ; d'Apocalypse 12, 10 ; et de Romains 12, 19.*
 
@@ -354,7 +354,7 @@
 ### 16 h — Demander à Dieu d'envoyer ses anges
 *Rubrique : debout, à voix basse ; on s'appuie sur l'ordre déjà donné par Dieu à ses anges.*
 
-> Seigneur, tes anges sont puissants en force et exécutent tes ordres en obéissant à la voix de ta parole. Fais donc partir ta parole sur mon affaire, et qu'elle soit exécutée. Je ne lance pas d'ordre de ma propre autorité ; je me range sous la tienne, et je demande que ce que tu as dit soit accompli. Qu'au-dessus des manœuvres que je ne vois pas, tes messagers fassent ce que tu commandes. Amen.
+> Par le nom de Jésus-Christ, Seigneur, tes anges sont puissants en force et exécutent tes ordres en obéissant à la voix de ta parole. Fais donc partir ta parole sur mon affaire, et qu'elle soit exécutée. Je ne lance pas d'ordre de ma propre autorité ; je me range sous la tienne, et je demande que ce que tu as dit soit accompli. Qu'au-dessus des manœuvres que je ne vois pas, tes messagers fassent ce que tu commandes. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 103, 20.*
 
@@ -367,7 +367,7 @@
 ### 18 h — Recevoir et sceller
 *Rubrique : assis, avant de quitter la journée ; on scelle en se rappelant que l'accusateur a été précipité.*
 
-> Seigneur, l'accusateur de mes frères, celui qui accuse jour et nuit, a été précipité : sa place n'est plus au-dessus de moi. Je reçois ce que tu as fait aujourd'hui et je le scelle dans l'action de grâce. Et je te demande justice : que l'œuvre dressée contre moi s'effondre, que le conseil tenu dans l'ombre se défasse, que le mal préparé retombe sur celui qui l'a préparé, et que la fosse creusée devant mes pas reçoive son creuseur. Je ne me venge pas moi-même — la vengeance est à toi — et je ne garde pas la haine ; mais je te demande d'exécuter ton jugement. Scelle ce qui a été ouvert, et que la nuit ne serve pas à le refermer. Amen.
+> Par le nom de Jésus-Christ, Seigneur, l'accusateur de mes frères, celui qui accuse jour et nuit, a été précipité : sa place n'est plus au-dessus de moi. Je reçois ce que tu as fait aujourd'hui et je le scelle dans l'action de grâce. Et je te demande justice : que l'œuvre dressée contre moi s'effondre, que le conseil tenu dans l'ombre se défasse, que le mal préparé retombe sur celui qui l'a préparé, et que la fosse creusée devant mes pas reçoive son creuseur. Je ne me venge pas moi-même — la vengeance est à toi — et je ne garde pas la haine ; mais je te demande d'exécuter ton jugement. Scelle ce qui a été ouvert, et que la nuit ne serve pas à le refermer. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Apocalypse 12, 10 ; du Psaume 7, 16-17 ; et de Romains 12, 19.*
 
@@ -379,7 +379,7 @@
 ### 21 h — Prière de la nuit : garder la nuit après le plaidoyer
 *Rubrique : au coucher ; après avoir plaidé et fait taire l'accusateur, on garde la nuit contre tout retour.*
 
-> Seigneur, j'ai plaidé aujourd'hui, et l'accusateur a été réduit au silence devant toi. Que la nuit ne lui rende pas la parole. Scelle ce que tu as fait, et garde-moi des terreurs de la nuit, de la flèche qui vole dans l'obscurité, de tout songe et de tout trouble envoyés pour défaire le jour. Je ne veille pas par mes forces : je me repose sous ton aile. Toi, veille à ma place, et que je me réveille demain pour recevoir. Amen.
+> Par le nom de Jésus-Christ, Seigneur, j'ai plaidé aujourd'hui, et l'accusateur a été réduit au silence devant toi. Que la nuit ne lui rende pas la parole. Scelle ce que tu as fait, et garde-moi des terreurs de la nuit, de la flèche qui vole dans l'obscurité, de tout songe et de tout trouble envoyés pour défaire le jour. Je ne veille pas par mes forces : je me repose sous ton aile. Toi, veille à ma place, et que je me réveille demain pour recevoir. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 91.*
 
@@ -396,7 +396,7 @@
 ### 6 h — Prière du matin : se lever pour recevoir
 *Rubrique : au lever du dernier jour ; on se lève pour recevoir le verdict, l'âme tournée vers Dieu dès l'aube.*
 
-> Seigneur, c'est le matin du troisième jour. Fais-moi dès l'aube entendre ta bonté, car je me confie en toi. Je ne me lève pas pour arracher quelque chose, mais pour recevoir ce que tu as déjà prononcé. Fais-moi connaître le chemin où je dois marcher, car j'élève vers toi mon âme. Mets ce dernier jour sous le sang, et conduis-moi jusqu'au scellement du soir. Amen.
+> Par le nom de Jésus-Christ, Seigneur, c'est le matin du troisième jour. Fais-moi dès l'aube entendre ta bonté, car je me confie en toi. Je ne me lève pas pour arracher quelque chose, mais pour recevoir ce que tu as déjà prononcé. Fais-moi connaître le chemin où je dois marcher, car j'élève vers toi mon âme. Mets ce dernier jour sous le sang, et conduis-moi jusqu'au scellement du soir. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 143, 8.*
 
@@ -408,7 +408,7 @@
 ### 8 h — Entrer avec louange et action de grâce
 *Rubrique : debout ; on entre par les portes de la justice, non par effraction.*
 
-> Seigneur, ouvre-moi les portes de la justice : j'entrerai, je te louerai. Je ne force aucune porte ; j'emprunte celle que tu ouvres aux justes, celle que le sang de ton Fils a rendue libre. Ce dernier jour, je commence encore par la louange, parce que je crois que tu as déjà jugé en faveur de ce qui est juste. Je te bénis d'avance pour ce que je vais recevoir. Amen.
+> Par le nom de Jésus-Christ, Seigneur, ouvre-moi les portes de la justice : j'entrerai, je te louerai. Je ne force aucune porte ; j'emprunte celle que tu ouvres aux justes, celle que le sang de ton Fils a rendue libre. Ce dernier jour, je commence encore par la louange, parce que je crois que tu as déjà jugé en faveur de ce qui est juste. Je te bénis d'avance pour ce que je vais recevoir. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 118.*
 
@@ -421,7 +421,7 @@
 ### 10 h — Le sang de l'Agneau sur ma lignée
 *Rubrique : en silence ; aujourd'hui le sang est ce qui me donne l'entrée, non seulement la purification.*
 
-> Seigneur, j'ai, au moyen du sang de Jésus, une libre entrée dans le sanctuaire. Ce sang ne fait pas que me laver : il m'introduit. Je le remets sur ma lignée une dernière fois dans ce cycle, non par crainte, mais par assurance : il parle mieux que le sang d'Abel, il ne crie pas vengeance, il parle pardon et accès. Par lui j'entre, et par lui je demeure. Amen.
+> Par le nom de Jésus-Christ, Seigneur, j'ai, au moyen du sang de Jésus, une libre entrée dans le sanctuaire. Ce sang ne fait pas que me laver : il m'introduit. Je le remets sur ma lignée une dernière fois dans ce cycle, non par crainte, mais par assurance : il parle mieux que le sang d'Abel, il ne crie pas vengeance, il parle pardon et accès. Par lui j'entre, et par lui je demeure. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Hébreux 10, 19 et 12, 24.*
 
@@ -433,7 +433,7 @@
 ### 12 h — L'acte cloué à la croix : ce qui est illégal
 *Rubrique : à la mi-journée, cinq minutes à l'écart ; c'est le cœur de l'argument du troisième jour.*
 
-> Seigneur, un testament n'a de force qu'après la mort de celui qui l'a fait. La seule volonté qui tienne dans le ciel est donc la tienne, scellée par la mort et la résurrection de Christ, qui a dit : « Tout est accompli. » Toute autre volonté dressée contre moi — toute parole d'occultisme, tout pacte, toute malédiction prononcée en mon nom ou au nom des miens — reste sans force, car elle n'a pas la mort de son auteur pour la valider, et elle se heurte à une mort qui, elle, a tout accompli. Je m'appuie sur ce qui est accompli, non sur ce qui s'agite. Et ce que la loi du péché et de la mort prononçait contre moi — condamnation, blocage, mort — je le fais passer sous la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi : là où régnait une loi de condamnation, que règne désormais une loi de délivrance. Amen.
+> Par le nom de Jésus-Christ, Seigneur, un testament n'a de force qu'après la mort de celui qui l'a fait. La seule volonté qui tienne dans le ciel est donc la tienne, scellée par la mort et la résurrection de Christ, qui a dit : « Tout est accompli. » Toute autre volonté dressée contre moi — toute parole d'occultisme, tout pacte, toute malédiction prononcée en mon nom ou au nom des miens — reste sans force, car elle n'a pas la mort de son auteur pour la valider, et elle se heurte à une mort qui, elle, a tout accompli. Je m'appuie sur ce qui est accompli, non sur ce qui s'agite. Et ce que la loi du péché et de la mort prononçait contre moi — condamnation, blocage, mort — je le fais passer sous la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi : là où régnait une loi de condamnation, que règne désormais une loi de délivrance. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Hébreux 9, 16-17 ; de Jean 19, 30 ; et de Romains 8, 1-2.*
 
@@ -450,7 +450,7 @@
 ### 14 h — Plaider ma cause
 *Rubrique : on plaide une dernière fois, en invitant Dieu lui-même à produire sa preuve.*
 
-> Seigneur, tu dis toi-même : « Plaidons ensemble. » Je n'ai donc pas à inventer mes arguments : je réveille devant toi ce que tu as promis, et je te laisse parler pour te justifier. *(Redis ici ta cause, brièvement ; puis tais-toi et laisse Dieu répondre.)* Je ne cherche pas à avoir raison contre quelqu'un ; je cherche que la vérité soit dite et que justice soit rendue. Parle, Seigneur ; ton serviteur écoute. Amen.
+> Par le nom de Jésus-Christ, Seigneur, tu dis toi-même : « Plaidons ensemble. » Je n'ai donc pas à inventer mes arguments : je réveille devant toi ce que tu as promis, et je te laisse parler pour te justifier. *(Redis ici ta cause, brièvement ; puis tais-toi et laisse Dieu répondre.)* Je ne cherche pas à avoir raison contre quelqu'un ; je cherche que la vérité soit dite et que justice soit rendue. Parle, Seigneur ; ton serviteur écoute. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Ésaïe 43, 26.*
 
@@ -462,7 +462,7 @@
 ### 16 h — Demander à Dieu d'envoyer ses anges
 *Rubrique : debout ; on laisse partir ce qui doit s'accomplir, sans vouloir le tenir soi-même.*
 
-> Seigneur, tes anges sont des esprits à ton service, envoyés pour exercer un ministère en faveur de ceux qui doivent hériter du salut. Je suis de ceux-là, par pure grâce. J'ouvre donc la main : ce que j'ai plaidé ces trois jours, je ne le retiens plus, je le laisse à ton exécution. Envoie, selon ta volonté, ce qui doit l'être, pour libérer ce qui a été retenu et rendre ce qui a été volé. En ton temps, non au mien. Amen.
+> Par le nom de Jésus-Christ, Seigneur, tes anges sont des esprits à ton service, envoyés pour exercer un ministère en faveur de ceux qui doivent hériter du salut. Je suis de ceux-là, par pure grâce. J'ouvre donc la main : ce que j'ai plaidé ces trois jours, je ne le retiens plus, je le laisse à ton exécution. Envoie, selon ta volonté, ce qui doit l'être, pour libérer ce qui a été retenu et rendre ce qui a été volé. En ton temps, non au mien. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Hébreux 1, 14 et du Psaume 91, 11.*
 
@@ -475,7 +475,7 @@
 ### 18 h — Recevoir et sceller
 *Rubrique : assis, avant de quitter le dernier jour ; dernière halte de jour du cycle.*
 
-> Seigneur, les trois jours sont accomplis. J'ai appris la posture, j'ai plaidé, l'accusateur a été réduit au silence, et je reçois maintenant. Scelle du Saint-Esprit ce que tu as ouvert, car ce que tu scelles, aucun homme ne le descelle. Je lève les portes de mon cœur : que le Roi de gloire entre et demeure. Je te rends grâce pour ce que je vois déjà et pour ce que tu as empêché sans que je le sache. Que ma paix ne dépende plus de ce que font mes adversaires, mais de ce que tu as accompli. La pierre qu'on avait rejetée, tu en fais la principale de l'angle : fais-le aussi pour moi. Amen.
+> Par le nom de Jésus-Christ, Seigneur, les trois jours sont accomplis. J'ai appris la posture, j'ai plaidé, l'accusateur a été réduit au silence, et je reçois maintenant. Scelle du Saint-Esprit ce que tu as ouvert, car ce que tu scelles, aucun homme ne le descelle. Je lève les portes de mon cœur : que le Roi de gloire entre et demeure. Je te rends grâce pour ce que je vois déjà et pour ce que tu as empêché sans que je le sache. Que ma paix ne dépende plus de ce que font mes adversaires, mais de ce que tu as accompli. La pierre qu'on avait rejetée, tu en fais la principale de l'angle : fais-le aussi pour moi. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Éphésiens 1, 13 ; des Psaumes 24 et 118, 22 ; et de 1 Pierre 2, 7.*
 
@@ -486,7 +486,7 @@
 ### 21 h — Prière de la nuit : le repos du verdict reçu
 *Rubrique : au coucher, tout à la fin du cycle ; on se couche dans la paix du verdict reçu.*
 
-> Seigneur, les trois jours sont accomplis et la cause est jugée. Je me couche sans crainte, car mon sommeil ne dépend plus de ce que font mes adversaires, mais de ce que tu as accompli. Ce que tu as scellé, aucun homme ne le descelle ; je le confie à la nuit sans inquiétude. Donne à ton bien-aimé le repos pendant son sommeil, et que je me réveille dans la paix de celui dont le procès est gagné d'avance en Christ. Il est accompli. Amen.
+> Par le nom de Jésus-Christ, Seigneur, les trois jours sont accomplis et la cause est jugée. Je me couche sans crainte, car mon sommeil ne dépend plus de ce que font mes adversaires, mais de ce que tu as accompli. Ce que tu as scellé, aucun homme ne le descelle ; je le confie à la nuit sans inquiétude. Donne à ton bien-aimé le repos pendant son sommeil, et que je me réveille dans la paix de celui dont le procès est gagné d'avance en Christ. Il est accompli. Amen.
 
 *Source : composée pour ce fascicule, sur la trame des Proverbes 3, 24.*
 
@@ -519,7 +519,7 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 ### 6 h — Prière de consolidation du matin : reprendre le verdict pour le jour
 *Rubrique : au lever ; une seule prière qui ramasse les trois jours et porte le verdict dans la journée. On ne rouvre rien ; on confirme.*
 
-> Père, juste Juge, je me lève et je reprends devant toi la cause déjà gagnée : ton verdict a tenu la nuit, et il tient ce matin. J'entre par la louange et l'action de grâce. Je remets le sang de l'Agneau sur ce jour et sur ma lignée ; par lui, toute incrimination est effacée. Les œuvres du diable, le Fils de Dieu les a détruites : qu'elles demeurent détruites aujourd'hui, non masquées ni suspendues. Que les bouches des accusateurs restent muettes, et que ce qu'ils ont prononcé contre moi demeure retourné sur eux — comme le décret d'Haman retomba sur sa tête. Qu'aujourd'hui me gouverne la loi de l'Esprit de vie en Jésus-Christ, et non la loi de condamnation. Je ne me venge pas moi-même : la sentence est à toi. Rassasie-moi dès ce matin de ta bonté, et fais-moi porter ce verdict dans tout le jour. Il est accompli. Amen.
+> Par le nom de Jésus-Christ, Père, juste Juge, je me lève et je reprends devant toi la cause déjà gagnée : ton verdict a tenu la nuit, et il tient ce matin. J'entre par la louange et l'action de grâce. Je remets le sang de l'Agneau sur ce jour et sur ma lignée ; par lui, toute incrimination est effacée. Les œuvres du diable, le Fils de Dieu les a détruites : qu'elles demeurent détruites aujourd'hui, non masquées ni suspendues. Que les bouches des accusateurs restent muettes, et que ce qu'ils ont prononcé contre moi demeure retourné sur eux — comme le décret d'Haman retomba sur sa tête. Qu'aujourd'hui me gouverne la loi de l'Esprit de vie en Jésus-Christ, et non la loi de condamnation. Je ne me venge pas moi-même : la sentence est à toi. Rassasie-moi dès ce matin de ta bonté, et fais-moi porter ce verdict dans tout le jour. Il est accompli. Amen.
 
 *Source : composée pour ce fascicule, en consolidation des trois jours (Colossiens 2, 14-15 ; 1 Jean 3, 8 ; Romains 8, 1-2 ; Esther 7, 10 ; Psaume 90, 14 ; Romains 12, 19).*
 
@@ -533,7 +533,7 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 ### 21 h — Prière de consolidation du soir : tenir et sceller le verdict
 *Rubrique : au coucher ; une seule prière qui ramasse les trois jours et scelle la cause jusqu'au lendemain. On ne rouvre rien ; on confirme.*
 
-> Père, juste Juge, je reviens devant ton tribunal non pour rouvrir ma cause, mais pour la tenir : elle est jugée, et ton verdict demeure. J'entre encore par la louange et l'action de grâce. Je remets le sang de l'Agneau sur ma vie et sur ma lignée ; par lui, toute incrimination est effacée. Les œuvres du diable, le Fils de Dieu les a détruites : qu'elles restent détruites cette nuit, non masquées ni suspendues. Que les bouches des accusateurs demeurent muettes, et que ce qu'ils ont prononcé contre moi reste retourné sur eux — comme le décret d'Haman retomba sur sa tête. Là où régnait une loi de condamnation, que règne la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi. Je ne me venge pas moi-même : je te laisse la sentence et je la reçois comme déjà signée. Garde ma maison et mon sommeil, garde ceux que j'aime ; que l'accusateur n'ait aucune audience pendant que je dors. Je me couche en paix : la cause est devant toi, et elle est gagnée. Il est accompli. Amen.
+> Par le nom de Jésus-Christ, Père, juste Juge, je reviens devant ton tribunal non pour rouvrir ma cause, mais pour la tenir : elle est jugée, et ton verdict demeure. J'entre encore par la louange et l'action de grâce. Je remets le sang de l'Agneau sur ma vie et sur ma lignée ; par lui, toute incrimination est effacée. Les œuvres du diable, le Fils de Dieu les a détruites : qu'elles restent détruites cette nuit, non masquées ni suspendues. Que les bouches des accusateurs demeurent muettes, et que ce qu'ils ont prononcé contre moi reste retourné sur eux — comme le décret d'Haman retomba sur sa tête. Là où régnait une loi de condamnation, que règne la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi. Je ne me venge pas moi-même : je te laisse la sentence et je la reçois comme déjà signée. Garde ma maison et mon sommeil, garde ceux que j'aime ; que l'accusateur n'ait aucune audience pendant que je dors. Je me couche en paix : la cause est devant toi, et elle est gagnée. Il est accompli. Amen.
 
 *Source : composée pour ce fascicule, en consolidation des trois jours (Colossiens 2, 14-15 ; 1 Jean 3, 8 ; Romains 8, 1-2 ; Esther 7, 10 ; Apocalypse 12, 10-11 ; Psaume 121 ; Romains 12, 19).*
 
@@ -605,7 +605,7 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 *Source : 1 Rois 18, 36-37, d'après Louis Segond 1910. — Puis le feu de l'Éternel tomba et consuma l'holocauste, le bois, les pierres et l'eau (v. 38).*
 
-> Toi qui répondis à Élie par le feu : réponds encore pour ma cause. Que ton feu tombe sur l'œuvre dressée contre moi, et que tout sache aujourd'hui que c'est toi qui es Dieu. Amen.
+> Par le nom de Jésus-Christ, toi qui répondis à Élie par le feu : réponds encore pour ma cause. Que ton feu tombe sur l'œuvre dressée contre moi, et que tout sache aujourd'hui que c'est toi qui es Dieu. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de 1 Rois 18, 38.*
 
@@ -619,7 +619,7 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 *Source : Exode 32, 13, d'après Louis Segond 1910. — L'intercession de Moïse : il plaide la promesse jurée.*
 
-> Toi qui frappas l'Égypte de tes plaies et contraignis l'oppresseur à lâcher ton peuple, toi qui fendis la mer et fis passer les tiens à sec quand l'ennemi y fut englouti : « L'Éternel combattra pour vous. » Fends devant moi ce qui me barre la route, engloutis ce qui me poursuit, et souviens-toi de ta promesse. Amen.
+> Par le nom de Jésus-Christ, toi qui frappas l'Égypte de tes plaies et contraignis l'oppresseur à lâcher ton peuple, toi qui fendis la mer et fis passer les tiens à sec quand l'ennemi y fut englouti : « L'Éternel combattra pour vous. » Fends devant moi ce qui me barre la route, engloutis ce qui me poursuit, et souviens-toi de ta promesse. Amen.
 
 *Source : composée pour ce fascicule, sur la trame d'Exode 7 à 12 ; 14, 13-14 ; 14, 21-28 ; 32, 13.*
 
@@ -629,7 +629,7 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 *Source : Josué 10, 12-14, d'après Louis Segond 1910. — Et les murailles de Jéricho étaient tombées au septième tour (Josué 6, 20).*
 
-> Toi qui fis tomber les murailles de Jéricho et arrêtas le soleil jusqu'à la pleine victoire : abats la muraille dressée contre moi, et accorde-moi le temps qu'il faut pour que ma cause soit entièrement gagnée. Ce n'est pas moi qui combats, mais toi pour moi. Amen.
+> Par le nom de Jésus-Christ, toi qui fis tomber les murailles de Jéricho et arrêtas le soleil jusqu'à la pleine victoire : abats la muraille dressée contre moi, et accorde-moi le temps qu'il faut pour que ma cause soit entièrement gagnée. Ce n'est pas moi qui combats, mais toi pour moi. Amen.
 
 *Source : composée pour ce fascicule, sur la trame de Josué 6, 20 ; 10, 12-14.*
 
@@ -637,7 +637,7 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 *Source : Hébreux 13, 8, d'après Louis Segond 1910.*
 
-> Toi qui as fait tout cela, fais-le encore pour ta cause : « la main de l'Éternel n'est pas trop courte pour sauver, ni son oreille trop dure pour entendre. » Amen.
+> Par le nom de Jésus-Christ, toi qui as fait tout cela, fais-le encore pour ta cause : « la main de l'Éternel n'est pas trop courte pour sauver, ni son oreille trop dure pour entendre. » Amen.
 
 *Source : composée pour ce fascicule ; citation d'Ésaïe 59, 1, d'après Louis Segond 1910.*
 
@@ -646,7 +646,7 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 ### Le décret d'interdiction contre l'accusateur
 *Rubrique : à prononcer quand l'accusateur revient après le verdict, pour lui fermer l'accès. On ne maudit personne : on interdit à l'œuvre d'accusation de franchir la limite que Dieu a posée.*
 
-> Au nom de Jésus, et par l'autorité qu'il m'a donnée, je lie toute accusation dressée contre moi devant le tribunal du ciel, et je lui interdis l'accès : ce que je lie sur la terre est lié dans les cieux. Je pose la borne : jusqu'ici, et pas plus loin. Toute arme forgée contre moi sera sans effet, et toute langue qui s'élève pour m'accuser, je la réduis au silence. L'accusateur de mes frères est jeté dehors ; le sang de l'Agneau et la parole de mon témoignage l'ont vaincu. Amen.
+> Par le nom de Jésus-Christ, et par l'autorité qu'il m'a donnée, je lie toute accusation dressée contre moi devant le tribunal du ciel, et je lui interdis l'accès : ce que je lie sur la terre est lié dans les cieux. Je pose la borne : jusqu'ici, et pas plus loin. Toute arme forgée contre moi sera sans effet, et toute langue qui s'élève pour m'accuser, je la réduis au silence. L'accusateur de mes frères est jeté dehors ; le sang de l'Agneau et la parole de mon témoignage l'ont vaincu. Amen.
 
 *Source : composé pour ce fascicule, sur la trame de Matthieu 18, 18 ; Ésaïe 54, 17 ; Job 38, 11 ; Apocalypse 12, 10-11 ; adapté du livret « Scelle la Terre ».*
 
@@ -657,49 +657,49 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 ### La plainte : nommer ce qui a été dérobé
 *Rubrique : devant le Juge, nomme précisément ce que l'accusation t'a enlevé — sans exagérer, sans viser un homme, mais en désignant l'œuvre qui a volé.*
 
-> Juge de toute la terre, je porte plainte devant ton tribunal. Par une accusation sans fondement, il m'a été dérobé ceci : — la paix, la santé, le fruit de mon travail, les années, mon honneur, mon héritage. Je ne réclame la main sur personne ; je dénonce l'œuvre d'accusation qui a saisi ce qui ne lui revenait pas. Que ma cause soit entendue, car je plaide avec toi. Amen.
+> Par le nom de Jésus-Christ, Juge de toute la terre, je porte plainte devant ton tribunal. Par une accusation sans fondement, il m'a été dérobé ceci : — la paix, la santé, le fruit de mon travail, les années, mon honneur, mon héritage. Je ne réclame la main sur personne ; je dénonce l'œuvre d'accusation qui a saisi ce qui ne lui revenait pas. Que ma cause soit entendue, car je plaide avec toi. Amen.
 
 *Source : composé pour ce fascicule, sur la trame d'Ésaïe 43, 26 (« Plaidons ensemble ») et du Psaume 9, 5.*
 
 ### Le fondement : l'accusation était illégale
 *Rubrique : la réclamation tient sur un seul fait — la dette est payée, l'acte est annulé ; ce qui fut pris l'a donc été sans droit.*
 
-> L'acte qui m'accusait, Christ l'a effacé et cloué à la croix ; la dette est payée de son sang. L'accusation n'avait donc aucun droit, et ce qu'elle a saisi, elle l'a saisi illégalement. Devant toi, ô Juge, je le déclare : l'accusateur est un ravisseur, et le ravisseur doit restituer. Amen.
+> Par le nom de Jésus-Christ, l'acte qui m'accusait, Christ l'a effacé et cloué à la croix ; la dette est payée de son sang. L'accusation n'avait donc aucun droit, et ce qu'elle a saisi, elle l'a saisi illégalement. Devant toi, ô Juge, je le déclare : l'accusateur est un ravisseur, et le ravisseur doit restituer. Amen.
 
 *Source : composé pour ce fascicule, sur la trame de Colossiens 2, 14-15 ; Jean 19, 30.*
 
 ### La loi de la restitution
 *Rubrique : l'Écriture fixe la restitution du voleur. Déclare-la, non comme une menace envers un homme, mais comme la règle que Dieu applique au ravisseur.*
 
-> Il est écrit : si l'on trouve le voleur, il rendra sept fois autant ; il restituera tout ce qu'il a pris. Que la loi de la restitution s'accomplisse : que l'œuvre qui m'a dépouillé rende tout, au multiple que tu as fixé. Comme tu as rendu à Job le double de tout ce qu'il avait, après que l'accusateur l'eut dépouillé, rends-moi ce qui m'a été ôté. Amen.
+> Par le nom de Jésus-Christ, il est écrit : si l'on trouve le voleur, il rendra sept fois autant ; il restituera tout ce qu'il a pris. Que la loi de la restitution s'accomplisse : que l'œuvre qui m'a dépouillé rende tout, au multiple que tu as fixé. Comme tu as rendu à Job le double de tout ce qu'il avait, après que l'accusateur l'eut dépouillé, rends-moi ce qui m'a été ôté. Amen.
 
 *Source : composé pour ce fascicule, sur la trame de Proverbes 6, 30-31 ; Exode 22, 1-7 ; Job 42, 10.*
 
 ### Le décret de réclamation et de restitution
 *Rubrique : à prononcer après le verdict, debout devant le Juge. C'est la proclamation d'autorité de la section — on ne la dit pas contre un homme, mais contre l'œuvre d'accusation qui a dérobé ; Dieu restitue, et l'on reçoit de sa main.*
 
-> Au nom de Jésus-Christ, et sur le fondement de la croix où l'acte qui me condamnait a été effacé et cloué, je me tiens devant le tribunal céleste et je réclame la restitution. Puisque l'accusation était sans droit, ce qu'elle a saisi est un vol : je demande au Juge d'en ordonner la pleine restitution — au septuple ou au double s'il le veut, selon la mesure qu'il a lui-même fixée. Ce qui m'a été dérobé — la paix, la santé, le fruit de mon travail, les années, l'honneur, l'héritage —, je le réclame et je le reçois de la main du Juge, sans que rien ne manque. Je n'étends la main sur le bien d'aucun homme : c'est à Dieu que je réclame, et de sa main que je reçois. Que la restitution s'accomplisse, à sa gloire. Il est accompli. Amen.
+> Par le nom de Jésus-Christ, et sur le fondement de la croix où l'acte qui me condamnait a été effacé et cloué, je me tiens devant le tribunal céleste et je réclame la restitution. Puisque l'accusation était sans droit, ce qu'elle a saisi est un vol : je demande au Juge d'en ordonner la pleine restitution — au septuple ou au double s'il le veut, selon la mesure qu'il a lui-même fixée. Ce qui m'a été dérobé — la paix, la santé, le fruit de mon travail, les années, l'honneur, l'héritage —, je le réclame et je le reçois de la main du Juge, sans que rien ne manque. Je n'étends la main sur le bien d'aucun homme : c'est à Dieu que je réclame, et de sa main que je reçois. Que la restitution s'accomplisse, à sa gloire. Il est accompli. Amen.
 
 *Source : composé pour ce fascicule, sur la trame de Proverbes 6, 31 ; Exode 22, 1-7 ; Job 42, 10 ; 1 Samuel 30, 18-19 ; Joël 2, 25.*
 
 ### L'invocation pour la restitution
 *Rubrique : à prononcer aussitôt après le décret de réclamation, comme à la halte de jour on enchaîne l'invocation de la justice. On ne prend rien soi-même : on fait appel au Juge juste pour qu'il rende.*
 
-> Dieu juste Juge, toi qui rends à chacun selon le droit, je fais appel à toi pour la restitution. Tu as vu ce qui m'a été dérobé par l'accusation sans droit ; lève-toi, fais droit à l'affligé, et rends. Fais revenir ce qui a été pris, rends les années que la sauterelle a dévorées, et relève ma part au double au lieu de ma honte. Comme tu as rendu à Job le double après l'épreuve, et comme David recouvra tout sans que rien ne manque, accomplis pour moi la restitution par ta main, à ton heure et pour ta gloire. Je ne la prends pas moi-même : je l'attends de toi, et je te rends grâce d'avance. Amen.
+> Par le nom de Jésus-Christ, Dieu juste Juge, toi qui rends à chacun selon le droit, je fais appel à toi pour la restitution. Tu as vu ce qui m'a été dérobé par l'accusation sans droit ; lève-toi, fais droit à l'affligé, et rends. Fais revenir ce qui a été pris, rends les années que la sauterelle a dévorées, et relève ma part au double au lieu de ma honte. Comme tu as rendu à Job le double après l'épreuve, et comme David recouvra tout sans que rien ne manque, accomplis pour moi la restitution par ta main, à ton heure et pour ta gloire. Je ne la prends pas moi-même : je l'attends de toi, et je te rends grâce d'avance. Amen.
 
 *Source : composée pour ce fascicule, sur la trame des Psaumes 7, 12 ; 37, 6 ; de Joël 2, 25 ; Job 42, 10 ; 1 Samuel 30, 18-19.*
 
 ### La prière de restitution
 *Rubrique : reçois de la main du Juge ce qu'il restitue — les années, l'honneur, le double.*
 
-> Éternel, tu rends les années qu'ont dévorées la sauterelle et le ravageur ; au lieu de ma honte, tu me donnes une double part, et la joie éternelle sera mon partage. Je reçois de ta main la restitution : la paix rendue, la santé rendue, le fruit de mon travail rendu, les années rendues, l'honneur rendu, l'héritage rendu. Les richesses retenues par l'injuste sont réservées pour le juste, et la maison des élus reprend ses possessions. À toi la gloire, car tu rends justice et tu restitues. Amen.
+> Par le nom de Jésus-Christ, Éternel, tu rends les années qu'ont dévorées la sauterelle et le ravageur ; au lieu de ma honte, tu me donnes une double part, et la joie éternelle sera mon partage. Je reçois de ta main la restitution : la paix rendue, la santé rendue, le fruit de mon travail rendu, les années rendues, l'honneur rendu, l'héritage rendu. Les richesses retenues par l'injuste sont réservées pour le juste, et la maison des élus reprend ses possessions. À toi la gloire, car tu rends justice et tu restitues. Amen.
 
 *Source : composé pour ce fascicule, sur la trame de Joël 2, 25 ; Ésaïe 61, 7 ; Proverbes 13, 22 ; Abdias 1, 17 ; Zacharie 9, 12.*
 
 ### La récupération — comme David à Tsiklag
 *Rubrique : David poursuivit les ravisseurs et reprit tout, sans que rien manquât. Demande, par la main de Dieu, la récupération entière.*
 
-> Comme David poursuivit les ravisseurs et délivra tout ce qui avait été enlevé — rien ne manqua, ni petit ni grand, ni fils ni fille, il ramena tout —, ainsi, par ta main, que je recouvre tout ce qui m'a été pris. Non par ma force, mais par ton bras ; non de la main d'un homme, mais de l'œuvre qui l'a dérobé. Rends, ô Dieu, et que rien ne manque. Amen.
+> Par le nom de Jésus-Christ, comme David poursuivit les ravisseurs et délivra tout ce qui avait été enlevé — rien ne manqua, ni petit ni grand, ni fils ni fille, il ramena tout —, ainsi, par ta main, que je recouvre tout ce qui m'a été pris. Non par ma force, mais par ton bras ; non de la main d'un homme, mais de l'œuvre qui l'a dérobé. Rends, ô Dieu, et que rien ne manque. Amen.
 
 *Source : composé pour ce fascicule, sur la trame de 1 Samuel 30, 8.18-19.*
 
