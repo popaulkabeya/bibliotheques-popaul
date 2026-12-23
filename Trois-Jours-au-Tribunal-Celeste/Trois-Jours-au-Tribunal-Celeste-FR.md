@@ -44,6 +44,8 @@
 
 *Source : composé pour ce fascicule.*
 
+*Passerelle : le retournement de l'accusation — le décret d'Haman retombé sur sa propre tête — est développé dans le livret compagnon « Les Clés d'Esther pour le courage » (clé du renversement, Esther 7, 10 ; 9, 25).*
+
 ### L'invocation de la justice de Dieu
 *Rubrique : à prononcer à chaque halte de jour, aussitôt après le décret. On ne réclame pas vengeance : on fait appel au Juge juste pour qu'il tranche.*
 
@@ -99,6 +101,8 @@
 > Célébrez-le, bénissez son nom !
 
 *Source : Psaume 100, 4, d'après Louis Segond 1910.*
+
+*Passerelle : la vision de cette cour — le tribunal céleste qui siège et les livres qui s'ouvrent — est développée dans le livret compagnon « Les Clés de Daniel pour la révélation » (le secret révélé dans la nuit, Daniel 7, 9-10).*
 
 ### 10 h — Le sang de l'Agneau sur ma lignée
 *Rubrique : en silence, posément ; on applique le sang là où le passé parle contre nous.*
@@ -543,5 +547,7 @@ Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du do
 Les prières des temps du jour — du lever au coucher —, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). Il retourne enfin l'accusation : devant le Juge, l'accusateur et ses complices, de plaignants, deviennent les accusés (Psaume 109, 6 ; Zacharie 3, 2 ; Apocalypse 12, 10 ; l'archétype en est le décret d'Haman retourné sur sa tête, Esther 7, 10 ; 9, 25) — repris en un bref décret de contre-accusation prononcé à chaque halte, suivi d'une invocation de la justice de Dieu (Psaumes 7 et 37 ; Luc 18, 7-8) et d'une déclaration de la loi de l'Esprit de vie contre la loi de condamnation (Romains 8, 1-2). L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.
 
 Enrichissement : la section « Les armes du plaidoyer » ajoute un florilège de psaumes du tribunal (35, 7, 31, 109, 140, 70, 130) et un décret d’interdiction contre l’accusateur, repris des livrets compagnons « Les Codes Secrets des Psaumes » et « Scelle la Terre » composés ce jour.
+
+Passerelles : deux renvois relient ce fascicule aux clés compagnonnes de la série « Les Clés des Élus » — « Les Clés de Daniel pour la révélation » pour la vision de la cour céleste (Daniel 7, 9-10), et « Les Clés d'Esther pour le courage » pour le retournement de l'accusation (le décret d'Haman retombé sur sa tête, Esther 7, 10 ; 9, 25).
 
 Enrichissement : la section « La réclamation et la restitution » ajoute, après le verdict, une plainte, un fondement légal (l'accusation illégale, l'acte annulé à la croix), la loi de restitution du voleur, un décret de réclamation et de restitution, la récupération à la manière de David à Tsiklag et une prière de restitution — sur la trame d'Exode 22 ; Proverbes 6, 30-31 ; Job 42, 10 ; 1 Samuel 30 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Proverbes 13, 22 ; Abdias 1, 17. La restitution est demandée à Dieu et reçue de sa main, sans reprise de force du bien d'un homme (Romains 12, 19).
