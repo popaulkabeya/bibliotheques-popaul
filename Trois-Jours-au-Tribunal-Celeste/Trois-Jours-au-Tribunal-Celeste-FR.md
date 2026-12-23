@@ -171,6 +171,14 @@
 
 *Rappel : à chaque halte de jour (8 h – 18 h), après la prière du temps, on enchaîne le triptyque de la section 1 — décret de contre-accusation, invocation de la justice, déclaration de la loi.*
 
+### 1 h — Veille de la nuit : veiller, commander, briser les chaînes
+
+*Rubrique : au cœur de la nuit, entre une heure et trois heures, on se lève pour la veille. On reprend les trois mouvements de « La veille de la nuit » (partie « Avant de commencer ») : l'invocation, le commandement au nom de Jésus et la rupture des chaînes. Voici la prière brève de la veille ; qui veille la fenêtre entière prie les trois mouvements en entier.*
+
+> Par le nom de Jésus-Christ, me voici debout au milieu de la nuit pour veiller avec toi. Je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu ne sommeilles ni ne dors. Au nom de Jésus, je commande à tout esprit impur et à toute œuvre des ténèbres envoyés contre moi dans cette veille de se retirer : va-t'en, tu n'as ici ni droit ni part, le sang de l'Agneau t'a vaincu. Et toute chaîne, tout joug, toute limite injuste posée sur ma vie, que ta main la rompe, comme les chaînes tombèrent de Paul et de Silas au milieu de la nuit. Je veille jusqu'à l'aube : que le jour me trouve gardé et libre. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Psaumes 91, 5-6 ; 121, 4 ; d'Actes 16, 25-26 ; de Luc 10, 19 et de Jean 8, 36.*
+
 ### 6 h — Prière du matin : se présenter à l'aube
 *Rubrique : au lever, avant toute chose ; on se présente devant le Juge pour la journée, et l'on met le jour sous le sang.*
 
@@ -278,6 +286,14 @@
 # 3. Jour deuxième — Plaider et faire taire l'accusateur
 
 *Rappel : à chaque halte de jour (8 h – 18 h), après la prière du temps, on enchaîne le triptyque de la section 1 — décret de contre-accusation, invocation de la justice, déclaration de la loi.*
+
+### 1 h — Veille de la nuit : veiller, commander, briser les chaînes
+
+*Rubrique : au cœur de la nuit, entre une heure et trois heures, on se lève pour la veille. On reprend les trois mouvements de « La veille de la nuit » (partie « Avant de commencer ») : l'invocation, le commandement au nom de Jésus et la rupture des chaînes. Voici la prière brève de la veille ; qui veille la fenêtre entière prie les trois mouvements en entier.*
+
+> Par le nom de Jésus-Christ, me voici debout au milieu de la nuit pour veiller avec toi. Je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu ne sommeilles ni ne dors. Au nom de Jésus, je commande à tout esprit impur et à toute œuvre des ténèbres envoyés contre moi dans cette veille de se retirer : va-t'en, tu n'as ici ni droit ni part, le sang de l'Agneau t'a vaincu. Et toute chaîne, tout joug, toute limite injuste posée sur ma vie, que ta main la rompe, comme les chaînes tombèrent de Paul et de Silas au milieu de la nuit. Je veille jusqu'à l'aube : que le jour me trouve gardé et libre. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Psaumes 91, 5-6 ; 121, 4 ; d'Actes 16, 25-26 ; de Luc 10, 19 et de Jean 8, 36.*
 
 ### 6 h — Prière du matin : se lever pour plaider
 *Rubrique : au lever ; on se relève pour plaider, les compassions renouvelées.*
@@ -392,6 +408,14 @@
 # 4. Jour troisième — Recevoir le verdict et sceller
 
 *Rappel : à chaque halte de jour (8 h – 18 h), après la prière du temps, on enchaîne le triptyque de la section 1 — décret de contre-accusation, invocation de la justice, déclaration de la loi.*
+
+### 1 h — Veille de la nuit : veiller, commander, briser les chaînes
+
+*Rubrique : au cœur de la nuit, entre une heure et trois heures, on se lève pour la veille. On reprend les trois mouvements de « La veille de la nuit » (partie « Avant de commencer ») : l'invocation, le commandement au nom de Jésus et la rupture des chaînes. Voici la prière brève de la veille ; qui veille la fenêtre entière prie les trois mouvements en entier.*
+
+> Par le nom de Jésus-Christ, me voici debout au milieu de la nuit pour veiller avec toi. Je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu ne sommeilles ni ne dors. Au nom de Jésus, je commande à tout esprit impur et à toute œuvre des ténèbres envoyés contre moi dans cette veille de se retirer : va-t'en, tu n'as ici ni droit ni part, le sang de l'Agneau t'a vaincu. Et toute chaîne, tout joug, toute limite injuste posée sur ma vie, que ta main la rompe, comme les chaînes tombèrent de Paul et de Silas au milieu de la nuit. Je veille jusqu'à l'aube : que le jour me trouve gardé et libre. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Psaumes 91, 5-6 ; 121, 4 ; d'Actes 16, 25-26 ; de Luc 10, 19 et de Jean 8, 36.*
 
 ### 6 h — Prière du matin : se lever pour recevoir
 *Rubrique : au lever du dernier jour ; on se lève pour recevoir le verdict, l'âme tournée vers Dieu dès l'aube.*
