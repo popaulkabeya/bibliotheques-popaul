@@ -103,8 +103,8 @@
 >
 > Chaque jour s'ouvre au lever et se scelle au coucher ; entre les deux, on parcourt les six haltes en entier. À chaque halte de jour, après la prière, on prononce le décret, l'invocation de la justice de Dieu et la déclaration de la loi contraire à la condamnation. Le premier jour, on apprend la posture ; le deuxième, on plaide et l'on fait taire l'accusateur ; le troisième, on reçoit le verdict et l'on scelle. Si une halte tombe au mauvais moment, on la fait dès qu'on le peut, sans se troubler : la fidélité vaut mieux que l'exactitude.
 
-### La veille de la nuit — de deux heures à trois heures
-*Rubrique : facultatif. Si l'on s'éveille — ou si l'on veille exprès — dans la troisième veille, entre deux heures et trois heures — à deux heures, à deux heures et demie —, on ne cède ni à la peur ni au trouble : on se lève pour invoquer. C'est l'heure où, « au milieu de la nuit », le juste se lève pour louer, et où l'ennemi aime rôder ; on la lui reprend par la prière.*
+### La veille de la nuit — d'une heure à trois heures
+*Rubrique : facultatif. Si l'on s'éveille — ou si l'on veille exprès — dans la veille de la nuit, entre une heure et trois heures — à une heure, à deux heures, à deux heures et demie —, on ne cède ni à la peur ni au trouble : on se lève pour invoquer. C'est l'heure où, « au milieu de la nuit », le juste se lève pour louer, et où l'ennemi aime rôder ; on la lui reprend par la prière.*
 
 > Père, me voici debout au milieu de la nuit pour invoquer ton nom. À cette heure où rôdent la terreur et le trouble, je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu veilles, toi qui ne sommeilles ni ne dors. Que le sang de l'Agneau couvre ma maison et les miens pendant que je prie ; que tout songe, toute oppression, tout esprit envoyé contre moi dans cette veille soit renvoyé et réduit au silence devant ton tribunal. Comme Paul et Silas, vers le milieu de la nuit, priaient et chantaient tes louanges, et que les chaînes tombèrent et les portes s'ouvrirent, fais tomber ici ce qui me lie. Je veille avec toi jusqu'à l'aube ; que le jour me trouve gardé. Au nom de Jésus. Amen.
 
