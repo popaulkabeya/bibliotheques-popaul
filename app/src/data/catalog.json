@@ -2485,11 +2485,11 @@
           "label": "Fascicule PDF — 25 pages",
           "type": "pdf",
           "path": "Trois-Jours-au-Tribunal-Celeste/Trois-Jours-au-Tribunal-Celeste-FR.pdf",
-          "bytes": 681699
+          "bytes": 681685
         }
       ],
       "addedAt": "2026-12-15",
-      "bytes": 747749
+      "bytes": 747735
     },
     {
       "id": "trois-jours-limites",
@@ -5131,6 +5131,6 @@
       "bytes": 382590
     }
   ],
-  "totalBytes": 4526932983,
+  "totalBytes": 4526932969,
   "generatedAt": "2026-12-23"
 }

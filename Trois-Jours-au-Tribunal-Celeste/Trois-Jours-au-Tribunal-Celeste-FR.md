@@ -99,7 +99,7 @@
 > **14 h** — Plaider ma cause.  
 > **16 h** — Demander à Dieu d'envoyer ses anges.  
 > **18 h** — Recevoir et sceller.  
-> **22 h** — Prière de la nuit : sceller le jour et garder la veille.
+> **21 h** — Prière de la nuit : sceller le jour et garder la veille.
 >
 > Chaque jour s'ouvre au lever et se scelle au coucher ; entre les deux, on parcourt les six haltes en entier. À chaque halte de jour, après la prière, on prononce le décret, l'invocation de la justice de Dieu et la déclaration de la loi contraire à la condamnation. Le premier jour, on apprend la posture ; le deuxième, on plaide et l'on fait taire l'accusateur ; le troisième, on reçoit le verdict et l'on scelle. Si une halte tombe au mauvais moment, on la fait dès qu'on le peut, sans se troubler : la fidélité vaut mieux que l'exactitude.
 
@@ -249,7 +249,7 @@
 
 *Source : Jacques 4, 7, d'après Louis Segond 1910.*
 
-### 22 h — Prière de la nuit : sceller le jour et garder la veille
+### 21 h — Prière de la nuit : sceller le jour et garder la veille
 *Rubrique : au coucher, lumière éteinte ; on scelle le jour écoulé et l'on confie la nuit à Celui qui ne dort pas.*
 
 > Seigneur, le premier jour s'achève. Ce qui a été ouvert aujourd'hui, scelle-le pour la nuit ; que l'obscurité ne serve pas à le refermer. Je remets ma veille à toi : garde ma maison, garde mon sommeil, garde ceux que j'aime. Que l'accusateur n'ait aucune audience pendant que je dors, car la cause est déjà devant toi. Je me couche en paix, parce que tu veilles — toi qui ne sommeilles ni ne dors. Rends-moi demain pour reprendre la posture. Amen.
@@ -363,7 +363,7 @@
 
 *Source : Apocalypse 12, 10, d'après Louis Segond 1910.*
 
-### 22 h — Prière de la nuit : garder la nuit après le plaidoyer
+### 21 h — Prière de la nuit : garder la nuit après le plaidoyer
 *Rubrique : au coucher ; après avoir plaidé et fait taire l'accusateur, on garde la nuit contre tout retour.*
 
 > Seigneur, j'ai plaidé aujourd'hui, et l'accusateur a été réduit au silence devant toi. Que la nuit ne lui rende pas la parole. Scelle ce que tu as fait, et garde-moi des terreurs de la nuit, de la flèche qui vole dans l'obscurité, de tout songe et de tout trouble envoyés pour défaire le jour. Je ne veille pas par mes forces : je me repose sous ton aile. Toi, veille à ma place, et que je me réveille demain pour recevoir. Amen.
@@ -470,7 +470,7 @@
 
 *Source : Éphésiens 1, 13, d'après Louis Segond 1910.*
 
-### 22 h — Prière de la nuit : le repos du verdict reçu
+### 21 h — Prière de la nuit : le repos du verdict reçu
 *Rubrique : au coucher, tout à la fin du cycle ; on se couche dans la paix du verdict reçu.*
 
 > Seigneur, les trois jours sont accomplis et la cause est jugée. Je me couche sans crainte, car mon sommeil ne dépend plus de ce que font mes adversaires, mais de ce que tu as accompli. Ce que tu as scellé, aucun homme ne le descelle ; je le confie à la nuit sans inquiétude. Donne à ton bien-aimé le repos pendant son sommeil, et que je me réveille dans la paix de celui dont le procès est gagné d'avance en Christ. Il est accompli. Amen.
@@ -517,7 +517,7 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 *Source : Lamentations 3, 22-23, d'après Louis Segond 1910.*
 
-### 22 h — Prière de consolidation du soir : tenir et sceller le verdict
+### 21 h — Prière de consolidation du soir : tenir et sceller le verdict
 *Rubrique : au coucher ; une seule prière qui ramasse les trois jours et scelle la cause jusqu'au lendemain. On ne rouvre rien ; on confirme.*
 
 > Père, juste Juge, je reviens devant ton tribunal non pour rouvrir ma cause, mais pour la tenir : elle est jugée, et ton verdict demeure. J'entre encore par la louange et l'action de grâce. Je remets le sang de l'Agneau sur ma vie et sur ma lignée ; par lui, toute incrimination est effacée. Les œuvres du diable, le Fils de Dieu les a détruites : qu'elles restent détruites cette nuit, non masquées ni suspendues. Que les bouches des accusateurs demeurent muettes, et que ce qu'ils ont prononcé contre moi reste retourné sur eux — comme le décret d'Haman retomba sur sa tête. Là où régnait une loi de condamnation, que règne la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi. Je ne me venge pas moi-même : je te laisse la sentence et je la reçois comme déjà signée. Garde ma maison et mon sommeil, garde ceux que j'aime ; que l'accusateur n'ait aucune audience pendant que je dors. Je me couche en paix : la cause est devant toi, et elle est gagnée. Il est accompli. Amen.
