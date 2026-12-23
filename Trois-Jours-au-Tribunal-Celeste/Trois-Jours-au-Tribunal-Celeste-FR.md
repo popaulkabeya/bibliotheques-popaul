@@ -515,6 +515,13 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 *Source : composé pour ce fascicule, sur la trame de Proverbes 6, 31 ; Exode 22, 1-7 ; Job 42, 10 ; 1 Samuel 30, 18-19 ; Joël 2, 25, d'après Louis Segond 1910.*
 
+### L'invocation pour la restitution
+*Rubrique : à prononcer aussitôt après le décret de réclamation, comme à la halte de jour on enchaîne l'invocation de la justice. On ne prend rien soi-même : on fait appel au Juge juste pour qu'il rende.*
+
+> Dieu juste Juge, toi qui rends à chacun selon le droit, je fais appel à toi pour la restitution. Tu as vu ce qui m'a été dérobé par l'accusation sans droit ; lève-toi, fais droit à l'affligé, et rends. Fais revenir ce qui a été pris, rends les années que la sauterelle a dévorées, et relève ma part au double au lieu de ma honte. Comme tu as rendu à Job le double après l'épreuve, et comme David recouvra tout sans que rien ne manque, accomplis pour moi la restitution par ta main, à ton heure et pour ta gloire. Je ne la prends pas moi-même : je l'attends de toi, et je te rends grâce d'avance. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Psaumes 7, 12 ; 37, 6 ; de Joël 2, 25 ; Job 42, 10 ; 1 Samuel 30, 18-19, d'après Louis Segond 1910.*
+
 ### La récupération — comme David à Tsiklag
 *Rubrique : David poursuivit les ravisseurs et reprit tout, sans que rien manquât. Demande, par la main de Dieu, la récupération entière.*
 
