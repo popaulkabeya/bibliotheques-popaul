@@ -504,6 +504,13 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 *Source : Proverbes 6, 30-31 ; Exode 22, 1-7 ; Job 42, 10, d'après Louis Segond 1910.*
 
+### Le décret de réclamation et de restitution
+*Rubrique : à prononcer après le verdict, debout devant le Juge. C'est la proclamation d'autorité de la section — on ne la dit pas contre un homme, mais contre l'œuvre d'accusation qui a dérobé ; Dieu restitue, et l'on reçoit de sa main.*
+
+> Au nom de Jésus-Christ, et sur le fondement de la croix où l'acte qui me condamnait a été effacé et cloué, je me tiens devant le tribunal céleste et je réclame la restitution. Puisque l'accusation était sans droit, ce qu'elle a saisi est un vol : je décrète que le ravisseur rende tout — qu'il restitue au septuple, et au double selon la mesure que Dieu a fixée. Ce qui m'a été dérobé — la paix, la santé, le fruit de mon travail, les années, l'honneur, l'héritage —, je le réclame et je le recouvre par la main du Juge, sans que rien ne manque, comme David ramena tout de Tsiklag. Je n'étends la main sur le bien d'aucun homme : c'est à Dieu que je réclame, et de sa main que je reçois. Que la restitution s'accomplisse, à sa gloire. Il est accompli. Amen.
+
+*Source : composé pour ce fascicule, sur la trame de Proverbes 6, 31 ; Exode 22, 1-7 ; Job 42, 10 ; 1 Samuel 30, 18-19 ; Joël 2, 25, d'après Louis Segond 1910.*
+
 ### La récupération — comme David à Tsiklag
 *Rubrique : David poursuivit les ravisseurs et reprit tout, sans que rien manquât. Demande, par la main de Dieu, la récupération entière.*
 
@@ -537,4 +544,4 @@ Les prières des temps du jour — du lever au coucher —, l'office bref et les
 
 Enrichissement : la section « Les armes du plaidoyer » ajoute un florilège de psaumes du tribunal (35, 7, 31, 109, 140, 70, 130) et un décret d’interdiction contre l’accusateur, repris des livrets compagnons « Les Codes Secrets des Psaumes » et « Scelle la Terre » composés ce jour.
 
-Enrichissement : la section « La réclamation et la restitution » ajoute, après le verdict, une plainte, un fondement légal (l'accusation illégale, l'acte annulé à la croix), la loi de restitution du voleur, la récupération à la manière de David à Tsiklag et une prière de restitution — sur la trame d'Exode 22 ; Proverbes 6, 30-31 ; Job 42, 10 ; 1 Samuel 30 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Proverbes 13, 22 ; Abdias 1, 17. La restitution est demandée à Dieu et reçue de sa main, sans reprise de force du bien d'un homme (Romains 12, 19).
+Enrichissement : la section « La réclamation et la restitution » ajoute, après le verdict, une plainte, un fondement légal (l'accusation illégale, l'acte annulé à la croix), la loi de restitution du voleur, un décret de réclamation et de restitution, la récupération à la manière de David à Tsiklag et une prière de restitution — sur la trame d'Exode 22 ; Proverbes 6, 30-31 ; Job 42, 10 ; 1 Samuel 30 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Proverbes 13, 22 ; Abdias 1, 17. La restitution est demandée à Dieu et reçue de sa main, sans reprise de force du bien d'un homme (Romains 12, 19).
