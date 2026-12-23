@@ -541,6 +541,53 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 *Source : Psaume 130, 1-2, d'après Louis Segond 1910. — Quand la détresse est au plus bas.*
 
+### Le plaidoyer par les hauts faits
+*Rubrique : au temps de 14 h, ou quand la foi faiblit, on rappelle au Juge ce qu'il a déjà fait, pour qu'il le refasse. Pour chaque haut fait, on prie d'abord la prière ancienne — celle que l'homme de Dieu a priée dans l'Écriture —, puis on la fait sienne. On ne commande pas la puissance : on la demande à Dieu seul, qui combat pour les siens.*
+
+*La prière ancienne d'Élie au Carmel.*
+
+> Éternel, Dieu d'Abraham, d'Isaac et d'Israël ! que l'on sache aujourd'hui que tu es Dieu en Israël, que je suis ton serviteur, et que j'ai fait toutes ces choses par ta parole ! Réponds-moi, Éternel, réponds-moi, afin que ce peuple reconnaisse que c'est toi, Éternel, qui es Dieu, et que c'est toi qui ramènes leur cœur !
+
+*Source : 1 Rois 18, 36-37, d'après Louis Segond 1910. — Puis le feu de l'Éternel tomba et consuma l'holocauste, le bois, les pierres et l'eau (v. 38).*
+
+> Toi qui répondis à Élie par le feu : réponds encore pour ma cause. Que ton feu tombe sur l'œuvre dressée contre moi, et que tout sache aujourd'hui que c'est toi qui es Dieu. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de 1 Rois 18, 38.*
+
+*Les prières anciennes de Moïse — le cantique de la mer et l'intercession.*
+
+> L'Éternel est ma force et le sujet de mes louanges ; c'est lui qui m'a sauvé… Qui est comme toi parmi les dieux, ô Éternel ? Qui est comme toi magnifique en sainteté, digne de louanges, opérant des prodiges ?
+
+*Source : Exode 15, 2 et 11, d'après Louis Segond 1910. — Le cantique chanté après la mer fendue.*
+
+> Souviens-toi d'Abraham, d'Isaac et d'Israël, tes serviteurs, auxquels tu as dit, en jurant par toi-même…
+
+*Source : Exode 32, 13, d'après Louis Segond 1910. — L'intercession de Moïse : il plaide la promesse jurée.*
+
+> Toi qui frappas l'Égypte de tes plaies et contraignis l'oppresseur à lâcher ton peuple, toi qui fendis la mer et fis passer les tiens à sec quand l'ennemi y fut englouti : « L'Éternel combattra pour vous. » Fends devant moi ce qui me barre la route, engloutis ce qui me poursuit, et souviens-toi de ta promesse. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Exode 7 à 12 ; 14, 13-14 ; 14, 21-28 ; 32, 13.*
+
+*La prière ancienne de Josué — le jour où le soleil s'arrêta.*
+
+> Soleil, arrête-toi sur Gabaon, et toi, lune, sur la vallée d'Ajalon ! Et le soleil s'arrêta, et la lune suspendit sa course, jusqu'à ce que la nation eût tiré vengeance de ses ennemis… Car l'Éternel combattait pour Israël.
+
+*Source : Josué 10, 12-14, d'après Louis Segond 1910. — Et les murailles de Jéricho étaient tombées au septième tour (Josué 6, 20).*
+
+> Toi qui fis tomber les murailles de Jéricho et arrêtas le soleil jusqu'à la pleine victoire : abats la muraille dressée contre moi, et accorde-moi le temps qu'il faut pour que ma cause soit entièrement gagnée. Ce n'est pas moi qui combats, mais toi pour moi. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Josué 6, 20 ; 10, 12-14.*
+
+> Jésus-Christ est le même hier, aujourd'hui, et éternellement.
+
+*Source : Hébreux 13, 8, d'après Louis Segond 1910.*
+
+> Toi qui as fait tout cela, fais-le encore pour ta cause : « la main de l'Éternel n'est pas trop courte pour sauver, ni son oreille trop dure pour entendre. » Amen.
+
+*Source : composée pour ce fascicule ; citation d'Ésaïe 59, 1, d'après Louis Segond 1910.*
+
+*Passerelle : pour prier chaque haut fait en entier, voir « Les Clés d'Élie pour le feu du ciel », « Les Clés de Josué pour la conquête » et « Les Clés de Moïse pour la puissance » (série « Les Clés des Élus »).*
+
 ### Le décret d'interdiction contre l'accusateur
 *Rubrique : à prononcer quand l'accusateur revient après le verdict, pour lui fermer l'accès. On ne maudit personne : on interdit à l'œuvre d'accusation de franchir la limite que Dieu a posée.*
 
@@ -611,7 +658,7 @@ La réclamation et la restitution se demandent à Dieu, le juste Juge, et se re�
 ### Textes bibliques
 *Rubrique : édition retenue.*
 
-Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 10, 24, 31, 34, 35, 37, 43, 64, 70, 90, 91, 95, 100, 103, 109, 118, 121, 130, 140, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Ésaïe 54, 17 ; Job 38, 11 ; Matthieu 18, 18 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 6, 10 ; 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25 ; Psaume 9, 5 ; Exode 22, 1-7 ; Proverbes 6, 30-31 ; Proverbes 13, 22 ; 1 Samuel 30, 8.18-19 ; Job 42, 10 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Abdias 1, 17. S'y ajoutent, pour le discernement d'entrée, l'examen des motifs et l'après-verdict : Psaume 139, 23-24 ; Genèse 15 ; 39 à 41 ; Habacuc 2, 3 ; Proverbes 18, 21 ; Matthieu 12, 36-37 ; Ecclésiaste 5, 3-4 ; Exode 23, 32 ; Marc 11, 25 ; Matthieu 5, 23-24 ; 7, 1-2 ; 1 Jean 1, 9 ; 2, 1 ; Daniel 9, 4-5 ; Néhémie 9, 2 ; Job 1, 1.
+Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 10, 24, 31, 34, 35, 37, 43, 64, 70, 90, 91, 95, 100, 103, 109, 118, 121, 130, 140, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Ésaïe 54, 17 ; Job 38, 11 ; Matthieu 18, 18 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 6, 10 ; 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25 ; Psaume 9, 5 ; Exode 22, 1-7 ; Proverbes 6, 30-31 ; Proverbes 13, 22 ; 1 Samuel 30, 8.18-19 ; Job 42, 10 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Abdias 1, 17. S'y ajoutent, pour le discernement d'entrée, l'examen des motifs et l'après-verdict : Psaume 139, 23-24 ; Genèse 15 ; 39 à 41 ; Habacuc 2, 3 ; Proverbes 18, 21 ; Matthieu 12, 36-37 ; Ecclésiaste 5, 3-4 ; Exode 23, 32 ; Marc 11, 25 ; Matthieu 5, 23-24 ; 7, 1-2 ; 1 Jean 1, 9 ; 2, 1 ; Daniel 9, 4-5 ; Néhémie 9, 2 ; Job 1, 1. S'y ajoutent, pour le plaidoyer par les hauts faits : 1 Rois 18, 36-38 ; Exode 7 à 12 ; 14, 13-14 ; 14, 21-28 ; 15, 2.11 ; 32, 13 ; Josué 6, 20 ; 10, 12-14 ; Ésaïe 59, 1 ; Hébreux 13, 8.
 
 ### Prières composées
 *Rubrique : ce qui n'est pas biblique dans ce fascicule.*
@@ -620,8 +667,23 @@ Les prières des temps du jour — du lever au coucher —, l'office bref et les
 
 Enrichissement : la section « Les armes du plaidoyer » ajoute un florilège de psaumes du tribunal (35, 7, 31, 109, 140, 70, 130) et un décret d'interdiction contre l'accusateur, repris des livrets compagnons « Les Codes Secrets des Psaumes » et « Scelle la Terre » composés ce jour.
 
-Passerelles : deux renvois relient ce fascicule aux clés compagnonnes de la série « Les Clés des Élus » — « Les Clés de Daniel pour la révélation » pour la vision de la cour céleste (Daniel 7, 9-10), et « Les Clés d'Esther pour le courage » pour le retournement de l'accusation (le décret d'Haman retombé sur sa tête, Esther 7, 10 ; 9, 25).
+Passerelles : deux renvois relient ce fascicule aux clés compagnonnes de la série « Les Clés des Élus » — « Les Clés de Daniel pour la révélation » pour la vision de la cour céleste (Daniel 7, 9-10), et « Les Clés d'Esther pour le courage » pour le retournement de l'accusation (le décret d'Haman retombé sur sa tête, Esther 7, 10 ; 9, 25). Trois autres relient le plaidoyer par les hauts faits aux « Clés d'Élie pour le feu du ciel », aux « Clés de Josué pour la conquête » et aux « Clés de Moïse pour la puissance ».
 
 Enrichissement : la section « La réclamation et la restitution » ajoute, après le verdict, une plainte, un fondement légal (l'accusation illégale, l'acte annulé à la croix), la loi de restitution du voleur, un décret de réclamation et de restitution, une invocation pour la restitution, une prière de restitution et la récupération à la manière de David à Tsiklag — sur la trame d'Exode 22 ; Proverbes 6, 30-31 ; Job 42, 10 ; 1 Samuel 30 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Proverbes 13, 22 ; Abdias 1, 17. La restitution est demandée à Dieu et reçue de sa main, sans reprise de force du bien d'un homme (Romains 12, 19).
 
 Enrichissement : trois apports de discernement et de suivi — « Suis-je concerné ? » (distinguer le « pas encore » de Dieu du dossier d'accusation), « L'examen des motifs » (huit motifs à se sonder, la lignée confessée sans accuser personne) et « Ne pas rouvrir le dossier par sa bouche » (après le verdict) — composés pour ce fascicule sur la seule Écriture, sans reproduire aucun texte d'ouvrage protégé.
+
+Enrichissement : une arme de plaidoyer, « Le plaidoyer par les hauts faits » (partie 7), rappelle au Juge ses propres œuvres — le feu d'Élie au Carmel, les plaies d'Égypte et la mer fendue, Jéricho et le soleil arrêté — pour qu'il les refasse ; la puissance est demandée à Dieu seul, qui combat pour les siens.
+
+
+# 10. Annexe — La tradition ancienne (renvoi)
+
+*Cette annexe n'appartient pas à l'office. Elle est donnée à part, pour répondre honnêtement à une question : « ces mêmes clés » ont-elles des prières anciennes hors de l'Écriture ? Voici la réponse, et la limite que ce livret garde.*
+
+Des trois figures du plaidoyer par les hauts faits, **une seule** a laissé une « prière ancienne » hors du canon : **Moïse**. La tradition ésotérique lui attribue un recueil de citations et de sceaux, les **Sixième et Septième Livres de Moïse** (texte du domaine public, présent dans cette bibliothèque, corpus « Grimoires & Magie cérémonielle »), où figurent notamment des citations tirées des **plaies d'Égypte** — grenouilles, poux, pestilence, grêle — employées comme formules de puissance. **Élie et Josué** n'ont, eux, aucune prière de ce genre : leurs seules prières anciennes sont celles de l'Écriture, données plus haut.
+
+Ces formules **ne sont pas reprises dans l'office**, et ce n'est pas un oubli : elles **invoquent et commandent des esprits** — esprits de l'air, du feu, des planètes, du Schemhamforasch — ce que le Tribunal Céleste écarte expressément. Ici « on invoque Dieu seul », et « toute parole d'occultisme, tout pacte, toute conjuration reste sans force ». Les mêler au plaidoyer contredirait la règle même de ce livret.
+
+Qui veut consulter cette tradition ancienne la trouvera donc **là où elle doit être**, dans son propre livre, parmi les Grimoires — non dans l'office. Le priant, lui, s'en tient aux prières anciennes de l'Écriture : le feu demandé comme Élie, la mer fendue comme sous Moïse, la muraille abattue comme à Josué — adressés à Dieu seul.
+
+*Renvoi : « Les Sixième et Septième Livres de Moïse » (corpus Grimoires & Magie cérémonielle).*
