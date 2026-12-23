@@ -310,7 +310,10 @@ function blocModeles() {
   return `<section class="home-block">
     <h2 class="home-h">Partir d'un livret</h2>
     <p class="pg-lede">Ces livrets sont bâtis jour par jour : le programme se remplit tout seul —
-      les passages, l'intention et les séances de chaque journée. Il commence aujourd'hui.</p>
+      les passages, l'intention et les séances de chaque journée. Choisissez le premier jour,
+      puis touchez le livret.</p>
+    <label class="pg-modele-debut">Commencer le
+      <input type="date" id="pgModeleDebut" value="${aujourdhui()}"></label>
     <div class="pg-modeles">${m.map((b) =>
       `<button class="mini-btn" data-modele="${b.id}">${escapeHtml(b.title)}</button>`).join('')}</div>
     ${trente}
@@ -587,10 +590,11 @@ function brancherListe({ mode = 'creer', prog = null } = {}) {
   // — modèles tirés d'un livret (seulement à la création) —
   document.querySelectorAll('[data-modele]').forEach((b) => {
     b.addEventListener('click', async () => {
-      const p = modeleDepuisLivret(b.dataset.modele, aujourdhui());
+      const debut = $('pgModeleDebut')?.value || aujourdhui();
+      const p = modeleDepuisLivret(b.dataset.modele, debut);
       if (!p) { toast('Ce livret ne se découpe pas en jours.'); return; }
       await saveProgramme(p);
-      toast(`« ${p.titre} » commence aujourd'hui — ${nbJours(p)} jours.`);
+      toast(`« ${p.titre} » : ${nbJours(p)} jours à partir du ${enClair(p.debut)}.`);
       location.hash = `#/programmes/${p.id}`;
     });
   });
