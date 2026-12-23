@@ -2283,7 +2283,8 @@
           "bytes": 6817411
         }
       ],
-      "bytes": 8831878
+      "bytes": 8831878,
+      "addedAt": "2026-10-25"
     },
     {
       "id": "priere-deblocage",
@@ -5090,8 +5091,46 @@
       ],
       "addedAt": "2026-12-22",
       "bytes": 274830
+    },
+    {
+      "id": "prieres-protection",
+      "category": "pratique",
+      "order": 35,
+      "title": "Prières de Protection et de Bénédiction",
+      "subtitle": "Protection, délivrance et bénédictions de la tradition chrétienne",
+      "author": "Compilation",
+      "era": "Tradition chrétienne",
+      "lang": "fr",
+      "glyph": "☧",
+      "tags": [
+        "protection",
+        "délivrance",
+        "bénédiction",
+        "saint Michel",
+        "psaume 91",
+        "exorcismes mineurs",
+        "anges gardiens",
+        "domaine public"
+      ],
+      "summary": "Prières de protection, de délivrance et de bénédiction de la tradition chrétienne, du domaine public, que tout fidèle peut dire — seul, en famille, pour un lieu ou une personne. Prières à saint Michel (Léon XIII), à l'Ange gardien, Croix de saint Benoît, Anima Christi ; prières mariales (Sub tuum, Memorare, Salve Regina) ; psaumes de protection (91, 121, 3) ; bénédictions (Aaron, d'une demeure, Louanges divines). Distingue nettement ces prières, offertes à tous, du grand exorcisme solennel réservé au prêtre mandaté. Textes Segond 1910 et formes traditionnelles.",
+      "volumes": [
+        {
+          "label": "Texte intégral",
+          "type": "md",
+          "path": "Prieres-de-Protection-et-de-Benediction/Prieres-de-Protection-et-de-Benediction-FR.md",
+          "bytes": 8981
+        },
+        {
+          "label": "Version PDF",
+          "type": "pdf",
+          "path": "Prieres-de-Protection-et-de-Benediction/Prieres-de-Protection-et-de-Benediction-FR.pdf",
+          "bytes": 373609
+        }
+      ],
+      "addedAt": "2026-12-23",
+      "bytes": 382590
     }
   ],
-  "totalBytes": 4526386753,
-  "generatedAt": "2026-12-22"
+  "totalBytes": 4526769343,
+  "generatedAt": "2026-12-23"
 }

@@ -70,6 +70,8 @@ const SOURCES = [
   { bookId: 'cles-jonas', file: 'Les-Cles-de-Jonas-pour-la-Misericorde/Les-Cles-de-Jonas-pour-la-Misericorde-FR.md' },
   { bookId: 'cles-jean-baptiste', file: 'Les-Cles-de-Jean-Baptiste-pour-Preparer-le-Chemin/Les-Cles-de-Jean-Baptiste-pour-Preparer-le-Chemin-FR.md' },
   { bookId: 'cles-etienne', file: 'Les-Cles-d-Etienne-pour-le-Temoignage/Les-Cles-d-Etienne-pour-le-Temoignage-FR.md' },
+  { bookId: 'prieres-protection', file: 'Prieres-de-Protection-et-de-Benediction/Prieres-de-Protection-et-de-Benediction-FR.md' },
+  { bookId: 'trois-jours-limites-famille', file: 'Trois-Jours-en-Famille-pour-Briser-les-Limites/Trois-Jours-en-Famille-pour-Briser-les-Limites-FR.md' },
 ];
 
 function mdVolumeIndex(catalog, bookId) {
