@@ -7,7 +7,7 @@
 
 > Ces trois jours ne sont pas une procédure contre le diable. Ni une technique qui force la main de Dieu. L'Écriture parle d'un trône, d'un Juge, de livres ouverts. Mais notre entrée ne se gagne pas. Le sang de Jésus nous l'ouvre : « une libre entrée dans le sanctuaire ». On ne crie pas plus fort que l'accusateur. On se tient du bon côté de la croix.
 >
-> Le mouvement est toujours le même, en six temps : on **entre par la louange** ; on **met le sang de l'Agneau sur sa lignée** ; on **déclare illégal** ce que l'ennemi prétend tenir, car l'acte qui nous condamnait a été cloué à la croix ; on **plaide sa cause**, la Parole pour seul argument ; on **laisse les anges exécuter** ; on **reçoit et scelle** en rendant grâce. On ne se contente pas d'écarter le mal. On **détruit les œuvres du diable** : le Fils de Dieu a paru pour cela. On fait **taire la bouche des accusateurs** et l'on renvoie sur eux leurs paroles. On **retourne l'accusation** : eux qui accusaient deviennent les accusés devant le Juge. Et l'on **échange la loi de condamnation contre la loi de l'Esprit de vie**, qui délivre.
+> Le mouvement est toujours le même, en six mouvements : on **entre par la louange** ; on **met le sang de l'Agneau sur sa lignée** ; on **déclare illégal** ce que l'ennemi prétend tenir, car l'acte qui nous condamnait a été cloué à la croix ; on **plaide sa cause**, la Parole pour seul argument ; on **laisse les anges exécuter** ; on **reçoit et scelle** en rendant grâce. On ne se contente pas d'écarter le mal. On **détruit les œuvres du diable** : le Fils de Dieu a paru pour cela. On fait **taire la bouche des accusateurs** et l'on renvoie sur eux leurs paroles. On **retourne l'accusation** : eux qui accusaient deviennent les accusés devant le Juge. Et l'on **échange la loi de condamnation contre la loi de l'Esprit de vie**, qui délivre.
 >
 > On ne reste pas sur la défensive. On demande à Dieu de faire justice : qu'il renverse l'œuvre dressée contre nous, qu'il brise le bras du méchant, que le mal retombe sur son auteur, que la fosse creusée reçoive son creuseur. On le déclare sans trembler : la croix a déjà vaincu. Une seule limite, et elle n'a rien de défensif : la vengeance est à Dieu, non à nous. « À moi la vengeance, dit le Seigneur. » On la lui remet. On ne se la fait pas. On ne garde pas la haine. Qu'il brise l'adversaire ou qu'il le change, le pouvoir de nuire est ôté. Le tout dans la soumission : « Soumettez-vous à Dieu ; résistez au diable, et il fuira. » Dans cet ordre, pas dans l'autre.
 
@@ -21,7 +21,7 @@
 > **10 h** — Le sang de l'Agneau sur ma lignée.  
 > **12 h** — L'acte cloué à la croix : ce qui est illégal.  
 > **14 h** — Plaider ma cause.  
-> **16 h** — Relâcher les anges du service.  
+> **16 h** — Demander à Dieu d'envoyer ses anges.  
 > **18 h** — Recevoir et sceller.  
 > **22 h** — Prière de la nuit : sceller le jour et garder la veille.
 >
@@ -41,8 +41,6 @@
 > …le roi ordonna par écrit de faire retomber sur la tête d'Haman le méchant projet qu'il avait formé contre les Juifs, et de le pendre au bois, lui et ses fils.
 
 *Source : Esther 9, 25, d'après Louis Segond 1910.*
-
-*Source : composé pour ce fascicule.*
 
 *Passerelle : le retournement de l'accusation — le décret d'Haman retombé sur sa propre tête — est développé dans le livret compagnon « Les Clés d'Esther pour le courage » (clé du renversement, Esther 7, 10 ; 9, 25).*
 
@@ -74,6 +72,8 @@
 
 
 # 2. Jour premier — Entrer et apprendre la posture
+
+*Rappel : à chaque halte de jour (8 h – 18 h), après la prière du temps, on enchaîne le triptyque de la section 1 — décret de contre-accusation, invocation de la justice, déclaration de la loi.*
 
 ### 6 h — Prière du matin : se présenter à l'aube
 *Rubrique : au lever, avant toute chose ; on se présente devant le Juge pour la journée, et l'on met le jour sous le sang.*
@@ -134,7 +134,7 @@
 ### 14 h — Plaider ma cause
 *Rubrique : assis ou debout ; on expose à Dieu la situation précise, avec la Parole pour seul argument.*
 
-> Seigneur, tu es un juste juge, et je te remets ma cause telle qu'elle est — sans l'enfler et sans la cacher. *(Nomme ici précisément ce que tu portes : le blocage, l'accusation, la porte fermée, la maladie, le besoin.)* Je ne plaide pas par mes larmes ni par mes mérites, mais par ce que tu as dit. Défends ma cause, toi qui connais le fond que les hommes ne voient pas. Rends-moi justice, non selon ce qu'on dit de moi, mais selon la vérité. Amen.
+> Seigneur, tu es un juste Juge, et je te remets ma cause telle qu'elle est — sans l'enfler et sans la cacher. *(Nomme ici précisément ce que tu portes : le blocage, l'accusation, la porte fermée, la maladie, le besoin.)* Je ne plaide pas par mes larmes ni par mes mérites, mais par ce que tu as dit. Défends ma cause, toi qui connais le fond que les hommes ne voient pas. Rends-moi justice, non selon ce qu'on dit de moi, mais selon la vérité. Amen.
 
 *Source : composée pour ce fascicule, sur la trame du Psaume 43 et de Luc 18, 1-8.*
 
@@ -143,7 +143,7 @@
 
 *Source : Psaume 43, 1, d'après Louis Segond 1910.*
 
-### 16 h — Relâcher les anges du service
+### 16 h — Demander à Dieu d'envoyer ses anges
 *Rubrique : debout, à voix basse ; on ne commande pas à Dieu, on s'accorde à sa parole déjà donnée.*
 
 > Seigneur, tu as des messagers puissants qui exécutent tes ordres et obéissent à la voix de ta parole. Je ne leur commande pas : c'est à toi que je demande de les envoyer, selon ta volonté, là où ma cause a été remise. Que ta parole parte en avant de moi ; que tes anges campent autour de moi et arrachent au danger ce qui m'est confié. Ce que tu as décidé, fais-le exécuter en ton temps. Amen.
@@ -180,6 +180,8 @@
 
 
 # 3. Jour deuxième — Plaider et faire taire l'accusateur
+
+*Rappel : à chaque halte de jour (8 h – 18 h), après la prière du temps, on enchaîne le triptyque de la section 1 — décret de contre-accusation, invocation de la justice, déclaration de la loi.*
 
 ### 6 h — Prière du matin : se lever pour plaider
 *Rubrique : au lever ; on se relève pour plaider, les compassions renouvelées.*
@@ -253,7 +255,7 @@
 
 *Source : Psaume 109, 6, d'après Louis Segond 1910.*
 
-### 16 h — Relâcher les anges du service
+### 16 h — Demander à Dieu d'envoyer ses anges
 *Rubrique : debout, à voix basse ; on s'appuie sur l'ordre déjà donné par Dieu à ses anges.*
 
 > Seigneur, tes anges sont puissants en force et exécutent tes ordres en obéissant à la voix de ta parole. Fais donc partir ta parole sur mon affaire, et qu'elle soit exécutée. Je ne lance pas d'ordre de ma propre autorité ; je me range sous la tienne, et je demande que ce que tu as dit soit accompli. Qu'au-dessus des manœuvres que je ne vois pas, tes messagers fassent ce que tu commandes. Amen.
@@ -292,6 +294,8 @@
 
 
 # 4. Jour troisième — Recevoir le verdict et sceller
+
+*Rappel : à chaque halte de jour (8 h – 18 h), après la prière du temps, on enchaîne le triptyque de la section 1 — décret de contre-accusation, invocation de la justice, déclaration de la loi.*
 
 ### 6 h — Prière du matin : se lever pour recevoir
 *Rubrique : au lever du dernier jour ; on se lève pour recevoir le verdict, l'âme tournée vers Dieu dès l'aube.*
@@ -359,7 +363,7 @@
 
 *Source : Ésaïe 43, 26, d'après Louis Segond 1910.*
 
-### 16 h — Relâcher les anges du service
+### 16 h — Demander à Dieu d'envoyer ses anges
 *Rubrique : debout ; on laisse partir ce qui doit s'accomplir, sans vouloir le tenir soi-même.*
 
 > Seigneur, tes anges sont des esprits à ton service, envoyés pour exercer un ministère en faveur de ceux qui doivent hériter du salut. Je suis de ceux-là, par pure grâce. J'ouvre donc la main : ce que j'ai plaidé ces trois jours, je ne le retiens plus, je le laisse à ton exécution. Envoie, selon ta volonté, ce qui doit l'être, pour libérer ce qui a été retenu et rendre ce qui a été volé. En ton temps, non au mien. Amen.
@@ -373,7 +377,7 @@
 *Source : Hébreux 1, 14, d'après Louis Segond 1910.*
 
 ### 18 h — Recevoir et sceller
-*Rubrique : assis, avant le sommeil. Dernière prière du cycle.*
+*Rubrique : assis, avant de quitter le dernier jour ; dernière halte de jour du cycle.*
 
 > Seigneur, les trois jours sont accomplis. J'ai appris la posture, j'ai plaidé, l'accusateur a été réduit au silence, et je reçois maintenant. Scelle du Saint-Esprit ce que tu as ouvert, car ce que tu scelles, aucun homme ne le descelle. Je lève les portes de mon cœur : que le Roi de gloire entre et demeure. Je te rends grâce pour ce que je vois déjà et pour ce que tu as empêché sans que je le sache. Que ma paix ne dépende plus de ce que font mes adversaires, mais de ce que tu as accompli. La pierre qu'on avait rejetée, tu en fais la principale de l'angle : fais-le aussi pour moi. Amen.
 
@@ -405,9 +409,11 @@
 >
 > Puis : *Seigneur, j'entre par le sang de Jésus ; il couvre ma lignée. Ce qui me combat est déjà vaincu à la croix. Je te remets ma cause ; c'est toi qui justifies. Envoie ta parole et tes anges ; je reçois et je scelle. Je me soumets à toi, et l'ennemi fuit. Amen.*
 >
+> En temps pressé, on laisse de côté le triptyque (décret, invocation, déclaration) ; on le reprend à la première halte complète.
+>
 > Et l'on reprend le travail en paix ; la halte complète se fera au temps suivant.
 
-*Source : composé pour ce fascicule ; condensé des six temps.*
+*Source : composé pour ce fascicule ; condensé des six mouvements.*
 
 
 # 6. La consolidation — matin et soir
@@ -421,9 +427,9 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 *Source : composée pour ce fascicule, en consolidation des trois jours (Colossiens 2, 14-15 ; 1 Jean 3, 8 ; Romains 8, 1-2 ; Esther 7, 10 ; Psaume 90, 14 ; Romains 12, 19).*
 
-> Les compassions de l'Éternel ne sont pas épuisées,
-> ses bontés ne sont pas à leur terme ;
-> elles se renouvellent chaque matin.
+> Les bontés de l'Éternel ne sont pas épuisées,
+> Ses compassions ne sont pas à leur terme ;
+> Elles se renouvellent chaque matin.
 > Oh ! que ta fidélité est grande !
 
 *Source : Lamentations 3, 22-23, d'après Louis Segond 1910.*
@@ -485,56 +491,56 @@ Les trois jours sont passés ; le verdict est rendu. La consolidation n'ouvre pa
 
 # 8. La réclamation et la restitution
 
-*Rubrique : à joindre aux trois jours, après le verdict du Jour troisième. L'accusateur ne se contente pas d'accuser : par l'accusation il dérobe — la paix, la santé, le fruit du travail, les années, la réputation, l'héritage, le destin. Ce qui a été pris par une accusation sans droit doit être réclamé, et restitué. On ne reprend rien de la main d'un homme par la force (la vengeance appartient à Dieu, Romains 12, 19) : c'est au Juge qu'on réclame, et de sa main qu'on reçoit.*
+*Rubrique : à joindre aux trois jours, après le verdict du Jour troisième. L'accusateur ne se contente pas d'accuser : par l'accusation il dérobe — la paix, la santé, le fruit du travail, les années, l'honneur, l'héritage, le destin. Ce qui a été pris par une accusation sans droit doit être réclamé, et restitué. On ne reprend rien de la main d'un homme par la force (la vengeance appartient à Dieu, Romains 12, 19) : c'est au Juge qu'on réclame, et de sa main qu'on reçoit.*
 
 ### La plainte : nommer ce qui a été dérobé
 *Rubrique : devant le Juge, nomme précisément ce que l'accusation t'a enlevé — sans exagérer, sans viser un homme, mais en désignant l'œuvre qui a volé.*
 
-> Juge de toute la terre, je porte plainte devant ton tribunal. Par une accusation sans fondement, il m'a été dérobé ceci : — la paix, la santé, le fruit de mon travail, des années, ma réputation, mon héritage. Je ne réclame la main sur personne ; je dénonce l'œuvre d'accusation qui a saisi ce qui ne lui revenait pas. Que ma cause soit entendue, car je plaide avec toi. Amen.
+> Juge de toute la terre, je porte plainte devant ton tribunal. Par une accusation sans fondement, il m'a été dérobé ceci : — la paix, la santé, le fruit de mon travail, les années, mon honneur, mon héritage. Je ne réclame la main sur personne ; je dénonce l'œuvre d'accusation qui a saisi ce qui ne lui revenait pas. Que ma cause soit entendue, car je plaide avec toi. Amen.
 
-*Source : composé pour ce fascicule, sur la trame d'Ésaïe 43, 26 (« Plaidons ensemble ») et du Psaume 9, 5, d'après Louis Segond 1910.*
+*Source : composé pour ce fascicule, sur la trame d'Ésaïe 43, 26 (« Plaidons ensemble ») et du Psaume 9, 5.*
 
 ### Le fondement : l'accusation était illégale
 *Rubrique : la réclamation tient sur un seul fait — la dette est payée, l'acte est annulé ; ce qui fut pris l'a donc été sans droit.*
 
 > L'acte qui m'accusait, Christ l'a effacé et cloué à la croix ; la dette est payée de son sang. L'accusation n'avait donc aucun droit, et ce qu'elle a saisi, elle l'a saisi illégalement. Devant toi, ô Juge, je le déclare : l'accusateur est un ravisseur, et le ravisseur doit restituer. Amen.
 
-*Source : Colossiens 2, 14-15 ; Jean 19, 30, d'après Louis Segond 1910.*
+*Source : composé pour ce fascicule, sur la trame de Colossiens 2, 14-15 ; Jean 19, 30.*
 
 ### La loi de la restitution
 *Rubrique : l'Écriture fixe la restitution du voleur. Déclare-la, non comme une menace envers un homme, mais comme la règle que Dieu applique au ravisseur.*
 
 > Il est écrit : si l'on trouve le voleur, il rendra sept fois autant ; il restituera tout ce qu'il a pris. Que la loi de la restitution s'accomplisse : que l'œuvre qui m'a dépouillé rende tout, au multiple que tu as fixé. Comme tu as rendu à Job le double de tout ce qu'il avait, après que l'accusateur l'eut dépouillé, rends-moi ce qui m'a été ôté. Amen.
 
-*Source : Proverbes 6, 30-31 ; Exode 22, 1-7 ; Job 42, 10, d'après Louis Segond 1910.*
+*Source : composé pour ce fascicule, sur la trame de Proverbes 6, 30-31 ; Exode 22, 1-7 ; Job 42, 10.*
 
 ### Le décret de réclamation et de restitution
 *Rubrique : à prononcer après le verdict, debout devant le Juge. C'est la proclamation d'autorité de la section — on ne la dit pas contre un homme, mais contre l'œuvre d'accusation qui a dérobé ; Dieu restitue, et l'on reçoit de sa main.*
 
-> Au nom de Jésus-Christ, et sur le fondement de la croix où l'acte qui me condamnait a été effacé et cloué, je me tiens devant le tribunal céleste et je réclame la restitution. Puisque l'accusation était sans droit, ce qu'elle a saisi est un vol : je décrète que le ravisseur rende tout — qu'il restitue au septuple, et au double selon la mesure que Dieu a fixée. Ce qui m'a été dérobé — la paix, la santé, le fruit de mon travail, les années, l'honneur, l'héritage —, je le réclame et je le recouvre par la main du Juge, sans que rien ne manque, comme David ramena tout de Tsiklag. Je n'étends la main sur le bien d'aucun homme : c'est à Dieu que je réclame, et de sa main que je reçois. Que la restitution s'accomplisse, à sa gloire. Il est accompli. Amen.
+> Au nom de Jésus-Christ, et sur le fondement de la croix où l'acte qui me condamnait a été effacé et cloué, je me tiens devant le tribunal céleste et je réclame la restitution. Puisque l'accusation était sans droit, ce qu'elle a saisi est un vol : je demande au Juge d'en ordonner la pleine restitution — au septuple ou au double s'il le veut, selon la mesure qu'il a lui-même fixée. Ce qui m'a été dérobé — la paix, la santé, le fruit de mon travail, les années, l'honneur, l'héritage —, je le réclame et je le reçois de la main du Juge, sans que rien ne manque. Je n'étends la main sur le bien d'aucun homme : c'est à Dieu que je réclame, et de sa main que je reçois. Que la restitution s'accomplisse, à sa gloire. Il est accompli. Amen.
 
-*Source : composé pour ce fascicule, sur la trame de Proverbes 6, 31 ; Exode 22, 1-7 ; Job 42, 10 ; 1 Samuel 30, 18-19 ; Joël 2, 25, d'après Louis Segond 1910.*
+*Source : composé pour ce fascicule, sur la trame de Proverbes 6, 31 ; Exode 22, 1-7 ; Job 42, 10 ; 1 Samuel 30, 18-19 ; Joël 2, 25.*
 
 ### L'invocation pour la restitution
 *Rubrique : à prononcer aussitôt après le décret de réclamation, comme à la halte de jour on enchaîne l'invocation de la justice. On ne prend rien soi-même : on fait appel au Juge juste pour qu'il rende.*
 
 > Dieu juste Juge, toi qui rends à chacun selon le droit, je fais appel à toi pour la restitution. Tu as vu ce qui m'a été dérobé par l'accusation sans droit ; lève-toi, fais droit à l'affligé, et rends. Fais revenir ce qui a été pris, rends les années que la sauterelle a dévorées, et relève ma part au double au lieu de ma honte. Comme tu as rendu à Job le double après l'épreuve, et comme David recouvra tout sans que rien ne manque, accomplis pour moi la restitution par ta main, à ton heure et pour ta gloire. Je ne la prends pas moi-même : je l'attends de toi, et je te rends grâce d'avance. Amen.
 
-*Source : composée pour ce fascicule, sur la trame des Psaumes 7, 12 ; 37, 6 ; de Joël 2, 25 ; Job 42, 10 ; 1 Samuel 30, 18-19, d'après Louis Segond 1910.*
+*Source : composée pour ce fascicule, sur la trame des Psaumes 7, 12 ; 37, 6 ; de Joël 2, 25 ; Job 42, 10 ; 1 Samuel 30, 18-19.*
+
+### La prière de restitution
+*Rubrique : reçois de la main du Juge ce qu'il restitue — les années, l'honneur, le double.*
+
+> Éternel, tu rends les années qu'ont dévorées la sauterelle et le ravageur ; au lieu de ma honte, tu me donnes une double part, et la joie éternelle sera mon partage. Je reçois de ta main la restitution : la paix rendue, la santé rendue, le fruit de mon travail rendu, les années rendues, l'honneur rendu, l'héritage rendu. Les richesses retenues par l'injuste sont réservées pour le juste, et la maison des élus reprend ses possessions. À toi la gloire, car tu rends justice et tu restitues. Amen.
+
+*Source : composé pour ce fascicule, sur la trame de Joël 2, 25 ; Ésaïe 61, 7 ; Proverbes 13, 22 ; Abdias 1, 17 ; Zacharie 9, 12.*
 
 ### La récupération — comme David à Tsiklag
 *Rubrique : David poursuivit les ravisseurs et reprit tout, sans que rien manquât. Demande, par la main de Dieu, la récupération entière.*
 
 > Comme David poursuivit les ravisseurs et délivra tout ce qui avait été enlevé — rien ne manqua, ni petit ni grand, ni fils ni fille, il ramena tout —, ainsi, par ta main, que je recouvre tout ce qui m'a été pris. Non par ma force, mais par ton bras ; non de la main d'un homme, mais de l'œuvre qui l'a dérobé. Rends, ô Dieu, et que rien ne manque. Amen.
 
-*Source : 1 Samuel 30, 8.18-19, d'après Louis Segond 1910.*
-
-### La prière de restitution
-*Rubrique : reçois de la main du Juge ce qu'il restitue — les années, l'honneur, le double.*
-
-> Éternel, tu rends les années qu'ont dévorées la sauterelle et le ravageur ; au lieu de ma honte, tu me donnes une double part, et la joie éternelle sera mon partage. Je reçois de ta main la restitution : la paix rendue, la santé rendue, le fruit de mon travail rendu, les années rendues, l'héritage rendu. Les richesses retenues par l'injuste sont réservées pour le juste, et la maison des élus reprend ses possessions. À toi la gloire, car tu rends justice et tu restitues. Amen.
-
-*Source : Joël 2, 25 ; Ésaïe 61, 7 ; Proverbes 13, 22 ; Abdias 1, 17 ; Zacharie 9, 12, d'après Louis Segond 1910.*
+*Source : composé pour ce fascicule, sur la trame de 1 Samuel 30, 8.18-19.*
 
 ### Avertissement
 *Rubrique : garder la limite de la maison.*
@@ -546,15 +552,15 @@ La réclamation et la restitution se demandent à Dieu, le juste Juge, et se re�
 ### Textes bibliques
 *Rubrique : édition retenue.*
 
-Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 24, 31, 34, 35, 37, 43, 70, 90, 91, 95, 100, 103, 109, 118, 121, 130, 140, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Ésaïe 54, 17 ; Job 38, 11 ; Matthieu 18, 18 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25 ; Psaume 9, 5 ; Exode 22, 1-7 ; Proverbes 6, 30-31 ; Proverbes 13, 22 ; 1 Samuel 30, 8.18-19 ; Job 42, 10 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Abdias 1, 17.
+Les psaumes et versets sont donnés d'après la version Louis Segond 1910, du domaine public, en extraits signalés comme tels : Psaumes 7, 10, 24, 31, 34, 35, 37, 43, 64, 70, 90, 91, 95, 100, 103, 109, 118, 121, 130, 140, 143 ; Proverbes 3, 24 ; Lamentations 3, 22-23 ; Ésaïe 43, 26 ; Ésaïe 54, 17 ; Job 38, 11 ; Matthieu 18, 18 ; Colossiens 2, 14-15 ; Romains 8, 1-2 ; 8, 33-34 ; 12, 19 ; Hébreux 1, 14 ; 9, 16-17 ; 10, 19 ; 12, 24 ; 1 Jean 1, 7 ; 3, 8 ; Jacques 4, 7 ; Éphésiens 1, 13 ; 1 Pierre 2, 7 ; Apocalypse 6, 10 ; 12, 10-11 ; Jean 19, 30 ; Luc 18, 1-8 ; Exode 12 ; Daniel 7, 9-10 ; Zacharie 3, 2 ; Esther 7, 10 ; 9, 25 ; Psaume 9, 5 ; Exode 22, 1-7 ; Proverbes 6, 30-31 ; Proverbes 13, 22 ; 1 Samuel 30, 8.18-19 ; Job 42, 10 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Abdias 1, 17.
 
 ### Prières composées
 *Rubrique : ce qui n'est pas biblique dans ce fascicule.*
 
 Les prières des temps du jour — du lever au coucher —, l'office bref et les notes d'ouverture ont été composés pour ce fascicule. Ils reprennent la structure classique de l'office de délivrance francophone — entrée par la louange, application du sang, déclaration, plaidoyer, exécution, réception et scellement — centrée sur Christ et la croix, sans reproduire aucun texte protégé. Le fascicule place le croyant du côté de la grâce, sous l'intercession de Christ (Romains 8, 33-34), mais il ne reste pas sur la défensive : à la suite des psaumes imprécatoires (Psaumes 7, 10, 35, 109) et du cri des martyrs (Apocalypse 6, 10), il demande à Dieu de juger l'œuvre dressée contre le priant et d'en faire retomber le mal sur son auteur. La seule limite retenue est celle du Nouveau Testament : la vengeance appartient à Dieu et non au priant (Romains 12, 19), sans haine et sans justice que l'on se ferait soi-même. Il déclare aussi, selon l'Écriture, la destruction des œuvres du diable (1 Jean 3, 8), le silence imposé aux lèvres menteuses dont les paroles se retournent sur elles (Psaumes 31 et 109), et l'échange de la loi de condamnation contre la loi de l'Esprit de vie en Jésus-Christ (Romains 8, 1-2). Il retourne enfin l'accusation : devant le Juge, l'accusateur et ses complices, de plaignants, deviennent les accusés (Psaume 109, 6 ; Zacharie 3, 2 ; Apocalypse 12, 10 ; l'archétype en est le décret d'Haman retourné sur sa tête, Esther 7, 10 ; 9, 25) — repris en un bref décret de contre-accusation prononcé à chaque halte, suivi d'une invocation de la justice de Dieu (Psaumes 7 et 37 ; Luc 18, 7-8) et d'une déclaration de la loi de l'Esprit de vie contre la loi de condamnation (Romains 8, 1-2). L'image du « tribunal » ou des « parvis » reste tenue pour ce qu'en dit l'Écriture : l'accès à Dieu par la prière, l'adoration et le sang de l'Agneau, et non une technique garantissant un résultat.
 
-Enrichissement : la section « Les armes du plaidoyer » ajoute un florilège de psaumes du tribunal (35, 7, 31, 109, 140, 70, 130) et un décret d’interdiction contre l’accusateur, repris des livrets compagnons « Les Codes Secrets des Psaumes » et « Scelle la Terre » composés ce jour.
+Enrichissement : la section « Les armes du plaidoyer » ajoute un florilège de psaumes du tribunal (35, 7, 31, 109, 140, 70, 130) et un décret d'interdiction contre l'accusateur, repris des livrets compagnons « Les Codes Secrets des Psaumes » et « Scelle la Terre » composés ce jour.
 
 Passerelles : deux renvois relient ce fascicule aux clés compagnonnes de la série « Les Clés des Élus » — « Les Clés de Daniel pour la révélation » pour la vision de la cour céleste (Daniel 7, 9-10), et « Les Clés d'Esther pour le courage » pour le retournement de l'accusation (le décret d'Haman retombé sur sa tête, Esther 7, 10 ; 9, 25).
 
-Enrichissement : la section « La réclamation et la restitution » ajoute, après le verdict, une plainte, un fondement légal (l'accusation illégale, l'acte annulé à la croix), la loi de restitution du voleur, un décret de réclamation et de restitution, la récupération à la manière de David à Tsiklag et une prière de restitution — sur la trame d'Exode 22 ; Proverbes 6, 30-31 ; Job 42, 10 ; 1 Samuel 30 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Proverbes 13, 22 ; Abdias 1, 17. La restitution est demandée à Dieu et reçue de sa main, sans reprise de force du bien d'un homme (Romains 12, 19).
+Enrichissement : la section « La réclamation et la restitution » ajoute, après le verdict, une plainte, un fondement légal (l'accusation illégale, l'acte annulé à la croix), la loi de restitution du voleur, un décret de réclamation et de restitution, une invocation pour la restitution, une prière de restitution et la récupération à la manière de David à Tsiklag — sur la trame d'Exode 22 ; Proverbes 6, 30-31 ; Job 42, 10 ; 1 Samuel 30 ; Joël 2, 25 ; Ésaïe 61, 7 ; Zacharie 9, 12 ; Proverbes 13, 22 ; Abdias 1, 17. La restitution est demandée à Dieu et reçue de sa main, sans reprise de force du bien d'un homme (Romains 12, 19).
