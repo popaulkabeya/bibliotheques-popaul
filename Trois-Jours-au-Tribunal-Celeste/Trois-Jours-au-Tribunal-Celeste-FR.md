@@ -129,6 +129,24 @@
 
 *Source : composée pour ce fascicule, sur la trame de Juges 6, 24-28 ; Exode 34, 13-14 ; Deutéronome 12, 3 ; 1 Rois 18, 30-38 ; Colossiens 2, 14 et Romains 12, 1.*
 
+**L'assaut de la veille.** *On monte à l'attaque dans la nuit même : ce qui s'ourdit contre soi dans l'obscurité, on demande à Dieu de le déjouer avant l'aube. On ne frappe pas de sa propre main :*
+
+> Par le nom de Jésus-Christ, je monte à l'assaut dans cette veille. Tout conseil tenu contre moi dans l'obscurité, toute œuvre ourdie pendant que les hommes dorment, toute manœuvre de la nuit, qu'elle soit déjouée et dispersée avant l'aube. Que Dieu se lève et que ses ennemis se dispersent ; que leur chemin soit ténèbres et pente glissante, et que ton ange les poursuive. Ce qu'ils ont tramé dans le noir, mets-le au grand jour et retourne-le sur eux. Je ne frappe pas de ma main : je te demande, toi, de frapper, et de garder la brèche jusqu'au matin. Au nom de Jésus. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Psaumes 68, 2 ; 35, 5-6 ; et de Job 12, 22.*
+
+**L'invocation de la justice, dans la nuit.** *On fait appel au Juge qui ne dort pas, pour qu'il tranche pendant la veille :*
+
+> Par le nom de Jésus-Christ, Dieu juste Juge, toi qui ne sommeilles ni ne dors, je fais appel à ta justice au cœur de la nuit. Ne tarde pas à faire droit à ton élu qui crie vers toi jour et nuit ; lève-toi, juge ma cause, et tranche, pendant que je veille, en faveur de ce qui est droit. Que ta sentence, et non celle de l'accusateur, prévale sur moi et sur les miens avant que le jour ne se lève. Au nom de Jésus. Amen.
+
+*Source : composée pour ce fascicule, sur la trame des Psaumes 121, 4 ; 7, 12 ; et de Luc 18, 7-8.*
+
+**La déclaration de la loi, sur la nuit.** *On proclame sur la nuit la loi qui annule toute condamnation :*
+
+> Par le nom de Jésus-Christ, je déclare sur cette nuit la loi de l'Esprit de vie en Jésus-Christ, qui m'a affranchi de la loi du péché et de la mort. Il n'y a maintenant aucune condamnation pour ceux qui sont en Jésus-Christ : aucune sentence de la nuit, aucune parole prononcée contre moi dans le noir n'a de force. Là où une loi de condamnation voulait me retenir pendant mon sommeil, je proclame que la loi de la vie l'annule. Il est accompli. Au nom de Jésus. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Romains 8, 1-2.*
+
 ### Le décret de contre-accusation
 *Rubrique : les trois armes communes du tribunal — ce décret, puis l'invocation de la justice et la déclaration de la loi (ci-après). Depuis que chaque halte porte son propre assaut, elles ne se répètent plus à chaque passage : on les prie une fois, à la première halte du jour, et chaque fois qu'on en ressent le besoin. C'est le fil qui tient les trois jours : on retourne l'accusation, on fait appel au Juge, on proclame la loi contraire à la condamnation.*
 
@@ -177,9 +195,9 @@
 
 *Rappel : chaque halte porte désormais son propre assaut, prononcé après la prière du temps. Les trois armes communes — le décret de contre-accusation, l'invocation de la justice, la déclaration de la loi (section « Avant de commencer ») — ne se répètent plus à chaque halte : on les prie une fois, à la première halte du jour, ou chaque fois qu'on en ressent le besoin.*
 
-### 1 h — Veille de la nuit : veiller, commander, briser les chaînes
+### 1 h — Veille de la nuit : veiller, commander, briser, assaillir et déclarer
 
-*Rubrique : au cœur de la nuit, entre une heure et trois heures, on se lève pour la veille. On reprend les quatre mouvements de « La veille de la nuit » (partie « Avant de commencer ») : l'invocation, le commandement au nom de Jésus, la rupture des chaînes, puis la destruction des autels de l'ennemi et le relèvement de l'autel de Dieu. Voici la prière brève de la veille ; qui veille la fenêtre entière prie les quatre mouvements en entier.*
+*Rubrique : au cœur de la nuit, entre une heure et trois heures, on se lève pour la veille. On reprend les sept mouvements de « La veille de la nuit » (partie « Avant de commencer ») : l'invocation, le commandement au nom de Jésus, la rupture des chaînes, la destruction des autels de l'ennemi et le relèvement de l'autel de Dieu, puis l'assaut de la veille, l'invocation de la justice et la déclaration de la loi. Voici la prière brève de la veille ; qui veille la fenêtre entière prie les sept mouvements en entier.*
 
 > Par le nom de Jésus-Christ, me voici debout au milieu de la nuit pour veiller avec toi. Je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu ne sommeilles ni ne dors. Au nom de Jésus, je commande à tout esprit impur et à toute œuvre des ténèbres envoyés contre moi dans cette veille de se retirer : va-t'en, tu n'as ici ni droit ni part, le sang de l'Agneau t'a vaincu. Et toute chaîne, tout joug, toute limite injuste posée sur ma vie, que ta main la rompe, comme les chaînes tombèrent de Paul et de Silas au milieu de la nuit. Je veille jusqu'à l'aube : que le jour me trouve gardé et libre. Amen.
 
@@ -324,9 +342,9 @@
 
 *Rappel : chaque halte porte désormais son propre assaut, prononcé après la prière du temps. Les trois armes communes — le décret de contre-accusation, l'invocation de la justice, la déclaration de la loi (section « Avant de commencer ») — ne se répètent plus à chaque halte : on les prie une fois, à la première halte du jour, ou chaque fois qu'on en ressent le besoin.*
 
-### 1 h — Veille de la nuit : veiller, commander, briser les chaînes
+### 1 h — Veille de la nuit : veiller, commander, briser, assaillir et déclarer
 
-*Rubrique : au cœur de la nuit, entre une heure et trois heures, on se lève pour la veille. On reprend les quatre mouvements de « La veille de la nuit » (partie « Avant de commencer ») : l'invocation, le commandement au nom de Jésus, la rupture des chaînes, puis la destruction des autels de l'ennemi et le relèvement de l'autel de Dieu. Voici la prière brève de la veille ; qui veille la fenêtre entière prie les quatre mouvements en entier.*
+*Rubrique : au cœur de la nuit, entre une heure et trois heures, on se lève pour la veille. On reprend les sept mouvements de « La veille de la nuit » (partie « Avant de commencer ») : l'invocation, le commandement au nom de Jésus, la rupture des chaînes, la destruction des autels de l'ennemi et le relèvement de l'autel de Dieu, puis l'assaut de la veille, l'invocation de la justice et la déclaration de la loi. Voici la prière brève de la veille ; qui veille la fenêtre entière prie les sept mouvements en entier.*
 
 > Par le nom de Jésus-Christ, me voici debout au milieu de la nuit pour veiller avec toi. Je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu ne sommeilles ni ne dors. Au nom de Jésus, je commande à tout esprit impur et à toute œuvre des ténèbres envoyés contre moi dans cette veille de se retirer : va-t'en, tu n'as ici ni droit ni part, le sang de l'Agneau t'a vaincu. Et toute chaîne, tout joug, toute limite injuste posée sur ma vie, que ta main la rompe, comme les chaînes tombèrent de Paul et de Silas au milieu de la nuit. Je veille jusqu'à l'aube : que le jour me trouve gardé et libre. Amen.
 
@@ -477,9 +495,9 @@
 
 *Rappel : chaque halte porte désormais son propre assaut, prononcé après la prière du temps. Les trois armes communes — le décret de contre-accusation, l'invocation de la justice, la déclaration de la loi (section « Avant de commencer ») — ne se répètent plus à chaque halte : on les prie une fois, à la première halte du jour, ou chaque fois qu'on en ressent le besoin.*
 
-### 1 h — Veille de la nuit : veiller, commander, briser les chaînes
+### 1 h — Veille de la nuit : veiller, commander, briser, assaillir et déclarer
 
-*Rubrique : au cœur de la nuit, entre une heure et trois heures, on se lève pour la veille. On reprend les quatre mouvements de « La veille de la nuit » (partie « Avant de commencer ») : l'invocation, le commandement au nom de Jésus, la rupture des chaînes, puis la destruction des autels de l'ennemi et le relèvement de l'autel de Dieu. Voici la prière brève de la veille ; qui veille la fenêtre entière prie les quatre mouvements en entier.*
+*Rubrique : au cœur de la nuit, entre une heure et trois heures, on se lève pour la veille. On reprend les sept mouvements de « La veille de la nuit » (partie « Avant de commencer ») : l'invocation, le commandement au nom de Jésus, la rupture des chaînes, la destruction des autels de l'ennemi et le relèvement de l'autel de Dieu, puis l'assaut de la veille, l'invocation de la justice et la déclaration de la loi. Voici la prière brève de la veille ; qui veille la fenêtre entière prie les sept mouvements en entier.*
 
 > Par le nom de Jésus-Christ, me voici debout au milieu de la nuit pour veiller avec toi. Je ne crains ni la frayeur de la nuit ni la flèche qui vole dans l'obscurité, car tu ne sommeilles ni ne dors. Au nom de Jésus, je commande à tout esprit impur et à toute œuvre des ténèbres envoyés contre moi dans cette veille de se retirer : va-t'en, tu n'as ici ni droit ni part, le sang de l'Agneau t'a vaincu. Et toute chaîne, tout joug, toute limite injuste posée sur ma vie, que ta main la rompe, comme les chaînes tombèrent de Paul et de Silas au milieu de la nuit. Je veille jusqu'à l'aube : que le jour me trouve gardé et libre. Amen.
 
