@@ -136,6 +136,7 @@ export function modeleDepuisLivret(bookId, debut) {
     const nuit = /(nuit|soir)/i.test(titreJour);
     const passage = entrees.filter((e) => !RE_A_DIRE.test(e.title)).slice(0, 2)
       .map((e) => e.title).join(' · ');
+    const avant = seances.length;
     const prises = new Set();
     for (const e of entrees.filter((e) => RE_PRIERE.test(e.title) || RE_DEUX_HEURES.test(e.title) || RE_HEURE.test(e.title))) {
       // Prière brève répétée toutes les deux heures : une séance par créneau.
@@ -172,6 +173,11 @@ export function modeleDepuisLivret(bookId, debut) {
         intitule: nuit ? 'Office du soir' : 'Office du jour',
         bookId, volume: entrees[0].volume ?? 0, h3: entrees[0].h3Index, passage, intention: theme,
       });
+    }
+    // Journée à plusieurs séances : « passage » répéterait la liste des heures sur chaque
+    // carte. On ne le garde que pour une journée d'un seul tenant.
+    if (seances.length - avant > 1) {
+      for (let k = avant; k < seances.length; k++) seances[k].passage = '';
     }
   });
   if (!seances.length) return null;
