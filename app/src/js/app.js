@@ -228,7 +228,7 @@ function wire() {
     const el = e.target.closest('[data-go]');
     if (!el) return;
     const sec = el.dataset.sec;
-    // Une ligne d'agenda porte son rappel : la lire deux minutes la validera.
+    // Une ligne d'agenda porte son rappel : la lire une minute la validera.
     if (el.dataset.alarm) armerLecture(el.dataset.alarm); else annulerLecture();
     pendingVoice = el.dataset.voice === '1';
     location.hash = `#/lire/${el.dataset.go}/${el.dataset.vol || 0}` + (sec !== undefined ? `/${sec}` : '');
