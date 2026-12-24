@@ -1,7 +1,7 @@
 /**
  * lecture-validation.js — Valider une prière en la lisant, plutôt qu'en cochant une case.
  *
- * Rester deux minutes dans le lecteur suffit. L'horodatage vit sur disque (localStorage),
+ * Rester une minute dans le lecteur suffit. L'horodatage vit sur disque (localStorage),
  * pas seulement en mémoire : un onglet iOS mis en arrière-plan pendant qu'on prie — l'écran
  * se verrouille tout seul si l'on ne touche pas au téléphone — peut être entièrement déchargé
  * par le système pour récupérer de la mémoire. Le minuteur JS meurt avec la page ; l'horodatage,
@@ -20,7 +20,7 @@ export function initLectureValidation(onToast, onRefresh) {
   rafraichirAccueil = onRefresh;
 }
 
-const DUREE_LECTURE = 2 * 60 * 1000;
+const DUREE_LECTURE = 1 * 60 * 1000;
 const CLEF_ARMEE = 'bs:lecture-armee';
 let veille = null;   // { alarmId, cumul, depuis, timer } — accélère la validation pendant la même session
 
@@ -67,7 +67,7 @@ async function validerLecture() {
   try { localStorage.removeItem(CLEF_ARMEE); } catch {}
   await pointer(alarmId);
   rafraichirAccueil();                                  // l'agenda est prêt quand on ressortira
-  signalerToast('Prière marquée comme faite — 2 minutes de lecture.');
+  signalerToast('Prière marquée comme faite — 1 minute de lecture.');
 }
 
 /**
@@ -117,6 +117,6 @@ export async function rattraperLecture() {
   if (veille?.alarmId === arme.alarmId) veille = null;
   await pointer(arme.alarmId);
   rafraichirAccueil();
-  signalerToast('Prière marquée comme faite — 2 minutes de lecture.');
+  signalerToast('Prière marquée comme faite — 1 minute de lecture.');
 }
 

@@ -626,7 +626,7 @@ function brancherCochage() {
   if (cochageBranche) return;
   cochageBranche = true;
   $('programmes').addEventListener('click', async (e) => {
-    // « Prier » depuis le programme vaut l'accueil : deux minutes dans le texte valident la séance du jour.
+    // « Prier » depuis le programme vaut l'accueil : une minute dans le texte valide la séance du jour.
     const prier = e.target.closest('.pg-ouvrir')?.closest('.pg-seance');
     if (prier) {
       const { prog, jour, seance } = prier.dataset;

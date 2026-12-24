@@ -131,7 +131,7 @@ function banniere(a) {
   setTimeout(fermer, 60000);
 }
 
-// L'identifiant suit dans tous les cas : la lecture de deux minutes sait pointer un rappel
+// L'identifiant suit dans tous les cas : la lecture d'une minute sait pointer un rappel
 // comme une séance de programme (voir lecture-validation.js).
 const ouvrirDepuis = (a) => onOuvrir?.(a.bookId, a.volume ?? 0, a.section ?? null, a.id);
 
