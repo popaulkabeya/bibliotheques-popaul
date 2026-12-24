@@ -130,7 +130,7 @@
 *Source : composée pour ce fascicule, sur la trame de Juges 6, 24-28 ; Exode 34, 13-14 ; Deutéronome 12, 3 ; 1 Rois 18, 30-38 ; Colossiens 2, 14 et Romains 12, 1.*
 
 ### Le décret de contre-accusation
-*Rubrique : à prononcer à chaque halte de la journée, les six fois de huit heures à dix-huit heures, après la prière du temps ; on enchaîne aussitôt l'invocation de la justice et la déclaration de la loi (ci-après). La prière du matin ouvre le jour, celle de la nuit le scelle. C'est le fil qui tient les trois jours : à chaque passage, on retourne l'accusation.*
+*Rubrique : les trois armes communes du tribunal — ce décret, puis l'invocation de la justice et la déclaration de la loi (ci-après). Depuis que chaque halte porte son propre assaut, elles ne se répètent plus à chaque passage : on les prie une fois, à la première halte du jour, et chaque fois qu'on en ressent le besoin. C'est le fil qui tient les trois jours : on retourne l'accusation, on fait appel au Juge, on proclame la loi contraire à la condamnation.*
 
 > Par le nom de Jésus-Christ, et sur le fondement de la croix où les puissances ont été dépouillées et données en spectacle, je me tiens devant le tribunal céleste et je retourne l'accusation. J'accuse l'accusateur et tous ses complices, visibles et cachés. Qu'un accusateur se tienne à leur droite ; que ce dont ils me chargeaient retombe sur leur tête — comme le décret d'Haman retomba sur la sienne, et comme il fut pendu au bois qu'il avait dressé pour un autre ; que leurs bouches se taisent et que leurs œuvres s'effondrent. Je ne me venge pas moi-même : je remets la sentence au Juge, dont le verdict est déjà prononcé en Christ. Il est accompli. Amen.
 
@@ -147,7 +147,7 @@
 *Passerelle : le retournement de l'accusation — le décret d'Haman retombé sur sa propre tête — est développé dans le livret compagnon « Les Clés d'Esther pour le courage » (clé du renversement, Esther 7, 10 ; 9, 25).*
 
 ### L'invocation de la justice de Dieu
-*Rubrique : à prononcer à chaque halte de jour, aussitôt après le décret. On ne réclame pas vengeance : on fait appel au Juge juste pour qu'il tranche.*
+*Rubrique : aussitôt après le décret. On ne réclame pas vengeance : on fait appel au Juge juste pour qu'il tranche.*
 
 > Par le nom de Jésus-Christ, Dieu juste Juge, toi qui sondes les cœurs et qui fais droit à l'affligé, je fais appel à ta justice. Lève-toi, juge ma cause et tranche en faveur de ce qui est droit. Fais paraître ma justice comme la lumière, et mon droit comme le soleil à son midi. Ne tarde pas à faire justice à ton élu qui crie vers toi jour et nuit ; que ta sentence, et non celle des hommes ni de l'accusateur, prévale sur moi et sur les miens. Amen.
 
@@ -175,7 +175,7 @@
 
 # 2. Jour premier — Entrer et apprendre la posture
 
-*Rappel : à chaque halte de jour (8 h – 18 h), après la prière du temps, on enchaîne le triptyque de la section 1 — décret de contre-accusation, invocation de la justice, déclaration de la loi.*
+*Rappel : chaque halte porte désormais son propre assaut, prononcé après la prière du temps. Les trois armes communes — le décret de contre-accusation, l'invocation de la justice, la déclaration de la loi (section « Avant de commencer ») — ne se répètent plus à chaque halte : on les prie une fois, à la première halte du jour, ou chaque fois qu'on en ressent le besoin.*
 
 ### 1 h — Veille de la nuit : veiller, commander, briser les chaînes
 
@@ -199,6 +199,10 @@
 
 *Source : Lamentations 3, 22-23, d'après Louis Segond 1910.*
 
+> **L'assaut — Prendre position.** Par le nom de Jésus-Christ, je prends position en ce premier jour. Je ne monte pas au combat par mes propres forces : je me tiens sur le terrain que la croix a déjà gagné, et je ne cède pas un pouce à l'ennemi. Ce ne sera pas à moi de combattre, mais à toi ; je me tiens là, ferme, et je verrai ta délivrance. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Éphésiens 6, 13 ; 2 Chroniques 20, 17 ; Exode 14, 13.*
+
 ### 8 h — Entrer avec louange et action de grâce
 *Rubrique : debout, un instant à l'écart ; on rend grâce avant de rien demander.*
 
@@ -214,6 +218,10 @@
 
 *Passerelle : la vision de cette cour — le tribunal céleste qui siège et les livres qui s'ouvrent — est développée dans le livret compagnon « Les Clés de Daniel pour la révélation » (le secret révélé dans la nuit, Daniel 7, 9-10).*
 
+> **L'assaut — La louange qui met en déroute.** Par le nom de Jésus-Christ, je fais de ma louange une arme. Comme les chantres marchaient devant l'armée de Josaphat et que l'ennemi tomba dans ses propres embûches, que mon cantique fasse reculer ce qui me combat. Les louanges de Dieu sont dans ma bouche comme un glaive à deux tranchants. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de 2 Chroniques 20, 21-22 ; Psaume 149, 6.*
+
 ### 10 h — Le sang de l'Agneau sur ma lignée
 *Rubrique : en silence, posément ; on applique le sang là où le passé parle contre nous.*
 
@@ -224,6 +232,10 @@
 > Le sang de Jésus son Fils nous purifie de tout péché.
 
 *Source : 1 Jean 1, 7, d'après Louis Segond 1910.*
+
+> **L'assaut — Le sang ferme les portes.** Par le nom de Jésus-Christ, par le sang de l'Agneau, je ferme toute porte que le passé avait ouverte à l'ennemi. Là où une faute ancienne lui donnait un droit de passage, le sang le lui retire : l'accès est coupé, le vêtement souillé m'est ôté, l'accusation n'a plus de prise. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Apocalypse 12, 11 ; Zacharie 3, 4 ; Colossiens 1, 13-14.*
 
 ### 12 h — L'acte cloué à la croix : ce qui est illégal
 *Rubrique : à la mi-journée, cinq minutes à l'écart ; debout si possible.*
@@ -241,6 +253,10 @@
 
 *Source : 1 Jean 3, 8, d'après Louis Segond 1910.*
 
+> **L'assaut — Détruire l'œuvre.** Par le nom de Jésus-Christ, puisque le Fils de Dieu a paru pour détruire les œuvres du diable, je demande leur destruction en moi et dans ma maison : non masquées ni suspendues, mais détruites. Je voyais Satan tomber du ciel comme un éclair : qu'il tombe ainsi de toute place qu'il tenait sur ma vie. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de 1 Jean 3, 8 ; Luc 10, 18.*
+
 ### 14 h — Plaider ma cause
 *Rubrique : assis ou debout ; on expose à Dieu la situation précise, avec la Parole pour seul argument.*
 
@@ -252,6 +268,10 @@
 > Délivre-moi des hommes de fraude et d'iniquité !
 
 *Source : Psaume 43, 1, d'après Louis Segond 1910.*
+
+> **L'assaut — Retourner l'accusation.** Par le nom de Jésus-Christ, je retourne l'accusation sur l'accusateur : qu'un accusateur se tienne à sa droite, que la fosse qu'il a creusée le reçoive, que le mal qu'il préparait retombe sur sa tête. Je ne le frappe pas moi-même ; je remets la sentence au Juge, dont le verdict est déjà prononcé en Christ. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Psaume 7, 16-17 ; Psaume 109, 6 ; Romains 12, 19.*
 
 ### 16 h — Demander à Dieu d'envoyer ses anges
 *Rubrique : debout, à voix basse ; on ne commande pas à Dieu, on s'accorde à sa parole déjà donnée.*
@@ -265,6 +285,10 @@
 
 *Source : Psaume 34, 8, d'après Louis Segond 1910.*
 
+> **L'assaut — Lancer l'armée du ciel.** Par le nom de Jésus-Christ, ouvre mes yeux sur l'armée invisible : que la montagne soit pleine de chars et de chevaux de feu autour de moi. Que Dieu se lève et que ses ennemis se dispersent ; qu'ils fuient devant sa face comme la fumée se dissipe. Je ne commande pas tes anges : je te demande de les envoyer. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de 2 Rois 6, 17 ; Psaume 68, 2.*
+
 ### 18 h — Recevoir et sceller
 *Rubrique : assis, avant de quitter la journée ; on reçoit comme déjà donné, et l'on scelle par la reconnaissance.*
 
@@ -275,6 +299,10 @@
 > Soumettez-vous donc à Dieu ; résistez au diable, et il fuira loin de vous.
 
 *Source : Jacques 4, 7, d'après Louis Segond 1910.*
+
+> **L'assaut — Sceller et précipiter.** Par le nom de Jésus-Christ, l'accusateur a été précipité : sa place n'est plus au-dessus de moi. Je scelle ce jour, et par l'autorité donnée — non la mienne — je foule aux pieds le serpent et le scorpion, et toute la puissance de l'ennemi, sans que rien ne me nuise. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Apocalypse 12, 10 ; Luc 10, 19.*
 
 ### 21 h — Prière de la nuit : sceller le jour et garder la veille
 *Rubrique : au coucher, lumière éteinte ; on scelle le jour écoulé et l'on confie la nuit à Celui qui ne dort pas.*
@@ -288,10 +316,13 @@
 
 *Source : Psaume 121, 4, d'après Louis Segond 1910.*
 
+> **L'assaut — Garder la nuit en vainqueur.** Par le nom de Jésus-Christ, je garde cette nuit en vainqueur : nul retour, nulle audience accordée à l'accusateur pendant que je dors. Je me couche et je m'endors en paix ; mille tomberaient à mon côté que le mal ne m'atteindrait pas, car tu veilles. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Psaume 3, 6 ; Psaume 91, 7.*
 
 # 3. Jour deuxième — Plaider et faire taire l'accusateur
 
-*Rappel : à chaque halte de jour (8 h – 18 h), après la prière du temps, on enchaîne le triptyque de la section 1 — décret de contre-accusation, invocation de la justice, déclaration de la loi.*
+*Rappel : chaque halte porte désormais son propre assaut, prononcé après la prière du temps. Les trois armes communes — le décret de contre-accusation, l'invocation de la justice, la déclaration de la loi (section « Avant de commencer ») — ne se répètent plus à chaque halte : on les prie une fois, à la première halte du jour, ou chaque fois qu'on en ressent le besoin.*
 
 ### 1 h — Veille de la nuit : veiller, commander, briser les chaînes
 
@@ -313,6 +344,10 @@
 
 *Source : Psaume 90, 14, d'après Louis Segond 1910.*
 
+> **L'assaut — Prendre position.** Par le nom de Jésus-Christ, je reprends position pour plaider, et cette fois j'avance. Je revêts l'armure entière de Dieu et je tiens ferme contre les manœuvres de l'ennemi ; aucune ne tiendra sur le terrain que tu gardes pour moi. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Éphésiens 6, 11-13.*
+
 ### 8 h — Entrer avec louange et action de grâce
 *Rubrique : debout ; la louange monte avant la requête, comme hier, mais avec plus d'assurance.*
 
@@ -324,6 +359,10 @@
 > Faisons retentir des cantiques en son honneur !
 
 *Source : Psaume 95, 2, d'après Louis Segond 1910.*
+
+> **L'assaut — La louange qui met en déroute.** Par le nom de Jésus-Christ, aujourd'hui je loue plus fort, et l'embuscade dressée contre moi se retourne contre elle-même. Là où monte ta louange, la confusion saisit l'ennemi et il se frappe de sa propre épée. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de 2 Chroniques 20, 22-23 ; Psaume 149, 6.*
 
 ### 10 h — Le sang de l'Agneau sur ma lignée
 *Rubrique : en silence ; aujourd'hui on se souvient que c'est par ce sang que l'on vainc.*
@@ -337,6 +376,10 @@
 
 *Source : Apocalypse 12, 11, d'après Louis Segond 1910.*
 
+> **L'assaut — Le sang ferme les portes.** Par le nom de Jésus-Christ, c'est par ce sang que je vaincs, non par ma force. Il parle plus haut que toute accusation portée contre moi ; sous lui, la prise de l'ennemi sur ma lignée est arrachée et réduite au silence. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Apocalypse 12, 11.*
+
 ### 12 h — L'acte cloué à la croix : ce qui est illégal
 *Rubrique : à la mi-journée, cinq minutes à l'écart ; on proclame la défaite publique des puissances.*
 
@@ -349,6 +392,10 @@
 > en triomphant d'elles par la croix.
 
 *Source : Colossiens 2, 15, d'après Louis Segond 1910.*
+
+> **L'assaut — Détruire l'œuvre.** Par le nom de Jésus-Christ, je proclame la défaite publique des puissances : elles ont été dépouillées et données en spectacle à la croix. Je refuse de traiter en vainqueur ce que la croix a mis à nu ; ce qui me combat agit comme s'il ignorait sa propre défaite. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Colossiens 2, 15.*
 
 ### 14 h — Plaider ma cause
 *Rubrique : le temps central de ce deuxième jour ; on fait taire l'accusateur par la seule réponse qui le réduit au silence.*
@@ -373,6 +420,10 @@
 
 *Source : Psaume 109, 6, d'après Louis Segond 1910.*
 
+> **L'assaut — Retourner l'accusation.** Par le nom de Jésus-Christ, Éternel, combats ceux qui me combattent ; que les lèvres menteuses deviennent muettes et que le conseil tenu dans l'ombre se défasse. Ce qu'elles ont prononcé contre moi, qu'il se retourne sur elles ; la sentence est à toi, non à moi. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Psaume 35, 1 ; Psaume 31, 19 ; Romains 12, 19.*
+
 ### 16 h — Demander à Dieu d'envoyer ses anges
 *Rubrique : debout, à voix basse ; on s'appuie sur l'ordre déjà donné par Dieu à ses anges.*
 
@@ -386,6 +437,10 @@
 
 *Source : Psaume 103, 20, d'après Louis Segond 1910.*
 
+> **L'assaut — Lancer l'armée du ciel.** Par le nom de Jésus-Christ, que ton ange les poursuive, que leur chemin soit ténèbres et pente glissante ; que les manœuvres cachées contre moi soient dispersées avant de s'accomplir. Fais partir ta parole, et qu'elle soit exécutée. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Psaume 35, 5-6 ; Psaume 103, 20.*
+
 ### 18 h — Recevoir et sceller
 *Rubrique : assis, avant de quitter la journée ; on scelle en se rappelant que l'accusateur a été précipité.*
 
@@ -397,6 +452,10 @@
 > celui qui les accusait devant notre Dieu jour et nuit.
 
 *Source : Apocalypse 12, 10, d'après Louis Segond 1910.*
+
+> **L'assaut — Sceller et précipiter.** Par le nom de Jésus-Christ, que l'œuvre dressée contre moi s'effondre et que la fosse reçoive son creuseur ; le Dieu de paix écrasera bientôt l'adversaire sous mes pieds. Je scelle ce qui a été fait, et je ne rends rien de ce qui a été gagné. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Psaume 7, 16 ; Romains 16, 20.*
 
 ### 21 h — Prière de la nuit : garder la nuit après le plaidoyer
 *Rubrique : au coucher ; après avoir plaidé et fait taire l'accusateur, on garde la nuit contre tout retour.*
@@ -410,10 +469,13 @@
 
 *Source : Psaume 91, 5, d'après Louis Segond 1910.*
 
+> **L'assaut — Garder la nuit en vainqueur.** Par le nom de Jésus-Christ, la nuit ne rendra pas la parole à qui a été réduit au silence. Je repose sous ton aile ; ce qui a été plaidé aujourd'hui tient jusqu'au matin, et aucune flèche de l'obscurité ne le défera. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Psaume 91, 4-5.*
 
 # 4. Jour troisième — Recevoir le verdict et sceller
 
-*Rappel : à chaque halte de jour (8 h – 18 h), après la prière du temps, on enchaîne le triptyque de la section 1 — décret de contre-accusation, invocation de la justice, déclaration de la loi.*
+*Rappel : chaque halte porte désormais son propre assaut, prononcé après la prière du temps. Les trois armes communes — le décret de contre-accusation, l'invocation de la justice, la déclaration de la loi (section « Avant de commencer ») — ne se répètent plus à chaque halte : on les prie une fois, à la première halte du jour, ou chaque fois qu'on en ressent le besoin.*
 
 ### 1 h — Veille de la nuit : veiller, commander, briser les chaînes
 
@@ -435,6 +497,10 @@
 
 *Source : Psaume 143, 8, d'après Louis Segond 1910.*
 
+> **L'assaut — Prendre position.** Par le nom de Jésus-Christ, je prends position pour recevoir le verdict. Le combat est à toi, la victoire est acquise ; je me tiens debout sur une sentence déjà rendue, et nul ne me fera reculer en ce dernier jour. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de 2 Chroniques 20, 17.*
+
 ### 8 h — Entrer avec louange et action de grâce
 *Rubrique : debout ; on entre par les portes de la justice, non par effraction.*
 
@@ -448,6 +514,10 @@
 
 *Source : Psaume 118, 19-20, d'après Louis Segond 1910.*
 
+> **L'assaut — La louange qui met en déroute.** Par le nom de Jésus-Christ, ma louange scelle la déroute : ce qui s'était dressé est déjà tombé. Je chante la victoire avant d'en voir l'effet, car le glaive de la louange a fait son œuvre et la sentence est exécutée. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Psaume 149, 6-9.*
+
 ### 10 h — Le sang de l'Agneau sur ma lignée
 *Rubrique : en silence ; aujourd'hui le sang est ce qui me donne l'entrée, non seulement la purification.*
 
@@ -459,6 +529,10 @@
 > une libre entrée dans le sanctuaire.
 
 *Source : Hébreux 10, 19, d'après Louis Segond 1910.*
+
+> **L'assaut — Le sang ferme les portes.** Par le nom de Jésus-Christ, le sang m'a transféré hors de la puissance des ténèbres dans le royaume du Fils bien-aimé. Les portes sont fermées pour de bon ; ce qui réclamait un droit sur moi n'a plus d'entrée. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Colossiens 1, 13-14.*
 
 ### 12 h — L'acte cloué à la croix : ce qui est illégal
 *Rubrique : à la mi-journée, cinq minutes à l'écart ; c'est le cœur de l'argument du troisième jour.*
@@ -477,6 +551,10 @@
 
 *Source : Romains 8, 1-2, d'après Louis Segond 1910.*
 
+> **L'assaut — Détruire l'œuvre.** Par le nom de Jésus-Christ, la seule volonté qui tienne dans le ciel est scellée par la mort de Christ, qui a dit : « Tout est accompli. » Toute œuvre dressée contre moi est sans titre, et je la tiens pour abolie. Il est accompli. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Hébreux 9, 17 ; Jean 19, 30.*
+
 ### 14 h — Plaider ma cause
 *Rubrique : on plaide une dernière fois, en invitant Dieu lui-même à produire sa preuve.*
 
@@ -488,6 +566,10 @@
 > Parle toi-même, pour te justifier.
 
 *Source : Ésaïe 43, 26, d'après Louis Segond 1910.*
+
+> **L'assaut — Retourner l'accusation.** Par le nom de Jésus-Christ, tu dis : « Plaidons ensemble. » Je produis la preuve : l'acte a été annulé, l'accusation est sans fondement. Que le Juge prononce et que l'accusateur soit débouté ; que sa charge retombe sur sa propre tête. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Ésaïe 43, 26 ; Colossiens 2, 14 ; Psaume 7, 17.*
 
 ### 16 h — Demander à Dieu d'envoyer ses anges
 *Rubrique : debout ; on laisse partir ce qui doit s'accomplir, sans vouloir le tenir soi-même.*
@@ -502,6 +584,10 @@
 
 *Source : Hébreux 1, 14, d'après Louis Segond 1910.*
 
+> **L'assaut — Lancer l'armée du ciel.** Par le nom de Jésus-Christ, j'ouvre la main et je lance ce qui doit s'accomplir : envoie tes messagers libérer ce qui a été retenu et rendre ce qui a été volé. Que Dieu se lève, et que ce qu'il a décidé soit exécuté en son temps. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Hébreux 1, 14 ; Psaume 68, 2.*
+
 ### 18 h — Recevoir et sceller
 *Rubrique : assis, avant de quitter le dernier jour ; dernière halte de jour du cycle.*
 
@@ -512,6 +598,10 @@
 > Vous avez été scellés du Saint-Esprit qui avait été promis.
 
 *Source : Éphésiens 1, 13, d'après Louis Segond 1910.*
+
+> **L'assaut — Sceller et précipiter.** Par le nom de Jésus-Christ, ce que tu scelles, nul ne le descelle. Je lève les portes de mon cœur : que le Roi de gloire entre et demeure ; l'adversaire est dehors, et la pierre qu'on avait rejetée, tu en fais la principale de l'angle. Amen.
+
+*Source : composée pour ce fascicule, sur la trame d'Éphésiens 1, 13 ; Psaume 24, 7 ; Psaume 118, 22.*
 
 ### 21 h — Prière de la nuit : le repos du verdict reçu
 *Rubrique : au coucher, tout à la fin du cycle ; on se couche dans la paix du verdict reçu.*
@@ -525,6 +615,9 @@
 
 *Source : Proverbes 3, 24, d'après Louis Segond 1910.*
 
+> **L'assaut — Garder la nuit en vainqueur.** Par le nom de Jésus-Christ, le procès est gagné d'avance en Christ ; je me couche dans la paix du verdict reçu. Ce qui est scellé demeure scellé jusqu'au jour, et mon sommeil ne dépend plus de ce que font mes adversaires. Amen.
+
+*Source : composée pour ce fascicule, sur la trame de Proverbes 3, 24.*
 
 # 5. L'office bref des temps pressés
 
@@ -535,7 +628,7 @@
 >
 > Puis : *Seigneur, j'entre par le sang de Jésus ; il couvre ma lignée. Ce qui me combat est déjà vaincu à la croix. Je te remets ma cause ; c'est toi qui justifies. Envoie ta parole et tes anges ; je reçois et je scelle. Je me soumets à toi, et l'ennemi fuit. Amen.*
 >
-> En temps pressé, on laisse de côté le triptyque (décret, invocation, déclaration) ; on le reprend à la première halte complète.
+> En temps pressé, on laisse de côté l'assaut de l'heure et les trois armes communes (décret, invocation, déclaration) ; on les reprend à la première halte complète.
 >
 > Et l'on reprend le travail en paix ; la halte complète se fera au temps suivant.
 
